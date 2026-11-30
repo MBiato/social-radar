@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T18:32:03.585732",
-  "date": "2026-11-28",
+  "generated_at": "2026-11-30T23:08:52.110004",
+  "date": "2026-11-29",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 26,
+    "total_posts": 27,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,95 +12,58 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18054925856814527",
-    "melhor_post_caption": "O CAMINHO DO CHARLA ATÉ A FINAL DA LIBERTADORES!",
-    "melhor_post_views": 3477,
+    "melhor_post_id": "18078748349470781",
+    "melhor_post_caption": "“É O MELHOR DO BRASIL!”\n\nSeja nos comentários, ou até mesmo na negociação do cachê, o Vampeta tira o",
+    "melhor_post_views": 71563,
     "sponsor_stats": {
-      "#charlanamix": {
+      "#melittanocharla": {
         "posts": 1,
-        "views": 18189,
-        "likes": 616,
-        "comments": 50
-      },
-      "#publicidade": {
-        "posts": 1,
-        "views": 19021,
-        "likes": 1125,
-        "comments": 34
-      },
-      "#brahmanocharla": {
-        "posts": 3,
-        "views": 120394,
-        "likes": 5306,
-        "comments": 216
+        "views": 71563,
+        "likes": 4467,
+        "comments": 113
       },
       "#charlafutebol": {
-        "posts": 4,
-        "views": 88246,
-        "likes": 2871,
-        "comments": 164
+        "posts": 12,
+        "views": 137037,
+        "likes": 3862,
+        "comments": 119
+      },
+      "#fornerianocharla": {
+        "posts": 2,
+        "views": 52300,
+        "likes": 2489,
+        "comments": 175
+      },
+      "#brahmanocharla": {
+        "posts": 9,
+        "views": 129373,
+        "likes": 3440,
+        "comments": 108
       },
       "#absolutnocharla": {
         "posts": 3,
-        "views": 32004,
-        "likes": 1336,
-        "comments": 5
+        "views": 44755,
+        "likes": 2897,
+        "comments": 17
       }
     }
   },
   "posts": [
     {
-      "id": "18054925856814527",
-      "date": "2026-11-28",
-      "caption": "O CAMINHO DO CHARLA ATÉ A FINAL DA LIBERTADORES!",
-      "url": "https://www.instagram.com/reel/DgSsNifFbxk/",
-      "tags": [],
-      "type": "VIDEO",
-      "views": 3477,
-      "reach": 2823,
-      "likes": 172,
-      "comments": 9,
-      "shares": 0,
-      "saves": 1,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17917509822485782",
-      "date": "2026-11-28",
-      "caption": "\"ELE É NOSSO PADRINHO!\"\n\nFlausino contou no Charla na Mix a relação que o Jota Quest tinha com o Tim Maia. \n\n#CharlaNaMi",
-      "url": "https://www.instagram.com/reel/DgSmHkth_FG/",
+      "id": "18078748349470781",
+      "date": "2026-11-29",
+      "caption": "“É O MELHOR DO BRASIL!”\n\nSeja nos comentários, ou até mesmo na negociação do cachê, o Vampeta tira onda. Flávio Prado co",
+      "url": "https://www.instagram.com/reel/DgVcGnsBEaq/",
       "tags": [
-        "#charlanamix"
+        "#melittanocharla"
       ],
       "type": "VIDEO",
-      "views": 18189,
-      "reach": 13080,
-      "likes": 616,
-      "comments": 50,
-      "shares": 26,
-      "saves": 17,
+      "views": 71563,
+      "reach": 48350,
+      "likes": 4467,
+      "comments": 113,
+      "shares": 293,
+      "saves": 86,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -126,16 +89,16 @@
       }
     },
     {
-      "id": "18108015239423513",
-      "date": "2026-11-28",
-      "caption": "É PRA DECIDIR A AMÉRICA!\n\nDia de descobrir quem vai levar mais uma Libertadores! Palmeiras ou Estudiantes? Quem levanta ",
-      "url": "https://www.instagram.com/p/DgSd6iHBQxH/",
+      "id": "18105147197182708",
+      "date": "2026-11-29",
+      "caption": "AS EMOÇÕES DE UM DIA HISTÓRICO! 🥹🟢\n\nFoi assim que Bruno Cantarelli narrou o apito final do tetra do Palmeiras na Liberta",
+      "url": "https://www.instagram.com/p/DgVSWyZBnZd/",
       "tags": [],
       "type": "IMAGE",
       "views": 0,
       "reach": 0,
-      "likes": 87,
-      "comments": 2,
+      "likes": 275,
+      "comments": 12,
       "shares": 0,
       "saves": 0,
       "platform": "instagram",
@@ -163,20 +126,20 @@
       }
     },
     {
-      "id": "18135769663689005",
-      "date": "2026-11-28",
-      "caption": "A PREVISÃO PRA FINAL DO CHATGPT!\n\nNo clima da decisão, perguntamos ao ChatGPT quem vai levantar a taça e ainda rolou um ",
-      "url": "https://www.instagram.com/reel/DgSX3cihUuj/",
+      "id": "18167655403499539",
+      "date": "2026-11-29",
+      "caption": "QUEM VAI PRA LIBERTADORES? 👀🔥\n\nO Galo recebe o Vasco na Arena MRV, em um jogo que vale muito pras duas equipes. Quem ven",
+      "url": "https://www.instagram.com/p/DgVNPApBVxn/",
       "tags": [
-        "#publicidade"
+        "#charlafutebol"
       ],
-      "type": "VIDEO",
-      "views": 19021,
-      "reach": 14122,
-      "likes": 1125,
-      "comments": 34,
-      "shares": 9,
-      "saves": 11,
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 116,
+      "comments": 6,
+      "shares": 0,
+      "saves": 0,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -202,21 +165,99 @@
       }
     },
     {
-      "id": "18005021025041342",
-      "date": "2026-11-28",
-      "caption": "QUAL SERÁ A SOLUÇÃO PARA O ATAQUE DO FLUMINENSE?\n\nJá de olho na temporada de 2027, Rodrigo Machado mostrou sua preocupaç",
-      "url": "https://www.instagram.com/reel/DgRGwRNhpah/",
+      "id": "18423338293082730",
+      "date": "2026-11-29",
+      "caption": "ESCOLHA O SEU JOGADOR E VEM PRO CHARLA FUTEBOL! 🎮⚽️\n\nHoje o Coritiba recebe o campeão brasileiro Flamengo no Couto Perei",
+      "url": "https://www.instagram.com/p/DgVJV5jhtYK/",
+      "tags": [
+        "#charlafutebol"
+      ],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 28,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17914553064564718",
+      "date": "2026-11-29",
+      "caption": "O QUE ESTÁ ACONTECENDO COM O BOTAFOGO? \n\nAgora em uma situação muito crítica no campeonato, torcendo por outros resultad",
+      "url": "https://www.instagram.com/reel/DgTzRLkhHR4/",
+      "tags": [
+        "#fornerianocharla"
+      ],
+      "type": "VIDEO",
+      "views": 44636,
+      "reach": 32975,
+      "likes": 2211,
+      "comments": 170,
+      "shares": 237,
+      "saves": 36,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18126323887730363",
+      "date": "2026-11-29",
+      "caption": "MICHEL ARAÚJO GARANTE O TRIUNFO DO BAHIA!\n\nTrês pontos e vaga garantida pra Libertadores de 2027! O Bahia veio para o Ri",
+      "url": "https://www.instagram.com/reel/DgTxTGbhLZI/",
       "tags": [
         "#brahmanocharla",
         "#charlafutebol"
       ],
       "type": "VIDEO",
-      "views": 73560,
-      "reach": 55210,
-      "likes": 2567,
-      "comments": 163,
-      "shares": 163,
-      "saves": 61,
+      "views": 15278,
+      "reach": 11059,
+      "likes": 622,
+      "comments": 14,
+      "shares": 2,
+      "saves": 6,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -242,20 +283,60 @@
       }
     },
     {
-      "id": "18157744402530942",
-      "date": "2026-11-28",
-      "caption": "CAAAAAAAAAAAAAAAAAALMA, O ABEL TEM UM PLANO!\n\nAbel Ferreira, que venceu 3 das 4 Libertadores que o Palmeiras tem, foi ov",
-      "url": "https://www.instagram.com/reel/DgTfA-UBWUR/",
+      "id": "17909010801350498",
+      "date": "2026-11-29",
+      "caption": "TELLES DEIXA TUDO IGUAL!\n\nDe pênalti, o lateral do Glorioso bateu firme, deslocou o goleiro Ronaldo e empatou para o Bot",
+      "url": "https://www.instagram.com/reel/DgTsHjDBTum/",
+      "tags": [
+        "#brahmanocharla",
+        "#charlafutebol"
+      ],
+      "type": "VIDEO",
+      "views": 41282,
+      "reach": 28935,
+      "likes": 287,
+      "comments": 20,
+      "shares": 1,
+      "saves": 5,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17946571341383704",
+      "date": "2026-11-29",
+      "caption": "O HINO DO VERDÃO ECOOU POR MONTEVIDÉU! QUE MOMENTO F*DA! 👏🏻🐷\n\n#AbsolutNoCharla",
+      "url": "https://www.instagram.com/reel/DgTlpghhy9F/",
       "tags": [
         "#absolutnocharla"
       ],
       "type": "VIDEO",
-      "views": 15790,
-      "reach": 11846,
-      "likes": 884,
-      "comments": 3,
-      "shares": 11,
-      "saves": 13,
+      "views": 10880,
+      "reach": 8602,
+      "likes": 674,
+      "comments": 4,
+      "shares": 9,
+      "saves": 5,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -281,20 +362,20 @@
       }
     },
     {
-      "id": "18015673502995320",
-      "date": "2026-11-28",
-      "caption": "O MOMENTO DA GLÓRIA ETERNA! 👏🏻🏆\n\nDiretamente da arquibancada do Estádio Centenário, a vibração e emoção da torcida do Pa",
-      "url": "https://www.instagram.com/reel/DgTeMF3htBT/",
+      "id": "18099949043395115",
+      "date": "2026-11-29",
+      "caption": "PODE SOLTAR O GRITO DE CAMPEÃO! A TAÇA DA LIBERTADORES É DO PALMEIRAS! 🏆🏆🏆🏆\n\n#AbsolutNoCharla",
+      "url": "https://www.instagram.com/reel/DgTlCmShFFm/",
       "tags": [
         "#absolutnocharla"
       ],
       "type": "VIDEO",
-      "views": 6845,
-      "reach": 5723,
-      "likes": 278,
-      "comments": 2,
-      "shares": 5,
-      "saves": 1,
+      "views": 23161,
+      "reach": 18445,
+      "likes": 1950,
+      "comments": 9,
+      "shares": 81,
+      "saves": 10,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -320,20 +401,21 @@
       }
     },
     {
-      "id": "18447194854194273",
-      "date": "2026-11-28",
-      "caption": "\"TENHO A SENSAÇÃO DE QUE SEMPRE VAMOS OUVIR FALAR NA LEILA!\"\n\nJoanna de Assis falou da presidente do Palmeiras, Leila Pe",
-      "url": "https://www.instagram.com/reel/DgTdeHihUaQ/",
+      "id": "18163772215504191",
+      "date": "2026-11-29",
+      "caption": "NESTOR ABRE O PLACAR NO NILTON SANTOS!\n\nNo começo da partida contra o Botafogo, fora de casa, o Bahia partiu para o ataq",
+      "url": "https://www.instagram.com/reel/DgTi_QZhm48/",
       "tags": [
-        "#brahmanocharla"
+        "#brahmanocharla",
+        "#charlafutebol"
       ],
       "type": "VIDEO",
-      "views": 27955,
-      "reach": 21955,
-      "likes": 1901,
-      "comments": 25,
-      "shares": 35,
-      "saves": 24,
+      "views": 12111,
+      "reach": 9134,
+      "likes": 149,
+      "comments": 1,
+      "shares": 3,
+      "saves": 3,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -359,18 +441,58 @@
       }
     },
     {
-      "id": "18109813580312202",
-      "date": "2026-11-28",
-      "caption": "\"O ABEL, SOZINHO, TEM 3 LIBERTADORES!\" 👏🏻🏆\n\nJoanna de Assis e Cantarelli falaram do título do Verdão diante do Estudiant",
-      "url": "https://www.instagram.com/reel/DgTcAucBsfy/",
+      "id": "17912926260597849",
+      "date": "2026-11-29",
+      "caption": "A TORCIDA DO VERDÃO TE AMA MUITO, LEILA PEREIRA! 👏🏻👏🏻👏🏻\n\n#AbsolutNoCharla",
+      "url": "https://www.instagram.com/reel/DgTf3aRhyEp/",
       "tags": [
+        "#absolutnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 10714,
+      "reach": 8192,
+      "likes": 273,
+      "comments": 4,
+      "shares": 7,
+      "saves": 3,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18097234712277476",
+      "date": "2026-11-29",
+      "caption": "O VASCO ABRE O PLACAR NA ARENA! 💢\n\nBruno Duarte manda a bola pro fundo da rede e inaugura o placar da noite de domingo n",
+      "url": "https://www.instagram.com/reel/DgV-9iShhAu/",
+      "tags": [
+        "#charlafutebol",
         "#brahmanocharla"
       ],
       "type": "VIDEO",
-      "views": 18879,
-      "reach": 14261,
-      "likes": 838,
-      "comments": 28,
+      "views": 13186,
+      "reach": 10485,
+      "likes": 934,
+      "comments": 17,
       "shares": 7,
       "saves": 6,
       "platform": "instagram",
@@ -398,210 +520,61 @@
       }
     },
     {
-      "id": "18013994615776155",
-      "date": "2026-11-28",
-      "caption": "UMA, DUAS, TRÊS, QUATRO VEZES CAMPEÃO DA AMÉRICA! 🏆🐷\n\nNarração emocionante do Cantarelli no apito final para o torcedor ",
-      "url": "https://www.instagram.com/reel/DgTYx4JB674/",
-      "tags": [],
-      "type": "VIDEO",
-      "views": 11968,
-      "reach": 9650,
-      "likes": 1000,
-      "comments": 19,
-      "shares": 54,
-      "saves": 21,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18188536162423717",
-      "date": "2026-11-28",
-      "caption": "NARRAÇÃO ARREPIANTE DO GOL DO TÍTULO! 🏆🐷\n\nSosa está marcado na história depois do gol diante do Estudiantes, que consagr",
-      "url": "https://www.instagram.com/p/DgTVxY3h6bM/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 353,
-      "comments": 7,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18036355448857412",
-      "date": "2026-11-28",
-      "caption": "O VERDÃO É TETRA DA LIBERTADORES! 🐷🏆🏆🏆🏆\n\nPode colocar mais uma plaquinha do verdão na taça: 1999, 2020, 2021 e 2026! Com",
-      "url": "https://www.instagram.com/p/DgTSqY0htXQ/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 1284,
-      "comments": 20,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18109823516341273",
-      "date": "2026-11-28",
-      "caption": "É DIA DE JOGO DECISIVO NO NILTON SANTOS! \n\nBotafogo e Bahia entram em campo neste sábado e querem MUITO os três pontos. ",
-      "url": "https://www.instagram.com/p/DgTOk-AB4_k/",
-      "tags": [
-        "#charlafutebol"
-      ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 25,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17933842380424671",
-      "date": "2026-11-28",
-      "caption": "A TORCIDA DO VERDÃO TÁ CONFIANTE!\n\nFaltam 45min pra sabermos quem vai conquistar a Glória Eterna e a torcida do Palmeira",
-      "url": "https://www.instagram.com/reel/DgTNptChZt3/",
-      "tags": [
-        "#charlafutebol"
-      ],
-      "type": "VIDEO",
-      "views": 5317,
-      "reach": 4243,
-      "likes": 105,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17958680631292001",
-      "date": "2026-11-28",
-      "caption": "QUE MOMENTO, TROPA! 🤩\n\nO Charla tá em uma final de novo e a gente te coloca dentro da arquibancada!\n\n#CharlaFutebol #Abs",
-      "url": "https://www.instagram.com/reel/DgTMxBNhnCH/",
+      "id": "17944588329395952",
+      "date": "2026-11-29",
+      "caption": "“TEMOS A ESPINHA DORSAL, E TEREMOS MAIS UM ANO DE BRIGA POR TÍTULOS” 🏆\n\nRodrigo Machado também fez sua análise já projet",
+      "url": "https://www.instagram.com/reel/DgV6TxQhjEZ/",
       "tags": [
         "#charlafutebol",
-        "#absolutnocharla"
+        "#brahmanocharla"
       ],
       "type": "VIDEO",
-      "views": 9369,
-      "reach": 7763,
-      "likes": 174,
-      "comments": 0,
+      "views": 10294,
+      "reach": 8346,
+      "likes": 263,
+      "comments": 37,
+      "shares": 3,
+      "saves": 1,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18118878671039565",
+      "date": "2026-11-29",
+      "caption": "OLHO EM 2027! 👀🔴⚫️\n\nEm sua análise pós-jogo, Matheus Emanuel já mirou o planejamento da próxima temporada que, segundo e",
+      "url": "https://www.instagram.com/reel/DgV3voaBDsD/",
+      "tags": [
+        "#charlafutebol",
+        "#brahmanocharla"
+      ],
+      "type": "VIDEO",
+      "views": 17717,
+      "reach": 13742,
+      "likes": 728,
+      "comments": 12,
       "shares": 1,
-      "saves": 2,
+      "saves": 14,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -627,18 +600,21 @@
       }
     },
     {
-      "id": "18648028069055880",
-      "date": "2026-11-28",
-      "caption": "PAPO COM UM ASTRO DO FUTEBOL! 🔥😂\n\nTá chegando a hora da final entre Palmeiras e Estudiantes, e o Betão trocou uma ideia ",
-      "url": "https://www.instagram.com/reel/DgS6rZyBdVy/",
-      "tags": [],
+      "id": "17894839227454653",
+      "date": "2026-11-29",
+      "caption": "TINGA DEIXA TUDO IGUAL DE NOVO! ⚽️🟢⚪️\n\nEm linda jogada, com direito a assistência de gala do Josué, Tinga faz um belo go",
+      "url": "https://www.instagram.com/reel/DgVu1zltu81/",
+      "tags": [
+        "#charlafutebol",
+        "#fornerianocharla"
+      ],
       "type": "VIDEO",
-      "views": 86908,
-      "reach": 73519,
-      "likes": 2136,
-      "comments": 42,
-      "shares": 14,
-      "saves": 24,
+      "views": 7664,
+      "reach": 6071,
+      "likes": 278,
+      "comments": 5,
+      "shares": 2,
+      "saves": 1,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -664,12 +640,310 @@
       }
     },
     {
-      "id": "zxXf999-Ga0",
-      "date": "2026-11-28",
-      "caption": "FLUMINENSE x CRUZEIRO | AO VIVO | BRASILEIRÃO 2026 | Charla Futebol",
+      "id": "18102903806690445",
+      "date": "2026-11-29",
+      "caption": "VIRA O FLAMENGO! ⚽️🔴⚫️\n\nE é gol do craque do campeonato! Em bela jogada individual, Samuel Lino gingou e mandou pro fund",
+      "url": "https://www.instagram.com/reel/DgVtx7zBwNv/",
+      "tags": [
+        "#charlafutebol",
+        "#brahmanocharla"
+      ],
       "type": "VIDEO",
-      "views": 23747,
-      "likes": 296,
+      "views": 7262,
+      "reach": 6247,
+      "likes": 293,
+      "comments": 5,
+      "shares": 0,
+      "saves": 4,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18355647097248854",
+      "date": "2026-11-29",
+      "caption": "21 VEZES ELE! ⚽️\n\nPedro marca de pênalti, deixando tudo igual em Curitiba, e empatando também no topo da artilharia do c",
+      "url": "https://www.instagram.com/reel/DgVp2efBdAx/",
+      "tags": [
+        "#charlafutebol",
+        "#brahmanocharla"
+      ],
+      "type": "VIDEO",
+      "views": 4492,
+      "reach": 3720,
+      "likes": 95,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18103194074558951",
+      "date": "2026-11-29",
+      "caption": "JOSUÉ ABRE O PLACAR NO COUTO PEREIRA! 🟢⚪️\n\nEm jogada pelo lado esquerdo, o Coritiba marca o primeiro diante do Flamengo,",
+      "url": "https://www.instagram.com/reel/DgVloNLpJfk/",
+      "tags": [
+        "#charlafutebol",
+        "#brahmanocharla"
+      ],
+      "type": "VIDEO",
+      "views": 7751,
+      "reach": 6081,
+      "likes": 69,
+      "comments": 2,
+      "shares": 1,
+      "saves": 3,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "_EnATITOK10",
+      "date": "2026-11-29",
+      "caption": "BOTAFOGO x BAHIA | AO VIVO | BRASILEIRÃO 2026 | Charla Futebol",
+      "type": "VIDEO",
+      "views": 66328,
+      "likes": 719,
+      "comments": 1,
+      "shares": 10,
+      "saves": 0,
+      "watch_minutes": 114326,
+      "avg_view_duration_sec": 182,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "C5SL9YXze5k",
+      "date": "2026-11-29",
+      "caption": "👀O VAMP É O MELHOR DO BRASIL COMENTANDO E NEGOCIANDO CACHÊ, VALEU?! #MelittaNoCharla",
+      "type": "VIDEO",
+      "views": 8050,
+      "likes": 412,
+      "comments": 4,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "8NN3dwv72jQ",
+      "date": "2026-11-29",
+      "caption": "RODRIGO MACHADO DESABAFA APÓS MAIS UMA DERROTA VEXATÓRIA DO BOTAFOGO",
+      "type": "VIDEO",
+      "views": 83704,
+      "likes": 1447,
+      "comments": 168,
+      "shares": 4,
+      "saves": 0,
+      "watch_minutes": 53044,
+      "avg_view_duration_sec": 286,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "la6GWfR1LCE",
+      "date": "2026-11-29",
+      "caption": "DESESPERO! BOTAFOGO PERDE PARA O BAHIA E SE COMPLICA NO BRASILEIRÃO!",
+      "type": "VIDEO",
+      "views": 2840,
+      "likes": 45,
+      "comments": 1,
+      "shares": 1,
+      "saves": 0,
+      "watch_minutes": 563,
+      "avg_view_duration_sec": 60,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "VT2khmkzW8E",
+      "date": "2026-11-29",
+      "caption": "BRUNO CANTARELLI NARRA O TÍTULO DO PALMEIRAS NA LIBERTADORES",
+      "type": "VIDEO",
+      "views": 37029,
+      "likes": 1609,
+      "comments": 67,
+      "shares": 13,
+      "saves": 0,
+      "watch_minutes": 5494,
+      "avg_view_duration_sec": 65,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "LIvv9beQfjY",
+      "date": "2026-11-29",
+      "caption": "CORITIBA x FLAMENGO | AO VIVO | BRASILEIRÃO 2026 | Charla Futebol",
+      "type": "VIDEO",
+      "views": 50299,
+      "likes": 348,
       "comments": 0,
       "shares": 0,
       "saves": 0,
@@ -700,46 +974,46 @@
       }
     },
     {
-      "id": "8uQQRP0rGaI",
-      "date": "2026-11-28",
-      "caption": "A VOLTA DO GABIGOL SERIA UMA BOA PARA O FLAMENGO?",
+      "id": "WwUXFgIRImo",
+      "date": "2026-11-29",
+      "caption": "RODRIGO MACHADO ANALISA A TEMPORADA DO FLAMENGO",
       "type": "VIDEO",
-      "views": 10013,
-      "likes": 128,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "I4bd_jr73Oc",
-      "date": "2026-11-28",
-      "caption": "QUAL GESTÃO FAZ UM TRABALHO MELHOR: PALMEIRAS OU FLAMENGO?",
-      "type": "VIDEO",
-      "views": 3230,
+      "views": 2409,
       "likes": 33,
+      "comments": 5,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "so9xj3c4zS8",
+      "date": "2026-11-29",
+      "caption": "FLAMENGO JÁ ESTÁ PLANEJANDO A PRÓXIMA TEMPORADA?",
+      "type": "VIDEO",
+      "views": 4080,
+      "likes": 57,
       "comments": 0,
       "shares": 0,
       "saves": 0,
@@ -768,217 +1042,13 @@
       }
     },
     {
-      "id": "s6Z30ohzzOA",
-      "date": "2026-11-28",
-      "caption": "QUEM VAI SER O GRANDE CAMPEÃO DA LIBERTADORES?",
+      "id": "gLPOwDoOIHk",
+      "date": "2026-11-29",
+      "caption": "FLAMENGO E CORITIBA EMPATAM EM JOGO AGITADO NO COUTO PEREIRA",
       "type": "VIDEO",
-      "views": 1325,
-      "likes": 13,
+      "views": 738,
+      "likes": 26,
       "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "ynFN8ntA-Q4",
-      "date": "2026-11-28",
-      "caption": "CANTARELLI MOSTRA O CLIMA EM MONTEVIDÉU PARA A FINAL DA LIBERTADORES",
-      "type": "VIDEO",
-      "views": 12895,
-      "likes": 226,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "bF10-wymHKI",
-      "date": "2026-11-28",
-      "caption": "SALDO DA TEMPORADA DO FLUMINENSE É POSITIVO?",
-      "type": "VIDEO",
-      "views": 2813,
-      "likes": 49,
-      "comments": 8,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "59lcd-ovvUg",
-      "date": "2026-11-28",
-      "caption": "FLUMINENSE DEVE RENOVAR COM O CANO PARA 2027?",
-      "type": "VIDEO",
-      "views": 6196,
-      "likes": 127,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "_TxkPu9fAJY",
-      "date": "2026-11-28",
-      "caption": "GABRIEL ORPHÃO, REPÓRTER DO PAPARAZZO RUBRO-NEGRO",
-      "type": "VIDEO",
-      "views": 3358,
-      "likes": 38,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "vK-hZpMCmZQ",
-      "date": "2026-11-28",
-      "caption": "PALMEIRAS x ESTUDIANTES | AO VIVO | FINAL DA LIBERTADORES 2026 | DIRETO DO ESTÁDIO | Charla Futebol",
-      "type": "VIDEO",
-      "views": 27245,
-      "likes": 484,
-      "comments": 8,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "Om1DgxjOS_w",
-      "date": "2026-11-28",
-      "caption": " CANTARELLI E JOANNA DE ASSIS ANALISAM O TÍTULO DA LIBERTADORES DO PALMEIRAS",
-      "type": "VIDEO",
-      "views": 8634,
-      "likes": 315,
-      "comments": 9,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
