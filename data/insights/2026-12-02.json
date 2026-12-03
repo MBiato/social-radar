@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-04T17:47:12.948273",
-  "date": "2026-11-03",
+  "generated_at": "2026-12-03T12:19:03.646440",
+  "date": "2026-12-02",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 11,
+    "total_posts": 12,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,79 +12,85 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18099003023440459",
-    "melhor_post_caption": "É DIA DE JOGO DO NORTHAMPTON TOWN! 🔥\n\nDiretamente do estádio, Enzo Grisalho falou do confronto de ho",
-    "melhor_post_views": 9821,
+    "melhor_post_id": "17996406132119124",
+    "melhor_post_caption": "EM QUE MOMENTO O SKATE FUROU A BOLHA? 🛹\n\nPedro Barros e Vini Sardi falaram do momento em que, na opi",
+    "melhor_post_views": 4856,
     "sponsor_stats": {
       "#brahmanocharla": {
-        "posts": 6,
-        "views": 189328,
-        "likes": 7200,
-        "comments": 277
+        "posts": 4,
+        "views": 66154,
+        "likes": 2848,
+        "comments": 84
       },
       "#penaltynocharla": {
         "posts": 3,
-        "views": 74905,
-        "likes": 3824,
-        "comments": 153
+        "views": 50639,
+        "likes": 2511,
+        "comments": 83
       },
       "#assainocharla": {
         "posts": 3,
-        "views": 74905,
-        "likes": 3824,
-        "comments": 153
-      },
-      "#absolutnocharla": {
-        "posts": 3,
-        "views": 74905,
-        "likes": 3824,
-        "comments": 153
-      },
-      "#melittanocharla": {
-        "posts": 3,
-        "views": 114423,
-        "likes": 3376,
-        "comments": 124
-      },
-      "#fornerianocharla": {
-        "posts": 3,
-        "views": 114423,
-        "likes": 3376,
-        "comments": 124
+        "views": 37535,
+        "likes": 1294,
+        "comments": 29
       },
       "#granfinonocharla": {
-        "posts": 3,
-        "views": 114423,
-        "likes": 3376,
-        "comments": 124
+        "posts": 2,
+        "views": 22020,
+        "likes": 957,
+        "comments": 28
       },
-      "#777": {
+      "#charlanaboladeprata": {
         "posts": 1,
         "views": 0,
-        "likes": 379,
-        "comments": 13
+        "likes": 312,
+        "comments": 10
+      },
+      "#melittanocharla": {
+        "posts": 1,
+        "views": 28619,
+        "likes": 1554,
+        "comments": 55
+      },
+      "#fornerianocharla": {
+        "posts": 2,
+        "views": 44134,
+        "likes": 1891,
+        "comments": 56
+      },
+      "#789": {
+        "posts": 1,
+        "views": 0,
+        "likes": 82,
+        "comments": 2
+      },
+      "#absolutnocharla": {
+        "posts": 1,
+        "views": 15515,
+        "likes": 337,
+        "comments": 1
       }
     }
   },
   "posts": [
     {
-      "id": "18099003023440459",
-      "date": "2026-11-03",
-      "caption": "É DIA DE JOGO DO NORTHAMPTON TOWN! 🔥\n\nDiretamente do estádio, Enzo Grisalho falou do confronto de hoje contra o Oldham A",
-      "url": "https://www.instagram.com/reel/DfSXcw0tJox/",
+      "id": "17996406132119124",
+      "date": "2026-12-02",
+      "caption": "EM QUE MOMENTO O SKATE FUROU A BOLHA? 🛹\n\nPedro Barros e Vini Sardi falaram do momento em que, na opinião deles, o movime",
+      "url": "https://www.instagram.com/reel/DgduU8ShOy1/",
       "tags": [
         "#brahmanocharla",
         "#penaltynocharla",
         "#assainocharla",
-        "#absolutnocharla"
+        "#granfinonocharla"
       ],
       "type": "VIDEO",
-      "views": 9821,
-      "reach": 8057,
-      "likes": 296,
-      "comments": 1,
-      "shares": 5,
-      "saves": 6,
+      "views": 4856,
+      "reach": 3900,
+      "likes": 171,
+      "comments": 3,
+      "shares": 3,
+      "saves": 10,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -110,16 +116,18 @@
       }
     },
     {
-      "id": "18106987165994510",
-      "date": "2026-11-03",
-      "caption": "É DIA DE JOÃO SILVA NO CHARLA! 👏🏻\n\nO apresentador João Guilherme Silva, filho do Faustão, cola em nosso estúdio hoje pra",
-      "url": "https://www.instagram.com/p/DfSCobPMvIo/",
-      "tags": [],
+      "id": "17911587147332110",
+      "date": "2026-12-02",
+      "caption": "O CHARLA TÁ NA BOLA DE PRATA, MANÉ! ⚽️🤩\n\nÉ isso mesmo que você leu! Amanhã tem Charla ao vivo direto do Prêmio Bola de P",
+      "url": "https://www.instagram.com/p/Dgdq1bEBPeH/",
+      "tags": [
+        "#charlanaboladeprata"
+      ],
       "type": "IMAGE",
       "views": 0,
       "reach": 0,
-      "likes": 59,
-      "comments": 3,
+      "likes": 312,
+      "comments": 10,
       "shares": 0,
       "saves": 0,
       "platform": "instagram",
@@ -147,18 +155,18 @@
       }
     },
     {
-      "id": "18433069267145464",
-      "date": "2026-11-03",
-      "caption": "NOVIDADES NO CASO SEEDORF! 🚨\n\nMais um capítulo nessa novela que está agitando ainda mais os bastidores do Corinthians, e",
-      "url": "https://www.instagram.com/reel/DfTEPRwPty2/",
+      "id": "18123446161757051",
+      "date": "2026-12-02",
+      "caption": "PRATEADO FICOU CHATEADO COM O DÉLCIO? 😳\n\nNo Gente Nossa, Délcio Luiz contou pra gente do episódio envolvendo ele e Prate",
+      "url": "https://www.instagram.com/reel/DgdhGueBX_a/",
       "tags": [],
       "type": "VIDEO",
-      "views": 22320,
-      "reach": 16561,
-      "likes": 599,
-      "comments": 33,
-      "shares": 34,
-      "saves": 21,
+      "views": 9224,
+      "reach": 6592,
+      "likes": 282,
+      "comments": 0,
+      "shares": 8,
+      "saves": 4,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -184,23 +192,23 @@
       }
     },
     {
-      "id": "18111723803621629",
-      "date": "2026-11-03",
-      "caption": "A TV ABERTA CORRE RISCO DE ACABAR?\n\nA revelação da comunicação brasileira João Silva, falou sobre esse tema, que é um po",
-      "url": "https://www.instagram.com/reel/DfS7VpqxL1_/",
+      "id": "18120120317097225",
+      "date": "2026-12-02",
+      "caption": "“COM GERMÁN CANO, EU QUERO SER IRRACIONAL!” 👀🇭🇺\n\nNa charla de quinta de hoje, a renovação de Germán Cano com o Fluminens",
+      "url": "https://www.instagram.com/reel/DgdY0wAhcIR/",
       "tags": [
         "#brahmanocharla",
+        "#penaltynocharla",
         "#melittanocharla",
-        "#fornerianocharla",
-        "#granfinonocharla"
+        "#fornerianocharla"
       ],
       "type": "VIDEO",
-      "views": 31811,
-      "reach": 23704,
-      "likes": 649,
-      "comments": 15,
-      "shares": 6,
-      "saves": 17,
+      "views": 28619,
+      "reach": 18826,
+      "likes": 1554,
+      "comments": 55,
+      "shares": 56,
+      "saves": 34,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -226,148 +234,22 @@
       }
     },
     {
-      "id": "18126435184899058",
-      "date": "2026-11-03",
-      "caption": "A COMPARAÇÃO COM O PAI ATRAPALHA A CARREIRA DO JOÃO? 👀\n\nEssa pergunta todo mundo deve fazer a ele. Mas a resposta é dife",
-      "url": "https://www.instagram.com/reel/DfSxa97BwTC/",
-      "tags": [
-        "#brahmanocharla",
-        "#melittanocharla",
-        "#fornerianocharla",
-        "#granfinonocharla"
-      ],
-      "type": "VIDEO",
-      "views": 28640,
-      "reach": 21083,
-      "likes": 866,
-      "comments": 37,
-      "shares": 18,
-      "saves": 16,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18098780222227352",
-      "date": "2026-11-03",
-      "caption": "ELE NÃO SEGUIU O TIME DO PAI! 😳\n\nNo início da nossa Charla, João Silva contou sobre a sua relação com o futebol e o São ",
-      "url": "https://www.instagram.com/reel/DfSrvqiB0bX/",
-      "tags": [
-        "#brahmanocharla",
-        "#melittanocharla",
-        "#fornerianocharla",
-        "#granfinonocharla"
-      ],
-      "type": "VIDEO",
-      "views": 53972,
-      "reach": 36886,
-      "likes": 1861,
-      "comments": 72,
-      "shares": 83,
-      "saves": 65,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17973448953169273",
-      "date": "2026-11-03",
-      "caption": "VASCO PRECISA TER SENSO DE URGÊNCIA?\n\nBruno Azevedo falou na Charla de Quinta sobre a situação do Vasco no Brasileirão e",
-      "url": "https://www.instagram.com/reel/DfSo7ObvAQ6/",
+      "id": "17912452182669902",
+      "date": "2026-12-02",
+      "caption": "AQUI É NA RAÇA! 🛹🇧🇷\n\nPedro Barros e Vini Sardi falaram sobre o talento do brasileiro no esporte, e as principais diferen",
+      "url": "https://www.instagram.com/reel/DgdTpH4hSG-/",
       "tags": [
         "#brahmanocharla",
         "#penaltynocharla",
         "#assainocharla",
-        "#absolutnocharla"
+        "#granfinonocharla"
       ],
       "type": "VIDEO",
-      "views": 31392,
-      "reach": 23465,
-      "likes": 1528,
-      "comments": 86,
-      "shares": 34,
-      "saves": 19,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18111428096254833",
-      "date": "2026-11-03",
-      "caption": "COMO SERÁ O FINAL DE ANO DO VASCO? \n\nEnzo Grisalho falou do jogo de volta contra o Palmeiras, do apoio da torcida e tamb",
-      "url": "https://www.instagram.com/reel/DfSgHUvMl9Z/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#absolutnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 33692,
-      "reach": 25012,
-      "likes": 2000,
-      "comments": 66,
-      "shares": 25,
+      "views": 17164,
+      "reach": 13229,
+      "likes": 786,
+      "comments": 25,
+      "shares": 73,
       "saves": 18,
       "platform": "instagram",
       "analysis": {
@@ -394,17 +276,96 @@
       }
     },
     {
-      "id": "18024796892714718",
-      "date": "2026-11-03",
-      "caption": "Charla #777 - João Silva [Apresentador]\n\nO nosso convidado pra Charla de hoje é a revelação da comunicação brasileira Jo",
-      "url": "https://www.instagram.com/p/DfSb_ctBiMC/",
+      "id": "18160373377468481",
+      "date": "2026-12-02",
+      "caption": "Charla #789 - Pedro Barros e Vini Sardi [Skatistas]\n\nA Charla de hoje é com os atletas multicampeões no skate, contando ",
+      "url": "https://www.instagram.com/p/DgdNoBTNqSM/",
       "tags": [
-        "#777"
+        "#789"
       ],
       "type": "IMAGE",
       "views": 0,
       "reach": 0,
-      "likes": 379,
+      "likes": 82,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18361350286168640",
+      "date": "2026-12-02",
+      "caption": "“O FUTEBOL BRASILEIRO TEM DESSAS COISAS…”\n\nDiego Aguirre falou pra gente da situação do Internacional no Brasileirão, qu",
+      "url": "https://www.instagram.com/reel/DgdMxW9B4Dt/",
+      "tags": [
+        "#brahmanocharla",
+        "#absolutnocharla",
+        "#assainocharla",
+        "#fornerianocharla"
+      ],
+      "type": "VIDEO",
+      "views": 15515,
+      "reach": 11128,
+      "likes": 337,
+      "comments": 1,
+      "shares": 20,
+      "saves": 12,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17884545417545653",
+      "date": "2026-12-02",
+      "caption": "A VILA BELMIRO VAI PEGAR FOGO! 🔥🔥\n\nAchou que o Charla não estaria IN LOCO no jogo mais tenso da rodada? Achou errado, ot",
+      "url": "https://www.instagram.com/p/DgdHRgqOszE/",
+      "tags": [],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 242,
       "comments": 13,
       "shares": 0,
       "saves": 0,
@@ -433,13 +394,50 @@
       }
     },
     {
-      "id": "pYs2x7PK29c",
-      "date": "2026-11-03",
-      "caption": "FLAMENGO E VASCO SE PREPARAM PROS JOGOS DECISIVOS! QUEM LEVA A MELHOR? | CHARLA DE QUINTA #410",
+      "id": "18118458224274047",
+      "date": "2026-12-02",
+      "caption": "HOJE É DIA DE SKATE NO CHARLA! 🛹🔥\n\nA resenha de hoje é com o skatista Pedro Barros e o paraskatista Vini Sardi, com muit",
+      "url": "https://www.instagram.com/p/Dgc15T3Btbe/",
+      "tags": [],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 174,
+      "comments": 14,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "ZKMu-G7rGdI",
+      "date": "2026-12-02",
+      "caption": "GABIGOL PODE REBAIXAR O FOGÃO? JARDIM DARÁ ADEUS AO FLA! BOTO SAI JUNTO?",
       "type": "VIDEO",
-      "views": 33096,
-      "likes": 1034,
-      "comments": 6,
+      "views": 9212,
+      "likes": 134,
+      "comments": 0,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -467,13 +465,47 @@
       }
     },
     {
-      "id": "Z3RFVA6emew",
-      "date": "2026-11-03",
-      "caption": "ARBITRAGEM DESASTROSA EM SP? SALDIVIA NÃO JOGA EM SJ! EDU GASPAR NO MENGÃO?",
+      "id": "pEmywQ30ip0",
+      "date": "2026-12-02",
+      "caption": "Charla #789 - Vini Sardi e Pedro Barros [Skatistas]",
       "type": "VIDEO",
-      "views": 8369,
-      "likes": 82,
-      "comments": 0,
+      "views": 5927,
+      "likes": 79,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "OLBmInXdE-s",
+      "date": "2026-12-02",
+      "caption": "A ÚLTIMA RODADA VAI PEGAR FOGO! O QUE VAI SER DE BOTAFOGO E VASCO? | CHARLA DE QUINTA #432",
+      "type": "VIDEO",
+      "views": 46335,
+      "likes": 1593,
+      "comments": 2,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
