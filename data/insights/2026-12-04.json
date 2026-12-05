@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-06T17:12:48.135498",
-  "date": "2026-11-05",
+  "generated_at": "2026-12-05T18:38:49.796679",
+  "date": "2026-12-04",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 27,
+    "total_posts": 24,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,941 +12,485 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18034254707880844",
-    "melhor_post_caption": "\"GALERA, DESFRUTEM!\"\n\nBetão falou dos últimos anos do Flamengo e dos títulos conquistados com os últ",
-    "melhor_post_views": 29730,
+    "melhor_post_id": "18223731664347956",
+    "melhor_post_caption": "É MUITA RESENHA EM UM LUGAR SÓ! 🤩⚽️\n\nAssim foi a passagem do Charla na Bola de Prata ESPN 2026, com ",
+    "melhor_post_views": 18989,
     "sponsor_stats": {
-      "#brahmanocharla": {
-        "posts": 11,
-        "views": 374655,
-        "likes": 24954,
-        "comments": 554
-      },
-      "#penaltynocharla": {
-        "posts": 4,
-        "views": 99097,
-        "likes": 5884,
-        "comments": 186
-      },
-      "#assainocharla": {
-        "posts": 4,
-        "views": 99097,
-        "likes": 5884,
-        "comments": 186
-      },
-      "#melittanocharla": {
-        "posts": 5,
-        "views": 273349,
-        "likes": 15605,
-        "comments": 330
-      },
-      "#absolutnocharla": {
-        "posts": 2,
-        "views": 82623,
-        "likes": 5868,
-        "comments": 183
-      },
-      "#charlanopremiere": {
-        "posts": 6,
-        "views": 374067,
-        "likes": 18303,
-        "comments": 786
-      },
-      "#charlafutebol": {
-        "posts": 6,
-        "views": 82874,
-        "likes": 8225,
-        "comments": 165
-      },
-      "#fornerianocharla": {
-        "posts": 2,
-        "views": 145734,
-        "likes": 6215,
-        "comments": 82
-      },
-      "#granfinonocharla": {
-        "posts": 2,
-        "views": 198431,
-        "likes": 10883,
-        "comments": 204
+      "#charlanaboladeprata": {
+        "posts": 7,
+        "views": 559262,
+        "likes": 37200,
+        "comments": 490
       }
     }
   },
   "posts": [
     {
-      "id": "18034254707880844",
-      "date": "2026-11-05",
-      "caption": "\"GALERA, DESFRUTEM!\"\n\nBetão falou dos últimos anos do Flamengo e dos títulos conquistados com os últimos trabalhos.\n\n#Br",
-      "url": "https://www.instagram.com/reel/DfXewaktYLF/",
+      "id": "18223731664347956",
+      "date": "2026-12-04",
+      "caption": "É MUITA RESENHA EM UM LUGAR SÓ! 🤩⚽️\n\nAssim foi a passagem do Charla na Bola de Prata ESPN 2026, com aqueles que fizeram ",
+      "url": "https://www.instagram.com/reel/DgiSVLhBykF/",
       "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
+        "#charlanaboladeprata"
       ],
       "type": "VIDEO",
-      "views": 29730,
-      "reach": 18906,
-      "likes": 2197,
-      "comments": 102,
-      "shares": 223,
-      "saves": 24,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17896735752426597",
-      "date": "2026-11-05",
-      "caption": "O FLAMENGUISTA É SOBERBO? 👀\n\nDepois da vitória do Mengão ontem contra o Grêmio, que deixou o time cada vez mais líder, b",
-      "url": "https://www.instagram.com/reel/DfXLGYRMaBz/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#absolutnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 24179,
-      "reach": 16086,
-      "likes": 1162,
-      "comments": 60,
-      "shares": 124,
-      "saves": 24,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17941717878401025",
-      "date": "2026-11-05",
-      "caption": "COMEMORA E RESPIRA, TORCEDOR! 🔥\n\nO Fogão venceu o Galo, ganhou três pontos muito importantes e o Cantarelli falou no api",
-      "url": "https://www.instagram.com/reel/DfWC0T5BRgP/",
-      "tags": [
-        "#charlanopremiere"
-      ],
-      "type": "VIDEO",
-      "views": 41240,
-      "reach": 30079,
-      "likes": 5125,
-      "comments": 156,
-      "shares": 165,
-      "saves": 37,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18053949167810833",
-      "date": "2026-11-05",
-      "caption": "TEM DIA QUE É NOITE...\n\nMatheus Martins tentou duas vezes, mas o gol não saiu. Se liga nos lances!\n\n#CharlaNoPremiere",
-      "url": "https://www.instagram.com/reel/DfWAUGTvban/",
-      "tags": [
-        "#charlanopremiere"
-      ],
-      "type": "VIDEO",
-      "views": 95544,
-      "reach": 59455,
-      "likes": 3596,
-      "comments": 442,
-      "shares": 362,
-      "saves": 33,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18175733596460211",
-      "date": "2026-11-05",
-      "caption": "AQUI O CARPETE CHOROU! 😂\n\nFica aqui a nossa solidariedade ao pequeno copo de café que DESPENCOU da mesa durante o gol do",
-      "url": "https://www.instagram.com/reel/DfV7iU_B3F1/",
-      "tags": [
-        "#charlanopremiere"
-      ],
-      "type": "VIDEO",
-      "views": 123315,
-      "reach": 88230,
-      "likes": 5409,
-      "comments": 102,
-      "shares": 242,
-      "saves": 77,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18640550551038480",
-      "date": "2026-11-05",
-      "caption": "O GOL DO FOGÃO!\n\nEdenilson recebeu o passe dentro da área, bateu cruzado e colocou o Botafogo na frente no confronto. Re",
-      "url": "https://www.instagram.com/reel/DfV7EXZhxh9/",
-      "tags": [
-        "#charlanopremiere"
-      ],
-      "type": "VIDEO",
-      "views": 36265,
-      "reach": 28185,
-      "likes": 2877,
-      "comments": 60,
-      "shares": 134,
-      "saves": 17,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18119635549953787",
-      "date": "2026-11-05",
-      "caption": "O TÍTULO BRASILEIRO TÁ MAIS PERTO DO QUE NUNCA?\n\nMatheus Emanuel elogiou a postura do Flamengo diante do Grêmio, no Mara",
-      "url": "https://www.instagram.com/reel/DfV2xQwPrJq/",
-      "tags": [
-        "#brahmanocharla",
-        "#charlafutebol"
-      ],
-      "type": "VIDEO",
-      "views": 13696,
-      "reach": 10080,
-      "likes": 677,
-      "comments": 85,
-      "shares": 17,
-      "saves": 13,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18249688411311054",
-      "date": "2026-11-05",
-      "caption": "SE FOR OLHAR, A TRAVE TÁ BALANÇANDO ATÉ AGORA!\n\nQue BOMBA soltou o Tiquinho de esquerda, mas a bola bateu no travessão e",
-      "url": "https://www.instagram.com/reel/DfV2d0GRVPH/",
-      "tags": [
-        "#charlanopremiere"
-      ],
-      "type": "VIDEO",
-      "views": 68537,
-      "reach": 42559,
-      "likes": 827,
-      "comments": 17,
-      "shares": 7,
-      "saves": 5,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18089100344686201",
-      "date": "2026-11-05",
-      "caption": "O VASCO RESPIRA MAIS ALIVIADO?\n\nBruno Azevedo destacou a importância da vitória do Gigante da Colina diante do Athletico",
-      "url": "https://www.instagram.com/reel/DfV0OGAMzt0/",
-      "tags": [
-        "#brahmanocharla",
-        "#charlafutebol"
-      ],
-      "type": "VIDEO",
-      "views": 34932,
-      "reach": 25037,
-      "likes": 4497,
-      "comments": 39,
-      "shares": 41,
-      "saves": 27,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17936204988406828",
-      "date": "2026-11-05",
-      "caption": "QUE FESTA NO NILTON SANTOS!\n\nO Fogão precisa do apoio da torcida e foi recebido dessa forma. Vem que o jogo tá bom demai",
-      "url": "https://www.instagram.com/reel/DfVzcqaRFUi/",
-      "tags": [
-        "#charlanopremiere"
-      ],
-      "type": "VIDEO",
-      "views": 9166,
-      "reach": 6917,
-      "likes": 469,
-      "comments": 9,
-      "shares": 9,
-      "saves": 1,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18109431518258516",
-      "date": "2026-11-05",
-      "caption": "AMUZU DO CÉU, QUE GOLAÇO! \n\nNão tem jeito, gol de falta é sempre um absurdo. Amuzu soltou uma bomba, acertou a gaveta e ",
-      "url": "https://www.instagram.com/reel/DfVvBWwgvWw/",
-      "tags": [
-        "#fornerianocharla",
-        "#charlafutebol"
-      ],
-      "type": "VIDEO",
-      "views": 5747,
-      "reach": 4869,
-      "likes": 38,
-      "comments": 1,
-      "shares": 1,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17877425805637168",
-      "date": "2026-11-05",
-      "caption": "O VASCO NÃO PARA DE MARCAR! 🔥🔥🔥\n\nFalta pela lateral, a bola foi cruzada na área do Furacão e Gabriel, subindo mais alto ",
-      "url": "https://www.instagram.com/reel/DfVt8FFPquL/",
-      "tags": [
-        "#brahmanocharla",
-        "#charlafutebol"
-      ],
-      "type": "VIDEO",
-      "views": 7925,
-      "reach": 6171,
-      "likes": 1031,
-      "comments": 14,
-      "shares": 15,
-      "saves": 11,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17910482178578304",
-      "date": "2026-11-05",
-      "caption": "VIRA, VIRA, VIROU! 🤯\n\nO Vasco voltou ligadaço no segundo tempo e Bruno Duarte, de cabeça, virou para o Gigante da Colina",
-      "url": "https://www.instagram.com/reel/DfVtRavhkWg/",
-      "tags": [
-        "#brahmanocharla",
-        "#charlafutebol"
-      ],
-      "type": "VIDEO",
-      "views": 12730,
-      "reach": 8961,
-      "likes": 1477,
-      "comments": 25,
-      "shares": 15,
-      "saves": 19,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18641892244020336",
-      "date": "2026-11-05",
-      "caption": "O VASCO EMPATA O JOGO!\n\nCruzamento na área do Furacão, a bola desviou no defensor e tirou qualquer chance de defesa do M",
-      "url": "https://www.instagram.com/reel/DfVs1ZJhWOy/",
-      "tags": [
-        "#brahmanocharla",
-        "#charlafutebol"
-      ],
-      "type": "VIDEO",
-      "views": 7844,
-      "reach": 6307,
-      "likes": 505,
-      "comments": 1,
-      "shares": 3,
-      "saves": 4,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17873166042643072",
-      "date": "2026-11-05",
-      "caption": "SENNA É O MAIOR PILOTO DE AUTOMOBILISMO DA HISTÓRIA? 🇧🇷🏎️\n\nCacá Bueno falou do inigualável Ayrton Senna, sobre sua intel",
-      "url": "https://www.instagram.com/reel/DfX0MCUMeNw/",
-      "tags": [
-        "#brahmanocharla",
-        "#granfinonocharla",
-        "#melittanocharla",
-        "#absolutnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 58444,
-      "reach": 39768,
-      "likes": 4706,
-      "comments": 123,
-      "shares": 437,
-      "saves": 139,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17940004683122763",
-      "date": "2026-11-05",
-      "caption": "QUEM NÃO AMA O NETO, TÁ VIVENDO ERRADO!\n\nO Craque Neto foi pauta na charla que tivemos com o apresentador João Silva. Co",
-      "url": "https://www.instagram.com/reel/DfXytS9BogY/",
-      "tags": [
-        "#brahmanocharla",
-        "#melittanocharla",
-        "#fornerianocharla",
-        "#granfinonocharla"
-      ],
-      "type": "VIDEO",
-      "views": 139987,
-      "reach": 94442,
-      "likes": 6177,
-      "comments": 81,
-      "shares": 105,
-      "saves": 156,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17955268272320604",
-      "date": "2026-11-05",
-      "caption": "MESMO COM A VIRADA, O VASCO FOI PREJUDICADO?\n\nA Charla de Quinta falou do lance envolvendo o Mycael e o Brenner no jogo ",
-      "url": "https://www.instagram.com/reel/DfXqtsxtoNy/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 34737,
-      "reach": 23511,
-      "likes": 1898,
-      "comments": 23,
-      "shares": 15,
-      "saves": 11,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18029493335698991",
-      "date": "2026-11-05",
-      "caption": "VITÓRIA QUE DÁ MAIS TRANQUILIDADE E CONFIANÇA?\n\nBruno Azevedo falou da virada do Gigante da Colina diante do Furacão e t",
-      "url": "https://www.instagram.com/reel/DfXqB_pALv2/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 10451,
-      "reach": 8116,
-      "likes": 627,
-      "comments": 1,
-      "shares": 2,
-      "saves": 9,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "EpQSPBxjuyU",
-      "date": "2026-11-05",
-      "caption": "FLAMENGO x GRÊMIO | AO VIVO | BRASILEIRÃO 2026 | Charla Futebol",
-      "type": "VIDEO",
-      "views": 66595,
-      "likes": 800,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "watch_minutes": 0,
-      "avg_view_duration_sec": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "4_BRhOzK434",
-      "date": "2026-11-05",
-      "caption": "ATHLETICO x VASCO | AO VIVO | BRASILEIRÃO 2026 | Charla Futebol",
-      "type": "VIDEO",
-      "views": 10798,
-      "likes": 294,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "watch_minutes": 0,
-      "avg_view_duration_sec": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "_djC7NA__ac",
-      "date": "2026-11-05",
-      "caption": "RAFFAEL SIQUEIRA, DO JORNADA 1902, NO CHARLA NA MIX",
-      "type": "VIDEO",
-      "views": 3831,
-      "likes": 99,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "fIrkXQiJ1Lk",
-      "date": "2026-11-05",
-      "caption": "BOTAFOGO VENCE O GALO E SE AFASTA DO Z4 DO BRASILEIRÃO",
-      "type": "VIDEO",
-      "views": 2923,
-      "likes": 57,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "QBxGIF51XX8",
-      "date": "2026-11-05",
-      "caption": "MATHEUS ANALISA A VITÓRIA DO FLAMENGO CONTRA O GRÊMIO",
-      "type": "VIDEO",
-      "views": 8127,
-      "likes": 247,
+      "views": 18989,
+      "reach": 15533,
+      "likes": 212,
       "comments": 4,
+      "shares": 2,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17900586279418257",
+      "date": "2026-12-04",
+      "caption": "\"ELES SAÍAM DA PRESSÃO COM FACILIDADE!\"\n\nPedro Geromel e Marcelo Grohe relembraram como foi a partida contra o Real Madr",
+      "url": "https://www.instagram.com/reel/DgiCzvwhNy0/",
+      "tags": [
+        "#charlanaboladeprata"
+      ],
+      "type": "VIDEO",
+      "views": 89465,
+      "reach": 61826,
+      "likes": 7090,
+      "comments": 72,
+      "shares": 1307,
+      "saves": 325,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17993910870089811",
+      "date": "2026-12-04",
+      "caption": "“O JOGADOR TEM QUE ENTENDER ONDE ELE TÁ!” 😳\n\nZico comentou sobre o momento e o patamar alcançado pelo Flamengo, com todo",
+      "url": "https://www.instagram.com/reel/DgiBgRzBmXi/",
+      "tags": [
+        "#charlanaboladeprata"
+      ],
+      "type": "VIDEO",
+      "views": 17876,
+      "reach": 12256,
+      "likes": 1250,
+      "comments": 35,
+      "shares": 31,
+      "saves": 22,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18132940147895392",
+      "date": "2026-12-04",
+      "caption": "SE LIGA NA NOSSA AGENDA DE JOGOS! 🔥⚽️\n\nSemana agitada, com direito a final da Copa do Brasil no Charla no Premiere. Não ",
+      "url": "https://www.instagram.com/p/Dgh7X5VBXSv/",
+      "tags": [],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 27,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18020379113752603",
+      "date": "2026-12-04",
+      "caption": "TITE NO REAL MADRID? 😳\n\nAndré Plihal, que cobriu o Corinthians e a seleção brasileira na era Tite, comentou com a gente ",
+      "url": "https://www.instagram.com/reel/Dgh4KezBZVE/",
+      "tags": [
+        "#charlanaboladeprata"
+      ],
+      "type": "VIDEO",
+      "views": 63222,
+      "reach": 39434,
+      "likes": 1603,
+      "comments": 102,
+      "shares": 79,
+      "saves": 85,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18116098735882529",
+      "date": "2026-12-04",
+      "caption": "CHEGOU A NOSSA AGENDA DA SEMANA! 🚀🔥\n\nSemana excepcional aqui no Charla Podcast! Muita resenha, e programas mais do que e",
+      "url": "https://www.instagram.com/p/Dgh3385uXCO/",
+      "tags": [],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 27,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18140749090659709",
+      "date": "2026-12-04",
+      "caption": "TODO O DESENROLO CARIOCA! 🤣🏆\n\nSamuel Lino, o craque do Brasileirão, contou os bastidores da operação do Flamengo pra lev",
+      "url": "https://www.instagram.com/reel/Dgi407EhooB/",
+      "tags": [
+        "#charlanaboladeprata"
+      ],
+      "type": "VIDEO",
+      "views": 159158,
+      "reach": 99599,
+      "likes": 12519,
+      "comments": 125,
+      "shares": 950,
+      "saves": 313,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18136997594505137",
+      "date": "2026-12-04",
+      "caption": "KAIO JORGE SAI OU FICA, MATHEUS? 👀\n\nO camisa 10 do Cabuloso, Matheus Pereira, falou sobre como seria importante a perman",
+      "url": "https://www.instagram.com/reel/DgiqSIdhAlC/",
+      "tags": [
+        "#charlanaboladeprata"
+      ],
+      "type": "VIDEO",
+      "views": 165542,
+      "reach": 108389,
+      "likes": 11373,
+      "comments": 84,
+      "shares": 464,
+      "saves": 367,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18117494375615059",
+      "date": "2026-12-04",
+      "caption": "PRA ONDE VAI RAFAEL GUANAES? 👀\n\nO treinador que colocou o Mirassol na Libertadores pela primeira vez em sua história, se",
+      "url": "https://www.instagram.com/p/DgipRhllfKN/",
+      "tags": [],
+      "type": "CAROUSEL_ALBUM",
+      "views": 0,
+      "reach": 0,
+      "likes": 546,
+      "comments": 19,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18456998347122123",
+      "date": "2026-12-04",
+      "caption": "E AÍ, TORCIDA DO MENGÃO? 👀\n\nSegundo o GE, a contratação tá bem próxima de acontecer e aqui vamos relembrar quando o Barr",
+      "url": "https://www.instagram.com/p/Dgil_UblYmW/",
+      "tags": [],
+      "type": "CAROUSEL_ALBUM",
+      "views": 0,
+      "reach": 0,
+      "likes": 888,
+      "comments": 30,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17887635969523367",
+      "date": "2026-12-04",
+      "caption": "“UM ANO PRA AGRADECER E DESFRUTAR!” 🙌🏼\n\nO artilheiro Pedro, na nossa resenha ao lado do ídolo Zico, falou um pouco sobre",
+      "url": "https://www.instagram.com/reel/DgifD8ch-RR/",
+      "tags": [
+        "#charlanaboladeprata"
+      ],
+      "type": "VIDEO",
+      "views": 45010,
+      "reach": 32656,
+      "likes": 3153,
+      "comments": 68,
+      "shares": 78,
+      "saves": 42,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17927529906449775",
+      "date": "2026-12-04",
+      "caption": "E O FUTURO DO FLAMENGO, COMO VAI SER? 👀\n\nJoanna de Assis traz informações sobre a busca do Rubro-Negro de três novos pro",
+      "url": "https://www.instagram.com/reel/DgiY5CSBOxr/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 456125,
+      "reach": 330310,
+      "likes": 26240,
+      "comments": 1027,
+      "shares": 2213,
+      "saves": 541,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "IrIIsw6zidU",
+      "date": "2026-12-04",
+      "caption": "SAMUEL LINO REVELA A SENSAÇÃO DE FAZER O GOL DO TÍTULO DO BRASILEIRÃO CONTRA O PALMEIRAS",
+      "type": "VIDEO",
+      "views": 5718,
+      "likes": 188,
+      "comments": 13,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -974,13 +518,13 @@
       }
     },
     {
-      "id": "GCYBQEXGdz4",
-      "date": "2026-11-05",
-      "caption": "BRUNO AZEVEDO VAI À LOUCURA APÓS VIRADA DO VASCO CONTRA O ATHLETICO-PR",
+      "id": "0gYaWwWHK-Q",
+      "date": "2026-12-04",
+      "caption": "SAMUEL LINO ABRE O CORAÇÃO E SE DECLARA AO FLAMENGO",
       "type": "VIDEO",
-      "views": 20513,
-      "likes": 662,
-      "comments": 21,
+      "views": 39436,
+      "likes": 1237,
+      "comments": 35,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1008,12 +552,182 @@
       }
     },
     {
-      "id": "xMnduSgddUM",
-      "date": "2026-11-05",
-      "caption": "FLAMENGO VENCE O GRÊMIO E DISPARA NA LIDERANÇA DO BRASILEIRÃO",
+      "id": "96bATizpUDE",
+      "date": "2026-12-04",
+      "caption": "ZICO FALA SOBRE A FASE DO FLAMENGO E MANDA UM RECADO AO ELENCO",
       "type": "VIDEO",
-      "views": 1399,
-      "likes": 34,
+      "views": 29629,
+      "likes": 606,
+      "comments": 7,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "HBldETSWtfU",
+      "date": "2026-12-04",
+      "caption": "PEDRO VAI ASSUMIR A LIDERANÇA DAS PRÓXIMAS GERAÇÕES DO FLAMENGO?",
+      "type": "VIDEO",
+      "views": 11053,
+      "likes": 330,
+      "comments": 5,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "5bOkKXH8t6I",
+      "date": "2026-12-04",
+      "caption": "RESENHA HISTÓRICA ENTRE PEDRO E ZICO NO CHARLA",
+      "type": "VIDEO",
+      "views": 37113,
+      "likes": 990,
+      "comments": 41,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "YOjAZpGEMls",
+      "date": "2026-12-04",
+      "caption": "SKATE DÁ DINHEIRO NO BRASIL?",
+      "type": "VIDEO",
+      "views": 567,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "4VuJNISPC70",
+      "date": "2026-12-04",
+      "caption": "IMPORTÂNCIA DAS OLIMPÍADAS PARA A VISIBILIDADE DO SKATE",
+      "type": "VIDEO",
+      "views": 2136,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "8_Z3Cry29N4",
+      "date": "2026-12-04",
+      "caption": "BRASIL ATINGIU UM NÍVEL ABSURDO NO SKATE MUNDIAL",
+      "type": "VIDEO",
+      "views": 390,
+      "likes": 8,
       "comments": 1,
       "shares": 0,
       "saves": 0,
@@ -1042,13 +756,13 @@
       }
     },
     {
-      "id": "n79Hh_1ouwM",
-      "date": "2026-11-05",
-      "caption": "NARRAÇÃO ABSURDA DA VITÓRIA ESPETACULAR DO VASCO EM CURITIBA",
+      "id": "kx9iFncj6L8",
+      "date": "2026-12-04",
+      "caption": "O NÍVEL ABSURDO DAS CRIANÇAS NO SKATE",
       "type": "VIDEO",
-      "views": 13396,
-      "likes": 678,
-      "comments": 21,
+      "views": 362,
+      "likes": 5,
+      "comments": 0,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1076,17 +790,83 @@
       }
     },
     {
-      "id": "0UGshHPkmdA",
-      "date": "2026-11-05",
-      "caption": "FLAMENGO VENCE E AUMENTA A DISTÂNCIA NA LIDERANÇA, VASCO VIRA E RESPIRA  |CHARLA DE QUINTA #412",
+      "id": "RFRtizaAzSQ",
+      "date": "2026-12-04",
+      "caption": "VINI SARDI RELEMBRA O SEU INÍCIO NO SKATE",
       "type": "VIDEO",
-      "views": 41121,
-      "likes": 1634,
-      "comments": 21,
+      "views": 363,
+      "likes": 5,
+      "comments": 0,
       "shares": 0,
       "saves": 0,
-      "watch_minutes": 0,
-      "avg_view_duration_sec": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "6Qp9D7jtN74",
+      "date": "2026-12-04",
+      "caption": "RIO DE JANEIRO RECEBE A COMPETIÇÃO MAIS IMPORTANTE DO SKATE MUNDIAL",
+      "type": "VIDEO",
+      "views": 481,
+      "likes": 31,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "SwkgyVQLmuc",
+      "date": "2026-12-04",
+      "caption": "TITE DE SAÍDA APÓS QUEDA? TEXTOR ATACA ABEL FERREIRA! ESPANHOL COMO CEO DO MENGÃO?",
+      "type": "VIDEO",
+      "views": 12075,
+      "likes": 188,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
       "platform": "youtube",
       "analysis": {
         "score": 5,
