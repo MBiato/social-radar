@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-07T16:07:54.273524",
-  "date": "2026-11-06",
+  "generated_at": "2026-12-06T18:33:42.359529",
+  "date": "2026-12-05",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 25,
+    "total_posts": 26,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,91 +12,40 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18179709319382356",
-    "melhor_post_caption": "O 2027 DO TRICOLOR É UM LIVRO EM BRANCO... \n\nMarcão vai continuar? O ídolo Fred vai subir para o pro",
-    "melhor_post_views": 17292,
+    "melhor_post_id": "18137691298794722",
+    "melhor_post_caption": "Charla #791 - Pré-jogo da Final da Copa do Brasil com Paulo Nunes [Especial Assaí]\n\nJá estamos no cl",
+    "melhor_post_views": 0,
     "sponsor_stats": {
-      "#brahmanocharla": {
-        "posts": 8,
-        "views": 169981,
-        "likes": 5514,
-        "comments": 182
-      },
-      "#assainocharla": {
-        "posts": 6,
-        "views": 149290,
-        "likes": 4931,
-        "comments": 169
-      },
-      "#absolutnocharla": {
-        "posts": 4,
-        "views": 75868,
-        "likes": 1926,
-        "comments": 112
-      },
-      "#fornerianocharla": {
-        "posts": 3,
-        "views": 59078,
-        "likes": 1443,
-        "comments": 100
-      },
-      "#granfinonocharla": {
+      "#791": {
         "posts": 1,
-        "views": 16790,
-        "likes": 483,
+        "views": 0,
+        "likes": 791,
         "comments": 12
       },
-      "#melittanocharla": {
+      "#assainocharla": {
         "posts": 4,
-        "views": 107002,
-        "likes": 3971,
-        "comments": 81
-      },
-      "#charlafutebol": {
-        "posts": 2,
-        "views": 3901,
-        "likes": 179,
-        "comments": 5
-      },
-      "#penaltynocharla": {
-        "posts": 3,
-        "views": 90212,
-        "likes": 3488,
-        "comments": 69
-      },
-      "#004": {
-        "posts": 1,
-        "views": 0,
-        "likes": 1201,
-        "comments": 9
-      },
-      "#778": {
-        "posts": 1,
-        "views": 0,
-        "likes": 181,
-        "comments": 7
+        "views": 89935,
+        "likes": 4249,
+        "comments": 45
       }
     }
   },
   "posts": [
     {
-      "id": "18179709319382356",
-      "date": "2026-11-06",
-      "caption": "O 2027 DO TRICOLOR É UM LIVRO EM BRANCO... \n\nMarcão vai continuar? O ídolo Fred vai subir para o profissional? Thiago Si",
-      "url": "https://www.instagram.com/reel/DfaDFQoBQ2g/",
+      "id": "18137691298794722",
+      "date": "2026-12-05",
+      "caption": "Charla #791 - Pré-jogo da Final da Copa do Brasil com Paulo Nunes [Especial Assaí]\n\nJá estamos no clima da final, direto",
+      "url": "https://www.instagram.com/p/DgkzKDEpi-k/",
       "tags": [
-        "#brahmanocharla",
-        "#assainocharla",
-        "#absolutnocharla",
-        "#fornerianocharla"
+        "#791"
       ],
-      "type": "VIDEO",
-      "views": 17292,
-      "reach": 12465,
-      "likes": 405,
-      "comments": 15,
-      "shares": 9,
-      "saves": 14,
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 791,
+      "comments": 12,
+      "shares": 0,
+      "saves": 0,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -122,16 +71,53 @@
       }
     },
     {
-      "id": "18004489739800804",
-      "date": "2026-11-06",
-      "caption": "APERTA O PLAY QUE É DIA DE TÉO JOSÉ NO CHARLA!\n\nO narrador e apresentador Téo José, dono de narrações históricas e vário",
-      "url": "https://www.instagram.com/p/DfaASkwv6Mq/",
+      "id": "18226578571343266",
+      "date": "2026-12-05",
+      "caption": "COMEÇANDO O SÁBADO COM O PAPO RETO DE MUG ARAGÃO! 👏🏼👏🏼\n\nNo papo com o Bom Gosto sobre o mundo da música e do samba, Mug ",
+      "url": "https://www.instagram.com/reel/DgkqPk_tcKr/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 120518,
+      "reach": 87827,
+      "likes": 9042,
+      "comments": 671,
+      "shares": 1255,
+      "saves": 307,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18060892670801833",
+      "date": "2026-12-05",
+      "caption": "O MELHOR PRÉ-JOGO DA FINAL DA COPA DO BRASIL É AQUI! ⚽️🏆\n\nHoje eu e você temos um compromisso: uma Charla, pré-final ent",
+      "url": "https://www.instagram.com/p/DgkjC4pONFn/",
       "tags": [],
       "type": "IMAGE",
       "views": 0,
       "reach": 0,
-      "likes": 150,
-      "comments": 2,
+      "likes": 120,
+      "comments": 1,
       "shares": 0,
       "saves": 0,
       "platform": "instagram",
@@ -159,22 +145,93 @@
       }
     },
     {
-      "id": "18400679431206529",
-      "date": "2026-11-06",
-      "caption": "O AUTOMOBILISMO TÁ MAIS SEGURO?\n\nUsando como exemplo o acidente do Grosjean, na Fórmula 1, Cacá Bueno falou das evoluçõe",
-      "url": "https://www.instagram.com/reel/DfZ66-VBLEN/",
+      "id": "17912376630327330",
+      "date": "2026-12-05",
+      "caption": "BOTAFOGO VAI SE LIVRAR DO REBAIXAMENTO? \n\nJoanna de Assis traz informações diretamente do STJD sobre esse pedido do Bota",
+      "url": "https://www.instagram.com/reel/DgkU69whikX/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 274596,
+      "reach": 195609,
+      "likes": 8140,
+      "comments": 1890,
+      "shares": 1463,
+      "saves": 352,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17952427779067116",
+      "date": "2026-12-05",
+      "caption": "ESCUTA AÍ QUEM SABE! 🤣\n\nCom toda sua experiência em finais de Copa do Brasil, Brabo Gordinho deu a fórmula do sucesso pr",
+      "url": "https://www.instagram.com/reel/Dglc48KhFUA/",
       "tags": [
-        "#brahmanocharla",
-        "#granfinonocharla",
-        "#melittanocharla",
-        "#absolutnocharla"
+        "#assainocharla"
       ],
       "type": "VIDEO",
-      "views": 16790,
-      "reach": 12515,
-      "likes": 483,
-      "comments": 12,
-      "shares": 7,
+      "views": 14638,
+      "reach": 11796,
+      "likes": 269,
+      "comments": 4,
+      "shares": 4,
+      "saves": 8,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18119364809519374",
+      "date": "2026-12-05",
+      "caption": "ALERTA DE RESENHA! 🚨🚨\n\nTeve encontro de torcedores durante o almoço da nossa equipe, e claro que rolou papo sobre a fina",
+      "url": "https://www.instagram.com/reel/DglXvV0B434/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 36260,
+      "reach": 29015,
+      "likes": 1325,
+      "comments": 28,
+      "shares": 15,
       "saves": 15,
       "platform": "instagram",
       "analysis": {
@@ -201,19 +258,58 @@
       }
     },
     {
-      "id": "17905611432601192",
-      "date": "2026-11-06",
-      "caption": "VAI TER MUITA GENTE DE OLHO NESSE JOGO! 👀\n\nVitória e Fluminense se enfrentam nesta sexta (6) em um jogo que interessa, e",
-      "url": "https://www.instagram.com/p/DfZ6RknB26h/",
+      "id": "17891700741488311",
+      "date": "2026-12-05",
+      "caption": "MOMENTO FOFURA NO CHARLA! 🥰🥰\n\nO nosso pré-jogo foi “invadido” pelo Jordan, um palmeirense mirim, fã do Paulo Nunes, que ",
+      "url": "https://www.instagram.com/reel/DglRDR0B4nQ/",
       "tags": [
-        "#charlafutebol"
+        "#assainocharla"
       ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 79,
-      "comments": 4,
-      "shares": 0,
+      "type": "VIDEO",
+      "views": 45025,
+      "reach": 31291,
+      "likes": 3033,
+      "comments": 29,
+      "shares": 68,
+      "saves": 57,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18159210040531748",
+      "date": "2026-12-05",
+      "caption": "E SE PAULO NUNES TIVESSE NA FINAL AMANHÃ? 🤔\n\nO Charla botou o Paulo Nunes em campo na final da Copa do Brasil, e ele bot",
+      "url": "https://www.instagram.com/reel/DglKZBGzSBp/",
+      "tags": [
+        "#assainocharla"
+      ],
+      "type": "VIDEO",
+      "views": 10268,
+      "reach": 7880,
+      "likes": 178,
+      "comments": 0,
+      "shares": 1,
       "saves": 0,
       "platform": "instagram",
       "analysis": {
@@ -240,21 +336,20 @@
       }
     },
     {
-      "id": "18134628670704340",
-      "date": "2026-11-06",
-      "caption": "SAVARINO ABRE O PLACAR PRO FLU NO BARRADÃO! ⚽️\n\nEm bela jogada pela direita com Guga e Canobbio, Savarino fez o desvio a",
-      "url": "https://www.instagram.com/reel/DfaycUJBuj8/",
+      "id": "17911705947599904",
+      "date": "2026-12-05",
+      "caption": "O PALMEIRAS VAI TIRAR O PÉ NA FINAL? 👀\n\nPaulo Nunes, com toda sua experiência em finais de Copa do Brasil, e com muita p",
+      "url": "https://www.instagram.com/reel/DglDKHgBY6N/",
       "tags": [
-        "#brahmanocharla",
-        "#charlafutebol"
+        "#assainocharla"
       ],
       "type": "VIDEO",
-      "views": 3901,
-      "reach": 3067,
-      "likes": 100,
-      "comments": 1,
-      "shares": 0,
-      "saves": 2,
+      "views": 20004,
+      "reach": 14171,
+      "likes": 769,
+      "comments": 12,
+      "shares": 11,
+      "saves": 16,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -280,105 +375,16 @@
       }
     },
     {
-      "id": "17878767720634248",
-      "date": "2026-11-06",
-      "caption": "O APRENDIZADO COM A EXPERIÊNCIA! 💡\n\nNa Charla com o Téo José, ele contou um pouco sobre os aprendizados que adquiriu ao ",
-      "url": "https://www.instagram.com/reel/DfapcaIp4Jn/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
-      ],
+      "id": "v2IEQSjagzw",
+      "date": "2026-12-05",
+      "caption": "TITE FORA DO FOGÃO! JARDINE SE APROXIMA DO MENGO! BARROCA ACERTOU COM O FLA?",
       "type": "VIDEO",
-      "views": 17227,
-      "reach": 11661,
-      "likes": 531,
-      "comments": 2,
-      "shares": 6,
-      "saves": 20,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17933240766161532",
-      "date": "2026-11-06",
-      "caption": "ESSA RESENHA É ABSURDA! KKKKKKKKKK\n\nUm preocupado com o carro, outro preocupado com organização... E o Maradona? Preocup",
-      "url": "https://www.instagram.com/reel/DfahD33g4EF/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 50703,
-      "reach": 33592,
-      "likes": 1902,
-      "comments": 36,
-      "shares": 373,
-      "saves": 112,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18130203538836230",
-      "date": "2026-11-06",
-      "caption": "TÁ NO AR O GENTE NOSSA #004 🎤📺\n\nA resenha da semana é com o Breno Bené e Júlia Batista, do Fruta do Pé. Um papo de sambi",
-      "url": "https://www.instagram.com/p/DfaduoevUyc/",
-      "tags": [
-        "#004"
-      ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 1201,
+      "views": 19319,
+      "likes": 448,
       "comments": 9,
       "shares": 0,
       "saves": 0,
-      "platform": "instagram",
+      "platform": "youtube",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -403,24 +409,16 @@
       }
     },
     {
-      "id": "18413215396095150",
-      "date": "2026-11-06",
-      "caption": "APRENDIZADO NA PRÁTICA!\n\nTéo José contou como foi seu início no automobilismo e falou bastidores de uma vez que narrou s",
-      "url": "https://www.instagram.com/reel/DfaWqcru41r/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
-      ],
+      "id": "IPem7mGsjfI",
+      "date": "2026-12-05",
+      "caption": "JOÃO PEDRO ME CONVIDOU PARA VER CHELSEA X MAN UNITED NO STAMFORD BRIDGE!",
       "type": "VIDEO",
-      "views": 22282,
-      "reach": 15482,
-      "likes": 1055,
-      "comments": 31,
-      "shares": 34,
-      "saves": 24,
-      "platform": "instagram",
+      "views": 10816,
+      "likes": 201,
+      "comments": 6,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -445,24 +443,16 @@
       }
     },
     {
-      "id": "18116105717031568",
-      "date": "2026-11-06",
-      "caption": "FLAMENGO E PALMEIRAS ESTÃO EM OUTRO NÍVEL?\n\nComparando com o que Senna e Prost fizerem na Fórmula 1, Joanna de Assis fal",
-      "url": "https://www.instagram.com/reel/DfaQcGhsdlL/",
-      "tags": [
-        "#brahmanocharla",
-        "#assainocharla",
-        "#absolutnocharla",
-        "#fornerianocharla"
-      ],
+      "id": "JRLa7arFFVw",
+      "date": "2026-12-05",
+      "caption": "OTÁVIO FALA SOBRE A SUA ADMIRAÇÃO PELO FÁBIO",
       "type": "VIDEO",
-      "views": 29660,
-      "reach": 19180,
-      "likes": 743,
-      "comments": 70,
-      "shares": 46,
-      "saves": 15,
-      "platform": "instagram",
+      "views": 5128,
+      "likes": 71,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -487,21 +477,16 @@
       }
     },
     {
-      "id": "17992781112114805",
-      "date": "2026-11-06",
-      "caption": "Charla #778 - Téo José\n\nNarrador e apresentador, dono de uma voz marcante e narrações históricas, Téo José é o convidado",
-      "url": "https://www.instagram.com/p/DfaLmTEM80M/",
-      "tags": [
-        "#778"
-      ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 181,
+      "id": "D3EQ9k_K2u0",
+      "date": "2026-12-05",
+      "caption": "A IMPORTÂNCIA DO ARTUR JORGE PARA A RECUPERAÇÃO DO CRUZEIRO NA TEMPORADA",
+      "type": "VIDEO",
+      "views": 20663,
+      "likes": 349,
       "comments": 7,
       "shares": 0,
       "saves": 0,
-      "platform": "instagram",
+      "platform": "youtube",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -526,24 +511,16 @@
       }
     },
     {
-      "id": "18386390851238171",
-      "date": "2026-11-06",
-      "caption": "TEMOS NOVIDADOS NO SANTOS!\n\nJoanna de Assis repercutiu na Charla de Quinta sobre o pai do Neymar ser o novo CEO do clube",
-      "url": "https://www.instagram.com/reel/DfaJ4rQNWsR/",
-      "tags": [
-        "#brahmanocharla",
-        "#assainocharla",
-        "#absolutnocharla",
-        "#fornerianocharla"
-      ],
+      "id": "W7T1anFOCzI",
+      "date": "2026-12-05",
+      "caption": "OTÁVIO REVELA A IMPORTÂNCIA DO CÁSSIO PARA A ASCENÇÃO DA SUA CARREIRA",
       "type": "VIDEO",
-      "views": 12126,
-      "reach": 8869,
-      "likes": 295,
-      "comments": 15,
-      "shares": 22,
-      "saves": 7,
-      "platform": "instagram",
+      "views": 2859,
+      "likes": 36,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -568,17 +545,49 @@
       }
     },
     {
-      "id": "TpPUlCoAjtg",
-      "date": "2026-11-06",
-      "caption": "FLUMINENSE JOGA PELA VAGA NO G4, VASCO SE PREPARA PRA SEMI DA COPA DO BRASIL | CHARLA DE QUINTA #413",
+      "id": "9bAlMd-FNf0",
+      "date": "2026-12-05",
+      "caption": "DODÔ ABRE O JOGO SOBRE O REBAIXAMENTO DO BOTAFOGO",
       "type": "VIDEO",
-      "views": 25950,
-      "likes": 876,
+      "views": 23556,
+      "likes": 321,
+      "comments": 30,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "h_t3Hw_Obks",
+      "date": "2026-12-05",
+      "caption": "KERWIN VARGAS CONTA OS BASTIDORES DO GOL MAIS BONITO DO BRASILEIRÃO",
+      "type": "VIDEO",
+      "views": 3918,
+      "likes": 31,
       "comments": 2,
       "shares": 0,
       "saves": 0,
-      "watch_minutes": 0,
-      "avg_view_duration_sec": 0,
       "platform": "youtube",
       "analysis": {
         "score": 5,
@@ -604,13 +613,13 @@
       }
     },
     {
-      "id": "RLSyhE9jjTk",
-      "date": "2026-11-06",
-      "caption": "BOTAFOGO VENCE E GANHA TRANQUILIDADE NO BRASILEIRÃO",
+      "id": "f5R9ZmpYXZw",
+      "date": "2026-12-05",
+      "caption": "LUCIANO JUBA E MATHEUS PEREIRA MERECEM MAIS OPORTUNIDADES NA SELEÇÃO BRASILEIRA?",
       "type": "VIDEO",
-      "views": 2565,
-      "likes": 65,
-      "comments": 5,
+      "views": 12066,
+      "likes": 255,
+      "comments": 9,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -638,13 +647,13 @@
       }
     },
     {
-      "id": "kGC5gG_utjQ",
-      "date": "2026-11-06",
-      "caption": "DISCUSSÃO SOBRE RELAÇÃO ENTRE PALMEIRAS E VASCO PEGA FOGO NO CHARLA",
+      "id": "60t2qVL9nj8",
+      "date": "2026-12-05",
+      "caption": "COMO O LUCIANO JUBA SE TORNOU O MELHOR LATERAL DO BRASILEIRÃO",
       "type": "VIDEO",
-      "views": 19165,
-      "likes": 486,
-      "comments": 147,
+      "views": 11016,
+      "likes": 243,
+      "comments": 7,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -672,114 +681,12 @@
       }
     },
     {
-      "id": "vqX2Ep6G55I",
-      "date": "2026-11-06",
-      "caption": "BRUNO AZEVEDO PROJETA A VOLTA ENTRE VASCO E PALMEIRAS PELA COPA DO BRASIL",
+      "id": "NFy8wc1WDW4",
+      "date": "2026-12-05",
+      "caption": "O PLANO DE ARTUR JORGE PARA FAZER O CRUZEIRO CAMPEÃO NOVAMENTE",
       "type": "VIDEO",
-      "views": 15362,
-      "likes": 356,
-      "comments": 29,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "TykYD77tMmU",
-      "date": "2026-11-06",
-      "caption": "VIRADA DO VASCO SOBRE O ATHLETICO DÁ ESPERANÇAS PARA A COPA DO BRASIL?",
-      "type": "VIDEO",
-      "views": 14071,
-      "likes": 383,
-      "comments": 15,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "oehBxlRuMss",
-      "date": "2026-11-06",
-      "caption": "BRUNO AZEVEDO VAI À LOUCURA APÓS MAIS UM ERRO DE ARBITRAGEM CONTRA O VASCO",
-      "type": "VIDEO",
-      "views": 3368,
-      "likes": 74,
-      "comments": 4,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "GLHIWPVwc2k",
-      "date": "2026-11-06",
-      "caption": "TODA A VERDADE SOBRE A RELAÇÃO DO PEDRO COM A TORCIDA DO FLAMENGO",
-      "type": "VIDEO",
-      "views": 4642,
-      "likes": 109,
+      "views": 41843,
+      "likes": 643,
       "comments": 17,
       "shares": 0,
       "saves": 0,
@@ -808,13 +715,13 @@
       }
     },
     {
-      "id": "xksL7v3WpzQ",
-      "date": "2026-11-06",
-      "caption": "LEONARDO JARDIM MERECE PERMANECER NO FLAMENGO PARA 2027?",
+      "id": "hqVTkbJFSbk",
+      "date": "2026-12-05",
+      "caption": "ANDRÉ PLIHAL RELEMBRA AS MELHORES HISTÓRIAS DO RESENHA ESPN 🤣🤣🤣",
       "type": "VIDEO",
-      "views": 5190,
-      "likes": 116,
-      "comments": 11,
+      "views": 37491,
+      "likes": 543,
+      "comments": 16,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -842,13 +749,13 @@
       }
     },
     {
-      "id": "JZODZN3tdWU",
-      "date": "2026-11-06",
-      "caption": "GEORGE ISRAEL E RODRIGO SANTOS NO CHARLA!",
+      "id": "t7Aah6o7Gk8",
+      "date": "2026-12-05",
+      "caption": "ANDRÉ PLIHAL ANALISA O TRABALHO DO TITE NO BOTAFOGO",
       "type": "VIDEO",
-      "views": 4249,
-      "likes": 79,
-      "comments": 0,
+      "views": 36748,
+      "likes": 310,
+      "comments": 26,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -876,117 +783,149 @@
       }
     },
     {
-      "id": "HatnPqxatk0",
-      "date": "2026-11-06",
-      "caption": "CARRASCAL É UM DOS MELHORES JOGADORES DO BRASILEIRÃO?",
+      "id": "WpkEb-u62QI",
+      "date": "2026-12-05",
+      "caption": "MARCELO GROHE RELEMBRA A SUA DEFESA HISTÓRICA NA SEMIFINAL DA LIBERTADORES",
       "type": "VIDEO",
-      "views": 2808,
-      "likes": 77,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "6H2A4nigumY",
-      "date": "2026-11-06",
-      "caption": "FLAMENGO TEVE SORTE NA RETA FINAL DO BRASILEIRÃO?",
-      "type": "VIDEO",
-      "views": 17559,
-      "likes": 392,
-      "comments": 39,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "_2Y9FahTnRc",
-      "date": "2026-11-06",
-      "caption": "Charla #778 - Téo José [Narrador e Apresentador]",
-      "type": "VIDEO",
-      "views": 15039,
-      "likes": 409,
-      "comments": 6,
-      "shares": 0,
-      "saves": 0,
-      "watch_minutes": 0,
-      "avg_view_duration_sec": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "bq_x0HmqvR8",
-      "date": "2026-11-06",
-      "caption": "RODA de SAMBA com FRUTA DO PÉ no GENTE NOSSA",
-      "type": "VIDEO",
-      "views": 2274,
-      "likes": 31,
+      "views": 1793,
+      "likes": 38,
       "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "qBoUlxcxFWw",
+      "date": "2026-12-05",
+      "caption": "TODA A VERDADE DE COMO FOI ENFRENTAR O REAL MADRID DE CRISTIANO RONALDO",
+      "type": "VIDEO",
+      "views": 11700,
+      "likes": 178,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "Jd2wxIFAfCQ",
+      "date": "2026-12-05",
+      "caption": "O DIA EM QUE O RENATO GAÚCHO LIGOU PARA O MESSI 🤣🤣🤣",
+      "type": "VIDEO",
+      "views": 22720,
+      "likes": 250,
+      "comments": 9,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "MtajcNYvb8k",
+      "date": "2026-12-05",
+      "caption": "A FESTA ABSURDA DA TORCIDA DO PALMEIRAS EM MONTEVIDÉU",
+      "type": "VIDEO",
+      "views": 78991,
+      "likes": 1410,
+      "comments": 34,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "aR9Oi4o5A7I",
+      "date": "2026-12-05",
+      "caption": "MARCELO GROHE REVELA O SEGREDO DE RENATO GAÚCHO PARA SALVAR O GRÊMIO DO REBAIXAMENTO",
+      "type": "VIDEO",
+      "views": 27365,
+      "likes": 290,
+      "comments": 10,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
