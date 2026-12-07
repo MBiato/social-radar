@@ -1,279 +1,275 @@
 {
-  "generated_at": "2026-11-30T23:08:52.469581",
-  "period_start": "2026-11-23",
-  "period_end": "2026-11-29",
-  "week_label": "2026-11-23 a 2026-11-29",
+  "generated_at": "2026-12-07T23:38:02.876934",
+  "period_start": "2026-11-30",
+  "period_end": "2026-12-06",
+  "week_label": "2026-11-30 a 2026-12-06",
   "metrics": {
-    "total_posts": 176,
-    "instagram_posts": 80,
-    "youtube_posts": 96,
-    "total_views": 5566802,
-    "total_likes": 239267,
-    "total_comments": 7362
+    "total_posts": 157,
+    "instagram_posts": 82,
+    "youtube_posts": 75,
+    "total_views": 8049210,
+    "total_likes": 334456,
+    "total_comments": 15204
   },
   "sponsor_stats": {
-    "#brahmanocharla": {
-      "posts": 28,
-      "views": 1675229,
-      "likes": 100913,
-      "comments": 2704,
-      "tag": "#brahmanocharla"
-    },
-    "#assainocharla": {
-      "posts": 9,
-      "views": 1308854,
-      "likes": 86999,
-      "comments": 2175,
-      "tag": "#assainocharla"
-    },
-    "#penaltynocharla": {
-      "posts": 6,
-      "views": 1248699,
-      "likes": 82251,
-      "comments": 2075,
-      "tag": "#penaltynocharla"
-    },
     "#charlanopremiere": {
-      "posts": 10,
-      "views": 700519,
-      "likes": 24986,
-      "comments": 783,
+      "posts": 15,
+      "views": 1375316,
+      "likes": 45056,
+      "comments": 2620,
       "tag": "#charlanopremiere"
     },
+    "#brahmanocharla": {
+      "posts": 18,
+      "views": 1134171,
+      "likes": 76614,
+      "comments": 3373,
+      "tag": "#brahmanocharla"
+    },
+    "#charlanaboladeprata": {
+      "posts": 12,
+      "views": 902025,
+      "likes": 61654,
+      "comments": 869,
+      "tag": "#charlanaboladeprata"
+    },
     "#charlafutebol": {
-      "posts": 24,
-      "views": 303634,
-      "likes": 8813,
-      "comments": 423,
+      "posts": 10,
+      "views": 789883,
+      "likes": 53328,
+      "comments": 2689,
       "tag": "#charlafutebol"
     },
-    "#charlanamix": {
-      "posts": 5,
-      "views": 282023,
-      "likes": 8074,
-      "comments": 523,
-      "tag": "#charlanamix"
-    },
-    "#absolutnocharla": {
-      "posts": 11,
-      "views": 214505,
-      "likes": 12402,
-      "comments": 182,
-      "tag": "#absolutnocharla"
+    "#penaltynocharla": {
+      "posts": 10,
+      "views": 384639,
+      "likes": 24726,
+      "comments": 764,
+      "tag": "#penaltynocharla"
     },
     "#melittanocharla": {
-      "posts": 6,
-      "views": 193507,
-      "likes": 11545,
-      "comments": 242,
+      "posts": 7,
+      "views": 333656,
+      "likes": 22535,
+      "comments": 684,
       "tag": "#melittanocharla"
     },
-    "#granfinonocharla": {
-      "posts": 3,
-      "views": 158052,
-      "likes": 12392,
-      "comments": 493,
-      "tag": "#granfinonocharla"
+    "#absolutnocharla": {
+      "posts": 7,
+      "views": 306389,
+      "likes": 20293,
+      "comments": 592,
+      "tag": "#absolutnocharla"
     },
     "#fornerianocharla": {
-      "posts": 8,
-      "views": 147261,
-      "likes": 8126,
-      "comments": 323,
+      "posts": 4,
+      "views": 245087,
+      "likes": 14740,
+      "comments": 991,
       "tag": "#fornerianocharla"
     },
-    "#publicidade": {
-      "posts": 1,
-      "views": 20948,
-      "likes": 1310,
-      "comments": 36,
-      "tag": "#publicidade"
+    "#assainocharla": {
+      "posts": 11,
+      "views": 213604,
+      "likes": 8126,
+      "comments": 195,
+      "tag": "#assainocharla"
     },
-    "#forneday": {
-      "posts": 1,
-      "views": 8564,
-      "likes": 187,
-      "comments": 2,
-      "tag": "#forneday"
+    "#charlanamix": {
+      "posts": 3,
+      "views": 84460,
+      "likes": 2086,
+      "comments": 8,
+      "tag": "#charlanamix"
     },
-    "#788": {
+    "#granfinonocharla": {
+      "posts": 2,
+      "views": 37034,
+      "likes": 1578,
+      "comments": 48,
+      "tag": "#granfinonocharla"
+    },
+    "#granfino": {
+      "posts": 1,
+      "views": 13949,
+      "likes": 613,
+      "comments": 32,
+      "tag": "#granfino"
+    },
+    "#791": {
       "posts": 1,
       "views": 0,
-      "likes": 738,
-      "comments": 8,
-      "tag": "#788"
+      "likes": 856,
+      "comments": 14,
+      "tag": "#791"
+    },
+    "#789": {
+      "posts": 1,
+      "views": 0,
+      "likes": 95,
+      "comments": 4,
+      "tag": "#789"
     }
   },
   "top_posts": [
     {
-      "id": "18051242213818787",
-      "date": "2026-11-24",
-      "caption": "“COMO É QUE EU VOU SOBREVIVER NA CHINA?” 😳\n\nEssa foi a pergunta que o Jeffinho se fez quando a proposta chegou. Mas cheg",
-      "url": "https://www.instagram.com/reel/DgI3CwTBt5t/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla"
-      ],
-      "type": "VIDEO",
-      "views": 835544,
-      "reach": 569457,
-      "likes": 54152,
-      "comments": 1265,
-      "shares": 9978,
-      "saves": 1905,
-      "platform": "instagram"
-    },
-    {
-      "id": "18098362079446970",
-      "date": "2026-11-23",
-      "caption": "SETE ANOS DE UM DIA PRA HISTÓRIA! 🥹🏆\n\nSão muitas histórias sobre esse dia inesquecível contadas aqui no Charla, e em tod",
-      "url": "https://www.instagram.com/reel/DgGW32PPO5l/",
+      "id": "17927529906449775",
+      "date": "2026-12-04",
+      "caption": "E O FUTURO DO FLAMENGO, COMO VAI SER? 👀\n\nJoanna de Assis traz informações sobre a busca do Rubro-Negro de três novos pro",
+      "url": "https://www.instagram.com/reel/DgiY5CSBOxr/",
       "tags": [],
       "type": "VIDEO",
-      "views": 341158,
-      "reach": 236658,
-      "likes": 42309,
-      "comments": 685,
-      "shares": 6469,
-      "saves": 1818,
+      "views": 513242,
+      "reach": 368582,
+      "likes": 28690,
+      "comments": 1087,
+      "shares": 2288,
+      "saves": 589,
       "platform": "instagram"
     },
     {
-      "id": "zbYhp8N9ug8",
-      "date": "2026-11-25",
-      "caption": "JEFFINHO REVELA COMO É O CHERKI NOS BASTIDORES",
-      "type": "VIDEO",
-      "views": 299743,
-      "likes": 2961,
-      "comments": 99,
-      "shares": 44,
-      "saves": 0,
-      "watch_minutes": 277712,
-      "avg_view_duration_sec": 161,
-      "platform": "youtube"
-    },
-    {
-      "id": "WzUS1BbPsU8",
-      "date": "2026-11-25",
-      "caption": "A REALIDADE QUE NINGUÉM SABE SOBRE MORAR NA CHINA",
-      "type": "VIDEO",
-      "views": 195310,
-      "likes": 2310,
-      "comments": 223,
-      "shares": 138,
-      "saves": 0,
-      "watch_minutes": 413757,
-      "avg_view_duration_sec": 302,
-      "platform": "youtube"
-    },
-    {
-      "id": "17982004419149897",
-      "date": "2026-11-24",
-      "caption": "“O TIME ERA UMA FAMÍLIA” 🥹🤩\n\nO clima no Botafogo de 2024 era bom demais, e dava pra sentir isso em campo. Todo mundo jog",
-      "url": "https://www.instagram.com/reel/DgIs_F4BZW3/",
+      "id": "17938782978410968",
+      "date": "2026-12-03",
+      "caption": "CANTARELLI DESABAFA SOBRE O REBAIXAMENTO DO BOTAFOGO!\n\n#BrahmaNoCharla #CharlaFutebol",
+      "url": "https://www.instagram.com/reel/DgeMumhBK9z/",
       "tags": [
         "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla"
+        "#charlafutebol"
       ],
       "type": "VIDEO",
-      "views": 152102,
-      "reach": 93274,
-      "likes": 11354,
-      "comments": 273,
-      "shares": 1111,
-      "saves": 341,
+      "views": 484816,
+      "reach": 335528,
+      "likes": 36596,
+      "comments": 1971,
+      "shares": 1198,
+      "saves": 898,
       "platform": "instagram"
     },
     {
-      "id": "18651542242062210",
-      "date": "2026-11-23",
-      "caption": "QUEM NÃO TAVA DE OLHO NA TV, PERDEU O GOL! 🤯\n\nNão deu tempo nem de pegar a bebida gelada! Com 11 segundos de jogo, o Vit",
-      "url": "https://www.instagram.com/reel/DgGj4ljBS7u/",
+      "id": "18136275367690017",
+      "date": "2026-12-01",
+      "caption": "JÁ PENSOU O GUANAES NO FLAMENGO? 👀\n\nQuando esteve conosco, Rafael Guanaes falou de qual técnico acha mais difícil enfren",
+      "url": "https://www.instagram.com/reel/DgbEUm4heQf/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 380617,
+      "reach": 269705,
+      "likes": 13923,
+      "comments": 362,
+      "shares": 1165,
+      "saves": 441,
+      "platform": "instagram"
+    },
+    {
+      "id": "17912376630327330",
+      "date": "2026-12-05",
+      "caption": "BOTAFOGO VAI SE LIVRAR DO REBAIXAMENTO? \n\nJoanna de Assis traz informações diretamente do STJD sobre esse pedido do Bota",
+      "url": "https://www.instagram.com/reel/DgkU69whikX/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 276480,
+      "reach": 196693,
+      "likes": 8172,
+      "comments": 1897,
+      "shares": 1463,
+      "saves": 346,
+      "platform": "instagram"
+    },
+    {
+      "id": "ozCAfloM-JM",
+      "date": "2026-12-03",
+      "caption": "BRUNO CANTARELLI REBATE CRÍTICAS E DESABAFA SOBRE O REBAIXAMENTO DO BOTAFOGO",
+      "type": "VIDEO",
+      "views": 265546,
+      "likes": 5222,
+      "comments": 766,
+      "shares": 148,
+      "saves": 0,
+      "watch_minutes": 646981,
+      "avg_view_duration_sec": 283,
+      "platform": "youtube"
+    },
+    {
+      "id": "17956352505346988",
+      "date": "2026-12-06",
+      "caption": "A ORIGEM DO PRIMEIRO GOL!\n\nVAR acionado no Estádio Mané Garrincha e pênalti marcado para o Verdão. A arbitragem acertou?",
+      "url": "https://www.instagram.com/reel/Dgnq3NcBVIi/",
       "tags": [
         "#charlanopremiere"
       ],
       "type": "VIDEO",
-      "views": 124767,
-      "reach": 77119,
-      "likes": 6395,
-      "comments": 112,
-      "shares": 348,
-      "saves": 89,
+      "views": 225408,
+      "reach": 153470,
+      "likes": 2528,
+      "comments": 1684,
+      "shares": 984,
+      "saves": 128,
       "platform": "instagram"
     },
     {
-      "id": "18134245547493575",
-      "date": "2026-11-24",
-      "caption": "QUANDO O NERVOSISMO BATE, É COMPLICADO...\n\nMatheus Bahia foi bater o escanteio para o Colorado e... Escorregou!\n\n#Charla",
-      "url": "https://www.instagram.com/reel/DgGo3AdhTVx/",
+      "id": "18140749090659709",
+      "date": "2026-12-04",
+      "caption": "TODO O DESENROLO CARIOCA! 🤣🏆\n\nSamuel Lino, o craque do Brasileirão, contou os bastidores da operação do Flamengo pra lev",
+      "url": "https://www.instagram.com/reel/Dgi407EhooB/",
+      "tags": [
+        "#charlanaboladeprata"
+      ],
+      "type": "VIDEO",
+      "views": 223301,
+      "reach": 143397,
+      "likes": 17127,
+      "comments": 160,
+      "shares": 1191,
+      "saves": 398,
+      "platform": "instagram"
+    },
+    {
+      "id": "17987525756898377",
+      "date": "2026-12-06",
+      "caption": "PALMEIRAS É CAMPEÃO DA COPA DO BRASIL 2026! 🏆\n\nPode soltar o grito de campeão de novo, torcedor! Com o placar de 2 a 1 d",
+      "url": "https://www.instagram.com/reel/Dgn2SgYBurB/",
       "tags": [
         "#charlanopremiere"
       ],
       "type": "VIDEO",
-      "views": 121338,
-      "reach": 77012,
-      "likes": 2155,
-      "comments": 133,
-      "shares": 1296,
-      "saves": 67,
+      "views": 208520,
+      "reach": 155744,
+      "likes": 17549,
+      "comments": 245,
+      "shares": 5189,
+      "saves": 308,
       "platform": "instagram"
     },
     {
-      "id": "18122402603586786",
-      "date": "2026-11-23",
-      "caption": "GUARDIOLA NO FLAMENGO? 👀\n\nJá imaginou, nação?! Alô diretoria, o homem tá no Brasil. Custa nada dar aquela ligadinha, né?",
-      "url": "https://www.instagram.com/reel/DgF7TREhr3E/",
+      "id": "18136997594505137",
+      "date": "2026-12-04",
+      "caption": "KAIO JORGE SAI OU FICA, MATHEUS? 👀\n\nO camisa 10 do Cabuloso, Matheus Pereira, falou sobre como seria importante a perman",
+      "url": "https://www.instagram.com/reel/DgiqSIdhAlC/",
       "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#granfinonocharla"
+        "#charlanaboladeprata"
       ],
       "type": "VIDEO",
-      "views": 114597,
-      "reach": 73724,
-      "likes": 8614,
-      "comments": 341,
-      "shares": 2938,
-      "saves": 178,
+      "views": 195174,
+      "reach": 129758,
+      "likes": 12942,
+      "comments": 97,
+      "shares": 494,
+      "saves": 374,
       "platform": "instagram"
     },
     {
-      "id": "17916274980484920",
-      "date": "2026-11-24",
-      "caption": "“EU ACHO QUE ELE MERECIA MUITO MAIS!”\n\nJoão Nogueira é subvalorizado? Diogo Nogueira falou sobre seu pai e outras person",
-      "url": "https://www.instagram.com/reel/DgJA_M-B_dz/",
-      "tags": [
-        "#charlanamix"
-      ],
+      "id": "18226578571343266",
+      "date": "2026-12-05",
+      "caption": "COMEÇANDO O SÁBADO COM O PAPO RETO DE MUG ARAGÃO! 👏🏼👏🏼\n\nNo papo com o Bom Gosto sobre o mundo da música e do samba, Mug ",
+      "url": "https://www.instagram.com/reel/DgkqPk_tcKr/",
+      "tags": [],
       "type": "VIDEO",
-      "views": 110605,
-      "reach": 86411,
-      "likes": 3327,
-      "comments": 98,
-      "shares": 173,
-      "saves": 121,
-      "platform": "instagram"
-    },
-    {
-      "id": "18081046682427783",
-      "date": "2026-11-24",
-      "caption": "FEZ O GOL E FICOU P*TO? 😳🤣\n\nAutor de um gol fundamental na campanha do título de 2024 na Libertadores, Jeffinho contou p",
-      "url": "https://www.instagram.com/reel/DgIh-EhBXJ8/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla"
-      ],
-      "type": "VIDEO",
-      "views": 107609,
-      "reach": 67894,
-      "likes": 5967,
-      "comments": 102,
-      "shares": 290,
-      "saves": 145,
+      "views": 184778,
+      "reach": 134671,
+      "likes": 13180,
+      "comments": 885,
+      "shares": 1876,
+      "saves": 467,
       "platform": "instagram"
     }
   ],

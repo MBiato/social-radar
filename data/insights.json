@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T18:33:42.359529",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-07T23:38:02.525612",
+  "date": "2026-12-06",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 26,
+    "total_posts": 25,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,113 +12,115 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18137691298794722",
-    "melhor_post_caption": "Charla #791 - Pré-jogo da Final da Copa do Brasil com Paulo Nunes [Especial Assaí]\n\nJá estamos no cl",
-    "melhor_post_views": 0,
+    "melhor_post_id": "17940196599415529",
+    "melhor_post_caption": "O GRÊMIO VAI SAIR COM O TÍTULO?\n\nDo que depender da empolgação e do clima da torcida fora do estádio",
+    "melhor_post_views": 13300,
     "sponsor_stats": {
-      "#791": {
-        "posts": 1,
-        "views": 0,
-        "likes": 791,
-        "comments": 12
+      "#charlanopremiere": {
+        "posts": 15,
+        "views": 1375316,
+        "likes": 45056,
+        "comments": 2620
       },
       "#assainocharla": {
-        "posts": 4,
-        "views": 89935,
-        "likes": 4249,
-        "comments": 45
+        "posts": 1,
+        "views": 10554,
+        "likes": 292,
+        "comments": 4
       }
     }
   },
   "posts": [
     {
-      "id": "18137691298794722",
-      "date": "2026-12-05",
-      "caption": "Charla #791 - Pré-jogo da Final da Copa do Brasil com Paulo Nunes [Especial Assaí]\n\nJá estamos no clima da final, direto",
-      "url": "https://www.instagram.com/p/DgkzKDEpi-k/",
+      "id": "17940196599415529",
+      "date": "2026-12-06",
+      "caption": "O GRÊMIO VAI SAIR COM O TÍTULO?\n\nDo que depender da empolgação e do clima da torcida fora do estádio, sim! Se liga como ",
+      "url": "https://www.instagram.com/reel/DgnfrTtBOOf/",
       "tags": [
-        "#791"
+        "#charlanopremiere"
       ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 791,
-      "comments": 12,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18226578571343266",
-      "date": "2026-12-05",
-      "caption": "COMEÇANDO O SÁBADO COM O PAPO RETO DE MUG ARAGÃO! 👏🏼👏🏼\n\nNo papo com o Bom Gosto sobre o mundo da música e do samba, Mug ",
-      "url": "https://www.instagram.com/reel/DgkqPk_tcKr/",
-      "tags": [],
       "type": "VIDEO",
-      "views": 120518,
-      "reach": 87827,
-      "likes": 9042,
-      "comments": 671,
-      "shares": 1255,
-      "saves": 307,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18060892670801833",
-      "date": "2026-12-05",
-      "caption": "O MELHOR PRÉ-JOGO DA FINAL DA COPA DO BRASIL É AQUI! ⚽️🏆\n\nHoje eu e você temos um compromisso: uma Charla, pré-final ent",
-      "url": "https://www.instagram.com/p/DgkjC4pONFn/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 120,
+      "views": 13300,
+      "reach": 9998,
+      "likes": 100,
       "comments": 1,
       "shares": 0,
+      "saves": 2,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17935789803162760",
+      "date": "2026-12-06",
+      "caption": "QUEM SAI COM O TÍTULO DA COPA DO BRASIL? 👀🏆\n\nÉ dia de Charla no Premiere para trazer todas as emoções de Grêmio e Palmei",
+      "url": "https://www.instagram.com/reel/DgnZnfiOkb-/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 12991,
+      "reach": 10670,
+      "likes": 257,
+      "comments": 22,
+      "shares": 3,
+      "saves": 2,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18164453329503853",
+      "date": "2026-12-06",
+      "caption": "HOJE TEM FINAL NO CHARLA NO PREMIERE! ⚽️🔥\n\nGrêmio e Palmeiras decidem o último título da temporada hoje, no Mané Garrinc",
+      "url": "https://www.instagram.com/p/DgnGHhKvSzD/",
+      "tags": [
+        "#charlanopremiere"
+      ],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 134,
+      "comments": 5,
+      "shares": 0,
       "saves": 0,
       "platform": "instagram",
       "analysis": {
@@ -145,57 +147,20 @@
       }
     },
     {
-      "id": "17912376630327330",
-      "date": "2026-12-05",
-      "caption": "BOTAFOGO VAI SE LIVRAR DO REBAIXAMENTO? \n\nJoanna de Assis traz informações diretamente do STJD sobre esse pedido do Bota",
-      "url": "https://www.instagram.com/reel/DgkU69whikX/",
-      "tags": [],
-      "type": "VIDEO",
-      "views": 274596,
-      "reach": 195609,
-      "likes": 8140,
-      "comments": 1890,
-      "shares": 1463,
-      "saves": 352,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17952427779067116",
-      "date": "2026-12-05",
-      "caption": "ESCUTA AÍ QUEM SABE! 🤣\n\nCom toda sua experiência em finais de Copa do Brasil, Brabo Gordinho deu a fórmula do sucesso pr",
-      "url": "https://www.instagram.com/reel/Dglc48KhFUA/",
+      "id": "18143446090622764",
+      "date": "2026-12-06",
+      "caption": "O DESAFIO DE HOJE É MAIOR? 👀\n\nAlém de encontrar um jogo mais aberto na final da Copa do Brasil de hoje, o Palmeiras aind",
+      "url": "https://www.instagram.com/reel/DgnB2dXhUlL/",
       "tags": [
         "#assainocharla"
       ],
       "type": "VIDEO",
-      "views": 14638,
-      "reach": 11796,
-      "likes": 269,
+      "views": 10554,
+      "reach": 8302,
+      "likes": 292,
       "comments": 4,
-      "shares": 4,
-      "saves": 8,
+      "shares": 1,
+      "saves": 5,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -221,18 +186,18 @@
       }
     },
     {
-      "id": "18119364809519374",
-      "date": "2026-12-05",
-      "caption": "ALERTA DE RESENHA! 🚨🚨\n\nTeve encontro de torcedores durante o almoço da nossa equipe, e claro que rolou papo sobre a fina",
-      "url": "https://www.instagram.com/reel/DglXvV0B434/",
+      "id": "18111048524367921",
+      "date": "2026-12-06",
+      "caption": "VAI TER CHOPP! 🍻\n\nSe liga no que está sendo preparado pra comemoração do Verdão. Alô, @brahmacerveja, o adm quer também!",
+      "url": "https://www.instagram.com/reel/Dgn_hoQBc86/",
       "tags": [],
       "type": "VIDEO",
-      "views": 36260,
-      "reach": 29015,
-      "likes": 1325,
-      "comments": 28,
-      "shares": 15,
-      "saves": 15,
+      "views": 129147,
+      "reach": 92688,
+      "likes": 4052,
+      "comments": 65,
+      "shares": 656,
+      "saves": 61,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -258,97 +223,19 @@
       }
     },
     {
-      "id": "17891700741488311",
-      "date": "2026-12-05",
-      "caption": "MOMENTO FOFURA NO CHARLA! 🥰🥰\n\nO nosso pré-jogo foi “invadido” pelo Jordan, um palmeirense mirim, fã do Paulo Nunes, que ",
-      "url": "https://www.instagram.com/reel/DglRDR0B4nQ/",
+      "id": "17911604538598975",
+      "date": "2026-12-06",
+      "caption": "UMA CENA QUE O TORCEDOR PALMEIRENSE NÃO CANSA DE VER!\n\n#CharlaNoPremiere",
+      "url": "https://www.instagram.com/reel/Dgn-HlZBehb/",
       "tags": [
-        "#assainocharla"
+        "#charlanopremiere"
       ],
       "type": "VIDEO",
-      "views": 45025,
-      "reach": 31291,
-      "likes": 3033,
-      "comments": 29,
-      "shares": 68,
-      "saves": 57,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18159210040531748",
-      "date": "2026-12-05",
-      "caption": "E SE PAULO NUNES TIVESSE NA FINAL AMANHÃ? 🤔\n\nO Charla botou o Paulo Nunes em campo na final da Copa do Brasil, e ele bot",
-      "url": "https://www.instagram.com/reel/DglKZBGzSBp/",
-      "tags": [
-        "#assainocharla"
-      ],
-      "type": "VIDEO",
-      "views": 10268,
-      "reach": 7880,
-      "likes": 178,
-      "comments": 0,
-      "shares": 1,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17911705947599904",
-      "date": "2026-12-05",
-      "caption": "O PALMEIRAS VAI TIRAR O PÉ NA FINAL? 👀\n\nPaulo Nunes, com toda sua experiência em finais de Copa do Brasil, e com muita p",
-      "url": "https://www.instagram.com/reel/DglDKHgBY6N/",
-      "tags": [
-        "#assainocharla"
-      ],
-      "type": "VIDEO",
-      "views": 20004,
-      "reach": 14171,
-      "likes": 769,
-      "comments": 12,
-      "shares": 11,
+      "views": 74790,
+      "reach": 45116,
+      "likes": 1280,
+      "comments": 72,
+      "shares": 35,
       "saves": 16,
       "platform": "instagram",
       "analysis": {
@@ -375,16 +262,21 @@
       }
     },
     {
-      "id": "v2IEQSjagzw",
-      "date": "2026-12-05",
-      "caption": "TITE FORA DO FOGÃO! JARDINE SE APROXIMA DO MENGO! BARROCA ACERTOU COM O FLA?",
+      "id": "18109200347341357",
+      "date": "2026-12-06",
+      "caption": "RAPAZ... 😳😳\n\n#CharlaNoPremiere",
+      "url": "https://www.instagram.com/reel/Dgn8GFABV41/",
+      "tags": [
+        "#charlanopremiere"
+      ],
       "type": "VIDEO",
-      "views": 19319,
-      "likes": 448,
-      "comments": 9,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 177740,
+      "reach": 109630,
+      "likes": 1133,
+      "comments": 35,
+      "shares": 8,
+      "saves": 21,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -409,16 +301,21 @@
       }
     },
     {
-      "id": "IPem7mGsjfI",
-      "date": "2026-12-05",
-      "caption": "JOÃO PEDRO ME CONVIDOU PARA VER CHELSEA X MAN UNITED NO STAMFORD BRIDGE!",
+      "id": "18107033951367565",
+      "date": "2026-12-06",
+      "caption": "POR FALTA DE ESFORÇO NÃO FOI, NÉ? 😅\n\n#CharlaNoPremiere",
+      "url": "https://www.instagram.com/reel/Dgn6Yk6B5Nt/",
+      "tags": [
+        "#charlanopremiere"
+      ],
       "type": "VIDEO",
-      "views": 10816,
-      "likes": 201,
-      "comments": 6,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 167842,
+      "reach": 110631,
+      "likes": 2283,
+      "comments": 71,
+      "shares": 34,
+      "saves": 48,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -443,16 +340,21 @@
       }
     },
     {
-      "id": "JRLa7arFFVw",
-      "date": "2026-12-05",
-      "caption": "OTÁVIO FALA SOBRE A SUA ADMIRAÇÃO PELO FÁBIO",
+      "id": "18065812295636354",
+      "date": "2026-12-06",
+      "caption": "SECOU O VERDÃO? SECOU ERRADO, OTÁRIO!\n\nO Palmeiras levanta, pela quinta vez em sua história, a taça do Copa do Brasil!\n\n",
+      "url": "https://www.instagram.com/reel/Dgn4FUsxSiT/",
+      "tags": [
+        "#charlanopremiere"
+      ],
       "type": "VIDEO",
-      "views": 5128,
-      "likes": 71,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 48854,
+      "reach": 40571,
+      "likes": 3193,
+      "comments": 46,
+      "shares": 810,
+      "saves": 47,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -477,16 +379,21 @@
       }
     },
     {
-      "id": "D3EQ9k_K2u0",
-      "date": "2026-12-05",
-      "caption": "A IMPORTÂNCIA DO ARTUR JORGE PARA A RECUPERAÇÃO DO CRUZEIRO NA TEMPORADA",
+      "id": "18200472718393747",
+      "date": "2026-12-06",
+      "caption": "\"SÓ FALTAVA ESSA!\"\n\nCâmera exclusiva do Charla que captou o Marlon Freitas falando isso ai pegar a taça. Confere aí!\n\n#C",
+      "url": "https://www.instagram.com/reel/Dgn3j2BhOp3/",
+      "tags": [
+        "#charlanopremiere"
+      ],
       "type": "VIDEO",
-      "views": 20663,
-      "likes": 349,
-      "comments": 7,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 79040,
+      "reach": 48752,
+      "likes": 1937,
+      "comments": 91,
+      "shares": 29,
+      "saves": 25,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -511,16 +418,21 @@
       }
     },
     {
-      "id": "W7T1anFOCzI",
-      "date": "2026-12-05",
-      "caption": "OTÁVIO REVELA A IMPORTÂNCIA DO CÁSSIO PARA A ASCENÇÃO DA SUA CARREIRA",
+      "id": "17987525756898377",
+      "date": "2026-12-06",
+      "caption": "PALMEIRAS É CAMPEÃO DA COPA DO BRASIL 2026! 🏆\n\nPode soltar o grito de campeão de novo, torcedor! Com o placar de 2 a 1 d",
+      "url": "https://www.instagram.com/reel/Dgn2SgYBurB/",
+      "tags": [
+        "#charlanopremiere"
+      ],
       "type": "VIDEO",
-      "views": 2859,
-      "likes": 36,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 208520,
+      "reach": 155744,
+      "likes": 17549,
+      "comments": 245,
+      "shares": 5189,
+      "saves": 308,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -545,16 +457,21 @@
       }
     },
     {
-      "id": "9bAlMd-FNf0",
-      "date": "2026-12-05",
-      "caption": "DODÔ ABRE O JOGO SOBRE O REBAIXAMENTO DO BOTAFOGO",
+      "id": "17967940128251541",
+      "date": "2026-12-06",
+      "caption": "O GOL DE HONRA DO TRICOLOR GAÚCHO!\n\nGrêmio cresceu muito na reta final do jogo, mas o empate não saiu. Se liga como foi ",
+      "url": "https://www.instagram.com/reel/Dgn1g_7g1FU/",
+      "tags": [
+        "#charlanopremiere"
+      ],
       "type": "VIDEO",
-      "views": 23556,
-      "likes": 321,
-      "comments": 30,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 67352,
+      "reach": 49098,
+      "likes": 2255,
+      "comments": 51,
+      "shares": 66,
+      "saves": 37,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -579,13 +496,319 @@
       }
     },
     {
-      "id": "h_t3Hw_Obks",
-      "date": "2026-12-05",
-      "caption": "KERWIN VARGAS CONTA OS BASTIDORES DO GOL MAIS BONITO DO BRASILEIRÃO",
+      "id": "18030605516945772",
+      "date": "2026-12-06",
+      "caption": "NÃO PRECISAVA DISSO... \n\nVitor Roque exagerou na força, o árbitro foi chamado no VAR e aplicou o cartão vermelho.\n\n#Char",
+      "url": "https://www.instagram.com/reel/Dgn0fMph8Rg/",
+      "tags": [
+        "#charlanopremiere"
+      ],
       "type": "VIDEO",
-      "views": 3918,
-      "likes": 31,
+      "views": 71215,
+      "reach": 45525,
+      "likes": 1607,
+      "comments": 91,
+      "shares": 119,
+      "saves": 34,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18137130895689544",
+      "date": "2026-12-06",
+      "caption": "O SEGUNDO DO VERDÃO!\n\nArias bateu cruzado e estufou a rede do Weverton. Primeiro tempo do Palmeiras foi avassalador!\n\n#C",
+      "url": "https://www.instagram.com/reel/DgnwL5XBKUV/",
+      "tags": [
+        "#charlanopremiere"
+      ],
+      "type": "VIDEO",
+      "views": 99548,
+      "reach": 75378,
+      "likes": 7682,
+      "comments": 132,
+      "shares": 1445,
+      "saves": 127,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18144424999713956",
+      "date": "2026-12-06",
+      "caption": "POR POUCO NÃO SAI MAIS UM!\n\nJogadaça do Arthur, que cruzou na cabeça do Flaco López, mas o atacante do Verdão cabeceou p",
+      "url": "https://www.instagram.com/reel/DgnvWjetzhh/",
+      "tags": [
+        "#charlanopremiere"
+      ],
+      "type": "VIDEO",
+      "views": 68939,
+      "reach": 47983,
+      "likes": 426,
       "comments": 2,
+      "shares": 5,
+      "saves": 10,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18210150103372344",
+      "date": "2026-12-06",
+      "caption": "FLACO É GELADO DEMAIS!\n\nApós a checagem do VAR, Flaco López assumiu a responsabilidade do pênalti e não deu qualquer cha",
+      "url": "https://www.instagram.com/reel/DgnrrmVPPEj/",
+      "tags": [
+        "#charlanopremiere"
+      ],
+      "type": "VIDEO",
+      "views": 47834,
+      "reach": 33550,
+      "likes": 2075,
+      "comments": 57,
+      "shares": 298,
+      "saves": 34,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17956352505346988",
+      "date": "2026-12-06",
+      "caption": "A ORIGEM DO PRIMEIRO GOL!\n\nVAR acionado no Estádio Mané Garrincha e pênalti marcado para o Verdão. A arbitragem acertou?",
+      "url": "https://www.instagram.com/reel/Dgnq3NcBVIi/",
+      "tags": [
+        "#charlanopremiere"
+      ],
+      "type": "VIDEO",
+      "views": 225408,
+      "reach": 153470,
+      "likes": 2528,
+      "comments": 1684,
+      "shares": 984,
+      "saves": 128,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17972805570198700",
+      "date": "2026-12-06",
+      "caption": "INVASÃO DA TORCIDA DO PALMEIRAS! \n\nLotando a arquibancada do Estádio Mané Garrincha, a torcida do Verdão tá fazendo muit",
+      "url": "https://www.instagram.com/reel/DgnjCn5twAe/",
+      "tags": [
+        "#charlanopremiere"
+      ],
+      "type": "VIDEO",
+      "views": 24934,
+      "reach": 19021,
+      "likes": 874,
+      "comments": 37,
+      "shares": 12,
+      "saves": 17,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "2szulTQwe7I",
+      "date": "2026-12-06",
+      "caption": "Charla #791 - Pré-jogo da Final da Copa do Brasil com Paulo Nunes [Especial Assaí]",
+      "type": "VIDEO",
+      "views": 24846,
+      "likes": 385,
+      "comments": 3,
+      "shares": 59,
+      "saves": 0,
+      "watch_minutes": 39204,
+      "avg_view_duration_sec": 240,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "9vZUvfxxfkc",
+      "date": "2026-12-06",
+      "caption": "ESQUENTA DA FINAL! QUEM VAI SER O CAMPEÃO DA COPA DO BRASIL? | CHARLA DE QUINTA #434",
+      "type": "VIDEO",
+      "views": 18481,
+      "likes": 360,
+      "comments": 1,
+      "shares": 1,
+      "saves": 0,
+      "watch_minutes": 0,
+      "avg_view_duration_sec": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "63A3If1RVQw",
+      "date": "2026-12-06",
+      "caption": "QUEM VAI GANHAR A COPA DO BRASIL?",
+      "type": "VIDEO",
+      "views": 3668,
+      "likes": 37,
+      "comments": 1,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -613,13 +836,13 @@
       }
     },
     {
-      "id": "f5R9ZmpYXZw",
-      "date": "2026-12-05",
-      "caption": "LUCIANO JUBA E MATHEUS PEREIRA MERECEM MAIS OPORTUNIDADES NA SELEÇÃO BRASILEIRA?",
+      "id": "-xnpAlaxKJ4",
+      "date": "2026-12-06",
+      "caption": "COMO É FALAR DE FUTEBOL COM HUMOR NA INTERNET?",
       "type": "VIDEO",
-      "views": 12066,
-      "likes": 255,
-      "comments": 9,
+      "views": 1746,
+      "likes": 18,
+      "comments": 0,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -647,13 +870,13 @@
       }
     },
     {
-      "id": "60t2qVL9nj8",
-      "date": "2026-12-05",
-      "caption": "COMO O LUCIANO JUBA SE TORNOU O MELHOR LATERAL DO BRASILEIRÃO",
+      "id": "pqiSGM7Sns0",
+      "date": "2026-12-06",
+      "caption": "OS MOTIVOS QUE PODEM FAZER O GRÊMIO CAMPEÃO DA COPA DO BRASIL",
       "type": "VIDEO",
-      "views": 11016,
-      "likes": 243,
-      "comments": 7,
+      "views": 2451,
+      "likes": 53,
+      "comments": 0,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -681,13 +904,13 @@
       }
     },
     {
-      "id": "NFy8wc1WDW4",
-      "date": "2026-12-05",
-      "caption": "O PLANO DE ARTUR JORGE PARA FAZER O CRUZEIRO CAMPEÃO NOVAMENTE",
+      "id": "TCWStilbXbY",
+      "date": "2026-12-06",
+      "caption": "PAULO NUNES REVELA AS SEMELHANÇAS ENTRE ABEL FERREIRA E FELIPÃO",
       "type": "VIDEO",
-      "views": 41843,
-      "likes": 643,
-      "comments": 17,
+      "views": 17127,
+      "likes": 147,
+      "comments": 5,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -715,217 +938,13 @@
       }
     },
     {
-      "id": "hqVTkbJFSbk",
-      "date": "2026-12-05",
-      "caption": "ANDRÉ PLIHAL RELEMBRA AS MELHORES HISTÓRIAS DO RESENHA ESPN 🤣🤣🤣",
+      "id": "DuSEZMzsrps",
+      "date": "2026-12-06",
+      "caption": "PALMEIRAS PENTACAMPEÃO DA COPA DO BRASIL COM A NARRAÇÃO DO BRUNO CANTARELLI!",
       "type": "VIDEO",
-      "views": 37491,
-      "likes": 543,
-      "comments": 16,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "t7Aah6o7Gk8",
-      "date": "2026-12-05",
-      "caption": "ANDRÉ PLIHAL ANALISA O TRABALHO DO TITE NO BOTAFOGO",
-      "type": "VIDEO",
-      "views": 36748,
-      "likes": 310,
+      "views": 14002,
+      "likes": 503,
       "comments": 26,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "WpkEb-u62QI",
-      "date": "2026-12-05",
-      "caption": "MARCELO GROHE RELEMBRA A SUA DEFESA HISTÓRICA NA SEMIFINAL DA LIBERTADORES",
-      "type": "VIDEO",
-      "views": 1793,
-      "likes": 38,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "qBoUlxcxFWw",
-      "date": "2026-12-05",
-      "caption": "TODA A VERDADE DE COMO FOI ENFRENTAR O REAL MADRID DE CRISTIANO RONALDO",
-      "type": "VIDEO",
-      "views": 11700,
-      "likes": 178,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "Jd2wxIFAfCQ",
-      "date": "2026-12-05",
-      "caption": "O DIA EM QUE O RENATO GAÚCHO LIGOU PARA O MESSI 🤣🤣🤣",
-      "type": "VIDEO",
-      "views": 22720,
-      "likes": 250,
-      "comments": 9,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "MtajcNYvb8k",
-      "date": "2026-12-05",
-      "caption": "A FESTA ABSURDA DA TORCIDA DO PALMEIRAS EM MONTEVIDÉU",
-      "type": "VIDEO",
-      "views": 78991,
-      "likes": 1410,
-      "comments": 34,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "aR9Oi4o5A7I",
-      "date": "2026-12-05",
-      "caption": "MARCELO GROHE REVELA O SEGREDO DE RENATO GAÚCHO PARA SALVAR O GRÊMIO DO REBAIXAMENTO",
-      "type": "VIDEO",
-      "views": 27365,
-      "likes": 290,
-      "comments": 10,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
