@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T21:46:55.851919",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-10T00:37:40.225463",
+  "date": "2026-12-09",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 18,
+    "total_posts": 11,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,61 +12,72 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "17891487624690720",
-    "melhor_post_caption": "\"BOTAFOGO PODEROSO FEZ MUITO MAL A VOCÊS!\" 👀\n\n#BrahmaNoCharla #PenaltyNoCharla #AssaiNoCharla #Melit",
-    "melhor_post_views": 65337,
+    "melhor_post_id": "18082028447758493",
+    "melhor_post_caption": "CALMA, CORAÇÃO! 😮‍💨🥲\n\n“Trovão” ao vivo, na voz e violão, é complicado, Dilsinho!\n\nNossa Charla nem a",
+    "melhor_post_views": 31319,
     "sponsor_stats": {
       "#brahmanocharla": {
         "posts": 2,
-        "views": 119577,
-        "likes": 4880,
-        "comments": 202
+        "views": 49047,
+        "likes": 3162,
+        "comments": 88
+      },
+      "#fornerianocharla": {
+        "posts": 2,
+        "views": 49047,
+        "likes": 3162,
+        "comments": 88
+      },
+      "#granfinonocharla": {
+        "posts": 2,
+        "views": 49047,
+        "likes": 3162,
+        "comments": 88
+      },
+      "#793": {
+        "posts": 1,
+        "views": 0,
+        "likes": 549,
+        "comments": 10
       },
       "#penaltynocharla": {
-        "posts": 2,
-        "views": 119577,
-        "likes": 4880,
-        "comments": 202
+        "posts": 3,
+        "views": 23889,
+        "likes": 1930,
+        "comments": 68
       },
-      "#assainocharla": {
-        "posts": 2,
-        "views": 119577,
-        "likes": 4880,
-        "comments": 202
-      },
-      "#melittanocharla": {
-        "posts": 2,
-        "views": 119577,
-        "likes": 4880,
-        "comments": 202
-      },
-      "#chatgptnocharla": {
+      "#792": {
         "posts": 1,
-        "views": 62175,
-        "likes": 2151,
-        "comments": 155
+        "views": 0,
+        "likes": 246,
+        "comments": 15
+      },
+      "#absolutnocharla": {
+        "posts": 1,
+        "views": 17728,
+        "likes": 531,
+        "comments": 8
       }
     }
   },
   "posts": [
     {
-      "id": "17891487624690720",
-      "date": "2026-12-07",
-      "caption": "\"BOTAFOGO PODEROSO FEZ MUITO MAL A VOCÊS!\" 👀\n\n#BrahmaNoCharla #PenaltyNoCharla #AssaiNoCharla #MelittaNoCharla",
-      "url": "https://www.instagram.com/reel/DgqbsbhB2fO/",
+      "id": "18082028447758493",
+      "date": "2026-12-09",
+      "caption": "CALMA, CORAÇÃO! 😮‍💨🥲\n\n“Trovão” ao vivo, na voz e violão, é complicado, Dilsinho!\n\nNossa Charla nem acabou e o adm tá com",
+      "url": "https://www.instagram.com/reel/DgvwHZcByzG/",
       "tags": [
         "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
+        "#fornerianocharla",
+        "#granfinonocharla"
       ],
       "type": "VIDEO",
-      "views": 65337,
-      "reach": 40412,
-      "likes": 3240,
-      "comments": 152,
-      "shares": 241,
-      "saves": 113,
+      "views": 31319,
+      "reach": 14132,
+      "likes": 2631,
+      "comments": 80,
+      "shares": 0,
+      "saves": 91,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -92,16 +103,172 @@
       }
     },
     {
-      "id": "18095692394689249",
-      "date": "2026-12-07",
-      "caption": "AGENDA DE PROGRAMAS DA SEMANA!",
-      "url": "https://www.instagram.com/p/DgqQR8zg86H/",
+      "id": "18133206073960371",
+      "date": "2026-12-09",
+      "caption": "Charla #793 - Dilsinho [Cantor]\n\nMais uma charla super especial hoje, com o responsável por alguns dos maiores sucessos ",
+      "url": "https://www.instagram.com/p/Dgvo4nkhval/",
+      "tags": [
+        "#793"
+      ],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 549,
+      "comments": 10,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18433390321150588",
+      "date": "2026-12-09",
+      "caption": "“A NOSSA RESPONSABILIDADE FOI GRANDE!”\n\nManoel Tobias e Vander Iacovino contaram pra gente do tamanho e da dificuldade d",
+      "url": "https://www.instagram.com/reel/Dgvlu-9BBiW/",
+      "tags": [
+        "#penaltynocharla"
+      ],
+      "type": "VIDEO",
+      "views": 16368,
+      "reach": 9749,
+      "likes": 1220,
+      "comments": 45,
+      "shares": 35,
+      "saves": 20,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18204637702382874",
+      "date": "2026-12-09",
+      "caption": "Charla #792 - Manoel Tobias & Vander Iacovino [Lendas do Futsal]\n\nHoje a Charla Especial da Penalty foi com as lendas do",
+      "url": "https://www.instagram.com/p/DgvjTMZE3LN/",
+      "tags": [
+        "#792"
+      ],
+      "type": "CAROUSEL_ALBUM",
+      "views": 0,
+      "reach": 0,
+      "likes": 246,
+      "comments": 15,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18107443262232773",
+      "date": "2026-12-09",
+      "caption": "QUAL JOGADOR DE CAMPO ERA UMA INSPIRAÇÃO PARA QUADRA? 🤔\n\nVander Iacovino lembrou de craques do futebol nacional, mas do ",
+      "url": "https://www.instagram.com/reel/DgvOeoTsqiY/",
+      "tags": [
+        "#penaltynocharla"
+      ],
+      "type": "VIDEO",
+      "views": 7521,
+      "reach": 5352,
+      "likes": 221,
+      "comments": 6,
+      "shares": 23,
+      "saves": 8,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17915128272304877",
+      "date": "2026-12-09",
+      "caption": "COMO É QUE VOCÊ FAZ UM NEGÓCIO DESSES, CHARLA?! 😮‍💨\n\nHoje tem ele, Dilsinho, no Charla Podcast. Muita resenha, muita his",
+      "url": "https://www.instagram.com/p/DgvN0-eBeNz/",
       "tags": [],
       "type": "IMAGE",
       "views": 0,
       "reach": 0,
-      "likes": 130,
-      "comments": 5,
+      "likes": 780,
+      "comments": 16,
       "shares": 0,
       "saves": 0,
       "platform": "instagram",
@@ -129,442 +296,98 @@
       }
     },
     {
-      "id": "18153819220559329",
-      "date": "2026-12-07",
-      "caption": "AGENDA DA CHARLA DE QUINTA DESSA SEMANA!",
-      "url": "https://www.instagram.com/p/DgqPDRoPsz-/",
-      "tags": [],
+      "id": "17921248599515043",
+      "date": "2026-12-09",
+      "caption": "HOJE É DIA DAS LENDAS DO FUTSAL NO CHARLA! 🔥🔥\n\nDaqui a pouco, estaremos ao vivo com Manoel Tobias e Vander Iacovino, em ",
+      "url": "https://www.instagram.com/p/DgvKOZFB1M-/",
+      "tags": [
+        "#penaltynocharla"
+      ],
       "type": "IMAGE",
       "views": 0,
       "reach": 0,
-      "likes": 335,
-      "comments": 26,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18076357883786877",
-      "date": "2026-12-07",
-      "caption": "\"O TITE PERDEU A COMISSÃO TÉCNICA DELE!\"\n\nA mesa da Charla de Quinta, junto com o Pedro Dep, debateu sobre o trabalho do",
-      "url": "https://www.instagram.com/reel/DgqKyDHv8iz/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 54240,
-      "reach": 36956,
-      "likes": 1640,
-      "comments": 50,
-      "shares": 36,
-      "saves": 51,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18141267553652974",
-      "date": "2026-12-07",
-      "caption": "VEM QUE TÁ COMEÇANDO A CHARLA DE QUINTA! 👀\n\nCom convidado especial, vamos iniciar a semana com o seu programa favorito. ",
-      "url": "https://www.instagram.com/reel/Dgp7NoptxTN/",
-      "tags": [],
-      "type": "VIDEO",
-      "views": 10555,
-      "reach": 8547,
-      "likes": 361,
-      "comments": 4,
-      "shares": 1,
-      "saves": 1,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18003631932020209",
-      "date": "2026-12-07",
-      "caption": "BETÃO TEM A MANHA, BELEZA? 😏😂\n\nAtenção pra aula do Betão de como fazer um date maneiro, respeitoso e com sensação de fin",
-      "url": "https://www.instagram.com/reel/Dgp0gY3h1w8/",
-      "tags": [
-        "#chatgptnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 62175,
-      "reach": 40495,
-      "likes": 2151,
-      "comments": 155,
-      "shares": 477,
-      "saves": 64,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "Z_GuLMmjwmg",
-      "date": "2026-12-07",
-      "caption": "A INFLUÊNCIA DO MONTENEGRO NO BOTAFOGO",
-      "type": "VIDEO",
-      "views": 4472,
-      "likes": 88,
-      "comments": 5,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "RmIckvYwg9k",
-      "date": "2026-12-07",
-      "caption": "PEDRO DEP DÁ DETALHES DAS FINANÇAS DO BOTAFOGO APÓS A ERA TEXTOR",
-      "type": "VIDEO",
-      "views": 12282,
-      "likes": 204,
-      "comments": 27,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "od2-A5ISTZ4",
-      "date": "2026-12-07",
-      "caption": "QUEM VAI SER O TREINADOR DO BOTAFOGO EM 2027?",
-      "type": "VIDEO",
-      "views": 19361,
-      "likes": 341,
-      "comments": 47,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "rJ2J5Maa8XU",
-      "date": "2026-12-07",
-      "caption": "PEDRO DEP REVELA DETALHES DA REFORMULAÇÃO DO ELENCO DO BOTAFOGO PARA A SÉRIE B",
-      "type": "VIDEO",
-      "views": 52434,
-      "likes": 1076,
-      "comments": 52,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "AzalR0fzVtY",
-      "date": "2026-12-07",
-      "caption": "QUEM SÃO OS PRINCIPAIS CULPADOS PELO REBAIXAMENTO DO BOTAFOGO?",
-      "type": "VIDEO",
-      "views": 92447,
-      "likes": 1397,
-      "comments": 142,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "Ms3fWYB7omM",
-      "date": "2026-12-07",
-      "caption": "QUAIS SÃO OS GRANDES PROBLEMAS DAS SAFs NO BRASIL?",
-      "type": "VIDEO",
-      "views": 45153,
-      "likes": 698,
-      "comments": 106,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "mudb_bqkHJQ",
-      "date": "2026-12-07",
-      "caption": "COMO DESTRUÍRAM O BOTAFOGO DE 2024 EM 2 ANOS?",
-      "type": "VIDEO",
-      "views": 13522,
-      "likes": 249,
-      "comments": 26,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "SOrdnNMPyN0",
-      "date": "2026-12-07",
-      "caption": "QUEDA DE RENDIMENTO DO DANILO NA RETA FINAL DA TEMPORADA DO BOTAFOGO",
-      "type": "VIDEO",
-      "views": 8539,
-      "likes": 131,
-      "comments": 24,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "wka4J9o1VPY",
-      "date": "2026-12-07",
-      "caption": "O QUE EXPLICA O TRABALHO RUIM DO TITE NO BOTAFOGO?",
-      "type": "VIDEO",
-      "views": 13820,
-      "likes": 234,
+      "likes": 489,
       "comments": 17,
       "shares": 0,
       "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18112638743305953",
+      "date": "2026-12-09",
+      "caption": "COMO CHEGA O PALMEIRAS PRA ESSE JOGO? 👀🟢\n\nO Bocca falou na nossa charla de quinta sobre como chega o Palmeiras pro Derby",
+      "url": "https://www.instagram.com/reel/DgvAbi8BAx0/",
+      "tags": [
+        "#brahmanocharla",
+        "#fornerianocharla",
+        "#granfinonocharla",
+        "#absolutnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 17728,
+      "reach": 12008,
+      "likes": 531,
+      "comments": 8,
+      "shares": 7,
+      "saves": 9,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "_QVOgZPDY8w",
+      "date": "2026-12-09",
+      "caption": "PALMEIRAS ESTREIA HOJE NO MUNDIAL! ANDRÉ JARDINE NÃO VEM MAIS PRO FLAMENGO! | CHARLA DE QUINTA #437",
+      "type": "VIDEO",
+      "views": 21356,
+      "likes": 578,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "watch_minutes": 0,
+      "avg_view_duration_sec": 0,
       "platform": "youtube",
       "analysis": {
         "score": 5,
@@ -590,13 +413,13 @@
       }
     },
     {
-      "id": "6DIJdz0sUHQ",
-      "date": "2026-12-07",
-      "caption": "OS ERROS QUE LEVARAM O BOTAFOGO À SEGUNDA DIVISÃO",
+      "id": "yrUIS2jf_Ew",
+      "date": "2026-12-09",
+      "caption": "FLUMINENSE ACERTOU EM PERMANECER COM MARCÃO EM 2027?",
       "type": "VIDEO",
-      "views": 20620,
-      "likes": 371,
-      "comments": 22,
+      "views": 10632,
+      "likes": 227,
+      "comments": 6,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -624,47 +447,13 @@
       }
     },
     {
-      "id": "z2jryi11Jg8",
-      "date": "2026-12-07",
-      "caption": "BRUNO CANTARELLI REBATE CRÍTICAS E MANDA RECADO APÓS REBAIXAMENTO DO BOTAFOGO",
+      "id": "jVb3TK4beUE",
+      "date": "2026-12-09",
+      "caption": "QUEM VAI TER UM 2027 MELHOR: VASCO OU FLUMINENSE?",
       "type": "VIDEO",
-      "views": 34120,
-      "likes": 740,
-      "comments": 274,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "aQhDJONeSio",
-      "date": "2026-12-07",
-      "caption": "ANÁLISE DA TEMPORADA DO BOTAFOGO E O 2027 DO GLORIOSO COM PEDRO DEP | CHARLA DE QUINTA #435",
-      "type": "VIDEO",
-      "views": 85524,
-      "likes": 2616,
-      "comments": 59,
+      "views": 42434,
+      "likes": 971,
+      "comments": 335,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
