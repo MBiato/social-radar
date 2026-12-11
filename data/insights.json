@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T00:37:40.225463",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-11T03:02:34.623007",
+  "date": "2026-12-10",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 11,
+    "total_posts": 38,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,71 +12,71 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18082028447758493",
-    "melhor_post_caption": "CALMA, CORAÇÃO! 😮‍💨🥲\n\n“Trovão” ao vivo, na voz e violão, é complicado, Dilsinho!\n\nNossa Charla nem a",
-    "melhor_post_views": 31319,
+    "melhor_post_id": "18101762735409183",
+    "melhor_post_caption": "IMAGINA COMEÇAR ASSIM? 😳\n\nDilsinho teve um ídolo produzindo seu primeiro disco. Ele foi atrás, e o B",
+    "melhor_post_views": 65414,
     "sponsor_stats": {
       "#brahmanocharla": {
-        "posts": 2,
-        "views": 49047,
-        "likes": 3162,
-        "comments": 88
+        "posts": 6,
+        "views": 350344,
+        "likes": 16201,
+        "comments": 525
       },
       "#fornerianocharla": {
         "posts": 2,
-        "views": 49047,
-        "likes": 3162,
-        "comments": 88
+        "views": 239152,
+        "likes": 12278,
+        "comments": 143
       },
       "#granfinonocharla": {
         "posts": 2,
-        "views": 49047,
-        "likes": 3162,
-        "comments": 88
-      },
-      "#793": {
-        "posts": 1,
-        "views": 0,
-        "likes": 549,
-        "comments": 10
+        "views": 239152,
+        "likes": 12278,
+        "comments": 143
       },
       "#penaltynocharla": {
-        "posts": 3,
-        "views": 23889,
-        "likes": 1930,
-        "comments": 68
+        "posts": 6,
+        "views": 211266,
+        "likes": 9114,
+        "comments": 551
       },
-      "#792": {
-        "posts": 1,
-        "views": 0,
-        "likes": 246,
-        "comments": 15
+      "#assainocharla": {
+        "posts": 4,
+        "views": 111192,
+        "likes": 3923,
+        "comments": 382
       },
-      "#absolutnocharla": {
+      "#melittanocharla": {
+        "posts": 4,
+        "views": 111192,
+        "likes": 3923,
+        "comments": 382
+      },
+      "#charlanamix": {
         "posts": 1,
-        "views": 17728,
-        "likes": 531,
-        "comments": 8
+        "views": 34075,
+        "likes": 475,
+        "comments": 31
       }
     }
   },
   "posts": [
     {
-      "id": "18082028447758493",
-      "date": "2026-12-09",
-      "caption": "CALMA, CORAÇÃO! 😮‍💨🥲\n\n“Trovão” ao vivo, na voz e violão, é complicado, Dilsinho!\n\nNossa Charla nem acabou e o adm tá com",
-      "url": "https://www.instagram.com/reel/DgvwHZcByzG/",
+      "id": "18101762735409183",
+      "date": "2026-12-10",
+      "caption": "IMAGINA COMEÇAR ASSIM? 😳\n\nDilsinho teve um ídolo produzindo seu primeiro disco. Ele foi atrás, e o Bruno, do Sorriso Mar",
+      "url": "https://www.instagram.com/reel/Dgv0Fa2hhhZ/",
       "tags": [
         "#brahmanocharla",
         "#fornerianocharla",
         "#granfinonocharla"
       ],
       "type": "VIDEO",
-      "views": 31319,
-      "reach": 14132,
-      "likes": 2631,
-      "comments": 80,
-      "shares": 0,
+      "views": 65414,
+      "reach": 42726,
+      "likes": 2814,
+      "comments": 57,
+      "shares": 129,
       "saves": 91,
       "platform": "instagram",
       "analysis": {
@@ -103,20 +103,23 @@
       }
     },
     {
-      "id": "18133206073960371",
-      "date": "2026-12-09",
-      "caption": "Charla #793 - Dilsinho [Cantor]\n\nMais uma charla super especial hoje, com o responsável por alguns dos maiores sucessos ",
-      "url": "https://www.instagram.com/p/Dgvo4nkhval/",
+      "id": "17987585438904307",
+      "date": "2026-12-10",
+      "caption": "DEIXEM OPINIÕES AÍ NOS COMENTÁRIOS! 👀👇🏻\n\nEm um caso de precisar vender um dos dois, quem você manteria para o time titul",
+      "url": "https://www.instagram.com/reel/DgyCerTzUrB/",
       "tags": [
-        "#793"
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#assainocharla",
+        "#melittanocharla"
       ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 549,
-      "comments": 10,
-      "shares": 0,
-      "saves": 0,
+      "type": "VIDEO",
+      "views": 24592,
+      "reach": 16717,
+      "likes": 953,
+      "comments": 120,
+      "shares": 85,
+      "saves": 22,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -142,19 +145,223 @@
       }
     },
     {
-      "id": "18433390321150588",
-      "date": "2026-12-09",
-      "caption": "“A NOSSA RESPONSABILIDADE FOI GRANDE!”\n\nManoel Tobias e Vander Iacovino contaram pra gente do tamanho e da dificuldade d",
-      "url": "https://www.instagram.com/reel/Dgvlu-9BBiW/",
+      "id": "17970117776983728",
+      "date": "2026-12-10",
+      "caption": "FERNANDO DINIZ ERA ABSURDO NO FUTSAL! 😱\n\nNa resenha com as lendas do futsal, Vander Iacovino contou pra gente como era o",
+      "url": "https://www.instagram.com/reel/Dgx-CyvzlgP/",
       "tags": [
         "#penaltynocharla"
       ],
       "type": "VIDEO",
-      "views": 16368,
-      "reach": 9749,
-      "likes": 1220,
-      "comments": 45,
-      "shares": 35,
+      "views": 84660,
+      "reach": 50072,
+      "likes": 3850,
+      "comments": 58,
+      "shares": 535,
+      "saves": 127,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17963419671016004",
+      "date": "2026-12-10",
+      "caption": "QUEM SERÁ O NOVO TREINADOR DO MENGÃO? 👀👀👀\n\n#BrahmaNoCharla #PenaltyNoCharla #AssaiNoCharla #MelittaNoCharla",
+      "url": "https://www.instagram.com/reel/Dgx3SNaBQj4/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#assainocharla",
+        "#melittanocharla"
+      ],
+      "type": "VIDEO",
+      "views": 33710,
+      "reach": 20954,
+      "likes": 1403,
+      "comments": 107,
+      "shares": 139,
+      "saves": 31,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18474505471190478",
+      "date": "2026-12-10",
+      "caption": "FLAMENGO TEM TRÊS NOMES DE TREINADORES NA MIRA! 👀\n\nJoanna de Assis trouxe informações sobre a negociação frustada entre ",
+      "url": "https://www.instagram.com/reel/DgxshBdBiFa/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#assainocharla",
+        "#melittanocharla"
+      ],
+      "type": "VIDEO",
+      "views": 39787,
+      "reach": 24024,
+      "likes": 1199,
+      "comments": 142,
+      "shares": 53,
+      "saves": 39,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18112777622255097",
+      "date": "2026-12-10",
+      "caption": "VOCÊS SABIAM QUE A POCAH É ROQUEIRA? 👀🤘🏻\n\nNo nosso encontro no Charla na Mix, a cantora falou sobre outros gêneros music",
+      "url": "https://www.instagram.com/reel/Dgxoy_uBWBd/",
+      "tags": [
+        "#charlanamix"
+      ],
+      "type": "VIDEO",
+      "views": 34075,
+      "reach": 24388,
+      "likes": 475,
+      "comments": 31,
+      "shares": 11,
+      "saves": 34,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18138404521825356",
+      "date": "2026-12-10",
+      "caption": "O TRABALHO DO LEONARDO JARDIM FOI BOM? QUEM VAI TREINAR O MENGÃO?\n\nCharla de Quinta com a galera do Fé na Mulambada tá s",
+      "url": "https://www.instagram.com/reel/Dgxm2x-h4-7/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#assainocharla",
+        "#melittanocharla"
+      ],
+      "type": "VIDEO",
+      "views": 13103,
+      "reach": 8890,
+      "likes": 368,
+      "comments": 13,
+      "shares": 10,
+      "saves": 5,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18111283838243152",
+      "date": "2026-12-10",
+      "caption": "MANOEL TOBIAS ABRE O CORAÇÃO SOBRE VANDER IACOVINO! 👏🏻\n\nEmocionado, a lenda do futsal contou como conheceu o amigo, os t",
+      "url": "https://www.instagram.com/reel/Dgxe-TMBiLB/",
+      "tags": [
+        "#penaltynocharla"
+      ],
+      "type": "VIDEO",
+      "views": 15414,
+      "reach": 9380,
+      "likes": 1341,
+      "comments": 111,
+      "shares": 144,
       "saves": 20,
       "platform": "instagram",
       "analysis": {
@@ -181,177 +388,22 @@
       }
     },
     {
-      "id": "18204637702382874",
-      "date": "2026-12-09",
-      "caption": "Charla #792 - Manoel Tobias & Vander Iacovino [Lendas do Futsal]\n\nHoje a Charla Especial da Penalty foi com as lendas do",
-      "url": "https://www.instagram.com/p/DgvjTMZE3LN/",
-      "tags": [
-        "#792"
-      ],
-      "type": "CAROUSEL_ALBUM",
-      "views": 0,
-      "reach": 0,
-      "likes": 246,
-      "comments": 15,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18107443262232773",
-      "date": "2026-12-09",
-      "caption": "QUAL JOGADOR DE CAMPO ERA UMA INSPIRAÇÃO PARA QUADRA? 🤔\n\nVander Iacovino lembrou de craques do futebol nacional, mas do ",
-      "url": "https://www.instagram.com/reel/DgvOeoTsqiY/",
-      "tags": [
-        "#penaltynocharla"
-      ],
-      "type": "VIDEO",
-      "views": 7521,
-      "reach": 5352,
-      "likes": 221,
-      "comments": 6,
-      "shares": 23,
-      "saves": 8,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17915128272304877",
-      "date": "2026-12-09",
-      "caption": "COMO É QUE VOCÊ FAZ UM NEGÓCIO DESSES, CHARLA?! 😮‍💨\n\nHoje tem ele, Dilsinho, no Charla Podcast. Muita resenha, muita his",
-      "url": "https://www.instagram.com/p/DgvN0-eBeNz/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 780,
-      "comments": 16,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17921248599515043",
-      "date": "2026-12-09",
-      "caption": "HOJE É DIA DAS LENDAS DO FUTSAL NO CHARLA! 🔥🔥\n\nDaqui a pouco, estaremos ao vivo com Manoel Tobias e Vander Iacovino, em ",
-      "url": "https://www.instagram.com/p/DgvKOZFB1M-/",
-      "tags": [
-        "#penaltynocharla"
-      ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 489,
-      "comments": 17,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18112638743305953",
-      "date": "2026-12-09",
-      "caption": "COMO CHEGA O PALMEIRAS PRA ESSE JOGO? 👀🟢\n\nO Bocca falou na nossa charla de quinta sobre como chega o Palmeiras pro Derby",
-      "url": "https://www.instagram.com/reel/DgvAbi8BAx0/",
+      "id": "17921638833521463",
+      "date": "2026-12-10",
+      "caption": "O DILSINHO DO VELHO TESTAMENTO TÁ AÍ, HEIN?! 😍\n\nEle contou pra gente do álbum novo, que vai ser lançado amanhã, e que pr",
+      "url": "https://www.instagram.com/reel/Dgv7Bj6hbOt/",
       "tags": [
         "#brahmanocharla",
         "#fornerianocharla",
-        "#granfinonocharla",
-        "#absolutnocharla"
+        "#granfinonocharla"
       ],
       "type": "VIDEO",
-      "views": 17728,
-      "reach": 12008,
-      "likes": 531,
-      "comments": 8,
-      "shares": 7,
-      "saves": 9,
+      "views": 173738,
+      "reach": 118475,
+      "likes": 9464,
+      "comments": 86,
+      "shares": 389,
+      "saves": 220,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -377,13 +429,285 @@
       }
     },
     {
-      "id": "_QVOgZPDY8w",
-      "date": "2026-12-09",
-      "caption": "PALMEIRAS ESTREIA HOJE NO MUNDIAL! ANDRÉ JARDINE NÃO VEM MAIS PRO FLAMENGO! | CHARLA DE QUINTA #437",
+      "id": "IXmhEcSGAS4",
+      "date": "2026-12-10",
+      "caption": "MANOEL TOBIAS REVELA OS BASTIDORES DA SUA PASSAGEM PELO FUTSAL DO VASCO",
       "type": "VIDEO",
-      "views": 21356,
-      "likes": 578,
+      "views": 10485,
+      "likes": 202,
+      "comments": 16,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "UZkMe0P5T3A",
+      "date": "2026-12-10",
+      "caption": "PRESSÃO ABSURDA DO EURICO MIRANDA NO MANOEL TOBIAS NO FUTSAL DO VASCO",
+      "type": "VIDEO",
+      "views": 39197,
+      "likes": 719,
+      "comments": 24,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "8liSOFU3UQQ",
+      "date": "2026-12-10",
+      "caption": "IMPORTÂNCIA DO FUTSAL PARA OS CLUBES TRADICIONAIS DO FUTEBOL BRASILEIRO",
+      "type": "VIDEO",
+      "views": 895,
+      "likes": 14,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "_ywUEwspfTs",
+      "date": "2026-12-10",
+      "caption": "MANOEL TOBIAS RELEMBRA FESTA HISTÓRICA DA TORCIDA DO GALO NO FUTSAL",
+      "type": "VIDEO",
+      "views": 15252,
+      "likes": 357,
+      "comments": 31,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "gvPHm4ywvBo",
+      "date": "2026-12-10",
+      "caption": "O TÍTULO MAIS IMPORTANTE DA HISTÓRIA DO FUTSAL BRASILEIRO",
+      "type": "VIDEO",
+      "views": 3117,
+      "likes": 57,
       "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "E-aho2Kvxmo",
+      "date": "2026-12-10",
+      "caption": "AS GRANDES REFERÊNCIAS DOS CRAQUES DO FUTSAL BRASILEIRO",
+      "type": "VIDEO",
+      "views": 5860,
+      "likes": 115,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "wEL2sU698hs",
+      "date": "2026-12-10",
+      "caption": "BASTIDORES DO TRIO QUE MUDOU A HISTÓRIA DO FUTSAL",
+      "type": "VIDEO",
+      "views": 2300,
+      "likes": 84,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "iQDplW0K9o4",
+      "date": "2026-12-10",
+      "caption": "MANOEL TOBIAS SE EMOCIONA AO FALAR DA SUA PARCERIA COM O VANDER",
+      "type": "VIDEO",
+      "views": 34796,
+      "likes": 367,
+      "comments": 9,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "m8esiCrk21s",
+      "date": "2026-12-10",
+      "caption": "Charla #793 - Dilsinho [Cantor]",
+      "type": "VIDEO",
+      "views": 22328,
+      "likes": 437,
+      "comments": 5,
       "shares": 0,
       "saves": 0,
       "watch_minutes": 0,
@@ -413,12 +737,628 @@
       }
     },
     {
-      "id": "yrUIS2jf_Ew",
-      "date": "2026-12-09",
-      "caption": "FLUMINENSE ACERTOU EM PERMANECER COM MARCÃO EM 2027?",
+      "id": "_Cd_YnbGdA8",
+      "date": "2026-12-10",
+      "caption": "Charla #792 - Manoel Tobias & Vander Iacovino [Lendas do Futsal]",
       "type": "VIDEO",
-      "views": 10632,
-      "likes": 227,
+      "views": 10084,
+      "likes": 262,
+      "comments": 12,
+      "shares": 0,
+      "saves": 0,
+      "watch_minutes": 0,
+      "avg_view_duration_sec": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "NxB0fhU8Elo",
+      "date": "2026-12-10",
+      "caption": "QUAL É O SALDO DA TEMPORADA DO FLAMENGO? QUEM VAI SER O TÉCNICO EM 2027? | CHARLA DE QUINTA #438",
+      "type": "VIDEO",
+      "views": 35100,
+      "likes": 1092,
+      "comments": 11,
+      "shares": 0,
+      "saves": 0,
+      "watch_minutes": 0,
+      "avg_view_duration_sec": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "gioeXzSNf40",
+      "date": "2026-12-10",
+      "caption": "DILSINHO REVELA HISTÓRIA INÉDITA COM ARLINDO CRUZ",
+      "type": "VIDEO",
+      "views": 2398,
+      "likes": 40,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "AL1l_8pbtag",
+      "date": "2026-12-10",
+      "caption": "COMO É TOCAR EM UMA FESTA DO RONALDINHO GAÚCHO?",
+      "type": "VIDEO",
+      "views": 2527,
+      "likes": 44,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "YZUUqkPaJ2A",
+      "date": "2026-12-10",
+      "caption": "DILSINHO ABRE O JOGO SOBRE A SUA RELAÇÃO COM O FERRUGEM",
+      "type": "VIDEO",
+      "views": 2496,
+      "likes": 38,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "ZI6RoZchPu0",
+      "date": "2026-12-10",
+      "caption": "A GENIALIDADE POR TRÁS DO TARDEZINHA",
+      "type": "VIDEO",
+      "views": 473,
+      "likes": 10,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "9PvKTdJsWRY",
+      "date": "2026-12-10",
+      "caption": "DILSINHO FALA SOBRE A SUA AMIZADE COM A MARÍLIA MENDONÇA",
+      "type": "VIDEO",
+      "views": 1110,
+      "likes": 37,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "ch6VkbR6JjY",
+      "date": "2026-12-10",
+      "caption": "DILSINHO LIGA AO VIVO PARA O DANILO DO FLAMENGO QUE MANDA RECADO PARA O CHARLA",
+      "type": "VIDEO",
+      "views": 3427,
+      "likes": 105,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "TruvGc2xJIU",
+      "date": "2026-12-10",
+      "caption": "DILSINHO ABRE O JOGO SOBRE A NOVA FASE DO VASCO",
+      "type": "VIDEO",
+      "views": 12749,
+      "likes": 523,
+      "comments": 29,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "4iTYPgg1O-s",
+      "date": "2026-12-10",
+      "caption": "O DIA EM QUE O DILSINHO FOI NO MEIO DA TORCIDA DO VASCO NA BOMBONERA",
+      "type": "VIDEO",
+      "views": 1655,
+      "likes": 74,
+      "comments": 3,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "8Sq5vdA6Uyg",
+      "date": "2026-12-10",
+      "caption": "RELATO EMOCIONANTE DO DILSINHO DE COMO SER PAI MUDOU A SUA VIDA",
+      "type": "VIDEO",
+      "views": 490,
+      "likes": 10,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "id5wCowzAKg",
+      "date": "2026-12-10",
+      "caption": "DILSINHO REVELA OS BASTIDORES DO SEU PROCESSO DE COMPOSIÇÃO",
+      "type": "VIDEO",
+      "views": 464,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "ucsAd8S9FQM",
+      "date": "2026-12-10",
+      "caption": "A MÚSICA QUE MUDOU A VIDA DO DILSINHO",
+      "type": "VIDEO",
+      "views": 886,
+      "likes": 34,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "HkH_nSvA1kk",
+      "date": "2026-12-10",
+      "caption": "DILSINHO CONTA HISTÓRIA EMOCIONANTE DE COMO INICIOU NA MÚSICA",
+      "type": "VIDEO",
+      "views": 1472,
+      "likes": 60,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "VKuVk853TuY",
+      "date": "2026-12-10",
+      "caption": "TODOS OS DETALHES DA BUSCA DO FLAMENGO POR UM NOVO TREINADOR",
+      "type": "VIDEO",
+      "views": 9449,
+      "likes": 160,
+      "comments": 11,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "KBV30ZTyzAo",
+      "date": "2026-12-10",
+      "caption": "TARTÁ CONTA AS MELHORES RESENHAS DA NOITE NA CORÉIA DO SUL 🤣🤣🤣",
+      "type": "VIDEO",
+      "views": 4714,
+      "likes": 55,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "cDR3JM_g9zI",
+      "date": "2026-12-10",
+      "caption": "TARTÁ CONTA OS PERRENGUES ABSURDOS QUE PASSOU JOGANDO NA CORÉIA DO SUL",
+      "type": "VIDEO",
+      "views": 8434,
+      "likes": 87,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "rCfX96_0JnI",
+      "date": "2026-12-10",
+      "caption": "O PALMEIRAS VAI SER CAMPEÃO MUNDIAL?",
+      "type": "VIDEO",
+      "views": 1792,
+      "likes": 26,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "Rlib999oaFE",
+      "date": "2026-12-10",
+      "caption": "FERNANDO DINIZ ERA MUITO CRAQUE NO FUTSAL",
+      "type": "VIDEO",
+      "views": 9226,
+      "likes": 144,
       "comments": 6,
       "shares": 0,
       "saves": 0,
@@ -447,13 +1387,13 @@
       }
     },
     {
-      "id": "jVb3TK4beUE",
-      "date": "2026-12-09",
-      "caption": "QUEM VAI TER UM 2027 MELHOR: VASCO OU FLUMINENSE?",
+      "id": "2NNf9Upc_4A",
+      "date": "2026-12-10",
+      "caption": "FUTSAL FINALMENTE VAI VIRAR UM ESPORTE OLÍMPICO?",
       "type": "VIDEO",
-      "views": 42434,
-      "likes": 971,
-      "comments": 335,
+      "views": 2363,
+      "likes": 45,
+      "comments": 2,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
