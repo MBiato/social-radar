@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-13T17:32:13.631449",
-  "date": "2026-11-12",
+  "generated_at": "2026-12-12T03:02:26.239757",
+  "date": "2026-12-11",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 29,
+    "total_posts": 30,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,453 +12,395 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18145527766717381",
-    "melhor_post_caption": "NEYMAR MERECIA TER VENCIDO O PRÊMIO DE MELHOR DO MUNDO NA CARREIRA?\n\nFlávio Prado destacou o talento",
-    "melhor_post_views": 204065,
+    "melhor_post_id": "17936621529162303",
+    "melhor_post_caption": "A CANETADA QUE VEIO DE UM DESAFIO! ✍🏼🔥\n\nVocê sabia dessa história? Arlindinho contou pra gente como ",
+    "melhor_post_views": 29601,
     "sponsor_stats": {
       "#brahmanocharla": {
-        "posts": 6,
-        "views": 348084,
-        "likes": 28867,
-        "comments": 828
+        "posts": 5,
+        "views": 273251,
+        "likes": 14954,
+        "comments": 609
       },
-      "#penaltynocharla": {
-        "posts": 6,
-        "views": 348084,
-        "likes": 28867,
-        "comments": 828
+      "#assainocharla": {
+        "posts": 3,
+        "views": 155969,
+        "likes": 10011,
+        "comments": 98
       },
       "#melittanocharla": {
+        "posts": 3,
+        "views": 155969,
+        "likes": 10011,
+        "comments": 98
+      },
+      "#fornerianocharla": {
         "posts": 5,
-        "views": 330963,
-        "likes": 28092,
-        "comments": 816
+        "views": 273251,
+        "likes": 14954,
+        "comments": 609
+      },
+      "#charlanamix": {
+        "posts": 2,
+        "views": 110866,
+        "likes": 1768,
+        "comments": 101
+      },
+      "#007": {
+        "posts": 1,
+        "views": 0,
+        "likes": 222,
+        "comments": 3
+      },
+      "#granfinonocharla": {
+        "posts": 2,
+        "views": 117282,
+        "likes": 4943,
+        "comments": 511
       },
       "#absolutnocharla": {
         "posts": 1,
-        "views": 204065,
-        "likes": 17341,
-        "comments": 697
-      },
-      "#782": {
-        "posts": 1,
-        "views": 0,
-        "likes": 113,
-        "comments": 1
-      },
-      "#fornerianocharla": {
-        "posts": 1,
-        "views": 45083,
-        "likes": 3734,
-        "comments": 46
-      },
-      "#chatgptnocharla": {
-        "posts": 3,
-        "views": 81815,
-        "likes": 7017,
-        "comments": 73
-      },
-      "#783": {
-        "posts": 1,
-        "views": 0,
-        "likes": 682,
-        "comments": 16
-      },
-      "#assainocharla": {
-        "posts": 1,
-        "views": 17121,
-        "likes": 775,
-        "comments": 12
-      },
-      "#granfinonocharla": {
-        "posts": 1,
-        "views": 17121,
-        "likes": 775,
-        "comments": 12
+        "views": 100043,
+        "likes": 4244,
+        "comments": 495
       }
     }
   },
   "posts": [
     {
-      "id": "18145527766717381",
-      "date": "2026-11-12",
-      "caption": "NEYMAR MERECIA TER VENCIDO O PRÊMIO DE MELHOR DO MUNDO NA CARREIRA?\n\nFlávio Prado destacou o talento do camisa 10 e comp",
-      "url": "https://www.instagram.com/reel/DfpkNAeNG0x/",
+      "id": "17936621529162303",
+      "date": "2026-12-11",
+      "caption": "A CANETADA QUE VEIO DE UM DESAFIO! ✍🏼🔥\n\nVocê sabia dessa história? Arlindinho contou pra gente como nasceu o rap “Numa C",
+      "url": "https://www.instagram.com/reel/Dg07cK-S6pt/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 29601,
+      "reach": 18607,
+      "likes": 2219,
+      "comments": 47,
+      "shares": 359,
+      "saves": 113,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18111489206260715",
+      "date": "2026-12-11",
+      "caption": "COMO É TER AMIZADE COM JOGADOR? \n\nRenato Vicente falou dos atletas do Vasco com quem tem amizade mas deixou claro: amigo",
+      "url": "https://www.instagram.com/reel/Dg01DddSMQw/",
       "tags": [
         "#brahmanocharla",
-        "#penaltynocharla",
-        "#melittanocharla",
-        "#absolutnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 204065,
-      "reach": 126703,
-      "likes": 17341,
-      "comments": 697,
-      "shares": 2611,
-      "saves": 845,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17868612171677878",
-      "date": "2026-11-12",
-      "caption": "Charla #782 - Júnior Penta\n\nUm dos melhores laterais do futebol brasileiro, campeão do mundo com o Brasil em 2002, Júnio",
-      "url": "https://www.instagram.com/p/DfpeuAVMMK-/",
-      "tags": [
-        "#782"
-      ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 113,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18415225480094885",
-      "date": "2026-11-12",
-      "caption": "UM MINUTO PARA O FIM DO MUNDO? CALMA! ANTES TEM CHARLA! 🤪\n\nHoje também tem Badauí, vocalista do CPM22 e ícone da música ",
-      "url": "https://www.instagram.com/p/DfpRx05P4q-/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 141,
-      "comments": 10,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18347452567249907",
-      "date": "2026-11-12",
-      "caption": "DIA DE PENTACAMPEÃO NO CHARLA! 🏆🤩\n\nHoje tem resenha com Júnior, campeão do mundo em 2002 e ídolo do Palmeiras.\n\nNão dá p",
-      "url": "https://www.instagram.com/p/DfpPI3Xut3p/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 71,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18198571567402475",
-      "date": "2026-11-12",
-      "caption": "\"ESSE SHOW FOI MARCANTE PRA NÓS!\"\n\nBadaui falou da emoção de tocar pela primeira vez no Rock in Rio, logo no Palco Mundo",
-      "url": "https://www.instagram.com/reel/DfqJb0XM0JY/",
-      "tags": [
-        "#fornerianocharla",
-        "#penaltynocharla",
-        "#melittanocharla",
-        "#brahmanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 45083,
-      "reach": 31275,
-      "likes": 3734,
-      "comments": 46,
-      "shares": 175,
-      "saves": 105,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18101383442656402",
-      "date": "2026-11-12",
-      "caption": "O QUE JÚNIOR PENTA ACHA DO ABEL FERREIRA? 👀\n\nCom seu nome marcado na história do Verdão, o lateral falou do treinador po",
-      "url": "https://www.instagram.com/reel/DfqDA7BNEJf/",
-      "tags": [
-        "#chatgptnocharla",
-        "#penaltynocharla",
-        "#melittanocharla",
-        "#brahmanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 60285,
-      "reach": 40247,
-      "likes": 5837,
-      "comments": 53,
-      "shares": 215,
-      "saves": 127,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18115982224863589",
-      "date": "2026-11-12",
-      "caption": "COMO É SER CONVOCADO PRA UMA COPA E SER CAMPEÃO? 🏆\n\nUm sentimento que é para poucos e que o Júnior Penta viveu. Se liga ",
-      "url": "https://www.instagram.com/reel/Dfp58fUiu7j/",
-      "tags": [
-        "#chatgptnocharla",
-        "#penaltynocharla",
-        "#melittanocharla",
-        "#brahmanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 11998,
-      "reach": 9321,
-      "likes": 793,
-      "comments": 10,
-      "shares": 23,
-      "saves": 11,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18195703216392757",
-      "date": "2026-11-12",
-      "caption": "Charla #783 - Badaui\n\nVoz por trás de muitas músicas que amamos e cantamos em karaokê, carro e em casa, Badaui, vocalist",
-      "url": "https://www.instagram.com/p/Dfp1DIUiYXl/",
-      "tags": [
-        "#783"
-      ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 682,
-      "comments": 16,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18662443654034645",
-      "date": "2026-11-12",
-      "caption": "\"FALTA AO BRASIL VALORIZAR MAIS SEUS ÍDOLOS!\"\n\nJúnior Penta, campeão do mundo por clube e seleção, além da Libertadores,",
-      "url": "https://www.instagram.com/reel/Dfpy9BrCRTj/",
-      "tags": [
-        "#chatgptnocharla",
-        "#penaltynocharla",
-        "#melittanocharla",
-        "#brahmanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 9532,
-      "reach": 6028,
-      "likes": 387,
-      "comments": 10,
-      "shares": 3,
-      "saves": 9,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18471747163190043",
-      "date": "2026-11-12",
-      "caption": "A BASE BRASILEIRA PRECISA MUDAR O PENSAMENTO NA FORMAÇÃO DE ATLETAS?\n\nPaulo Calçade falou da base brasileira, do sumiço ",
-      "url": "https://www.instagram.com/reel/DfpwIphCaRN/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
         "#assainocharla",
+        "#melittanocharla",
+        "#fornerianocharla"
+      ],
+      "type": "VIDEO",
+      "views": 82128,
+      "reach": 51544,
+      "likes": 5827,
+      "comments": 65,
+      "shares": 94,
+      "saves": 171,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17958361578319829",
+      "date": "2026-12-11",
+      "caption": "O SUCESSO ATRAVESSANDO GERAÇÕES! 🥹😍\n\nNo nosso musical com Arlindinho, o sucesso “O Show tem que Continuar” contou com o ",
+      "url": "https://www.instagram.com/reel/Dg0yf2RSq3q/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 173794,
+      "reach": 119145,
+      "likes": 16136,
+      "comments": 769,
+      "shares": 1239,
+      "saves": 379,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17879682378587709",
+      "date": "2026-12-11",
+      "caption": "ESSA HISTÓRIA É FANTÁSTICA! KKKKKKK 🤣\n\nRenato Vicente falou de uma conta no twitter que dizem ser do camisa 9 do Santos.",
+      "url": "https://www.instagram.com/reel/Dg0sQy2yiTG/",
+      "tags": [
+        "#brahmanocharla",
+        "#assainocharla",
+        "#melittanocharla",
+        "#fornerianocharla"
+      ],
+      "type": "VIDEO",
+      "views": 50037,
+      "reach": 27480,
+      "likes": 2149,
+      "comments": 21,
+      "shares": 81,
+      "saves": 95,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18122900624003895",
+      "date": "2026-12-11",
+      "caption": "COMO É CANTAR EM UM ROCK IN RIO? 👀\n\nPocah contou no Charla na Mix do quanto ficou feliz e emocionada com o convite para ",
+      "url": "https://www.instagram.com/reel/Dg0kxQRy6WA/",
+      "tags": [
+        "#charlanamix"
+      ],
+      "type": "VIDEO",
+      "views": 99474,
+      "reach": 72381,
+      "likes": 1669,
+      "comments": 88,
+      "shares": 35,
+      "saves": 72,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17900655465413427",
+      "date": "2026-12-11",
+      "caption": "PEDRO EMANUEL MUDOU O VASCO! 👏🏻\n\nA Charla de Quinta de hoje falou do ano do Gigante da Colina e o trabalho do treinador ",
+      "url": "https://www.instagram.com/reel/Dg0fnJ4SJcZ/",
+      "tags": [
+        "#brahmanocharla",
+        "#assainocharla",
+        "#melittanocharla",
+        "#fornerianocharla"
+      ],
+      "type": "VIDEO",
+      "views": 23804,
+      "reach": 17374,
+      "likes": 2035,
+      "comments": 12,
+      "shares": 27,
+      "saves": 23,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18183123592448627",
+      "date": "2026-12-11",
+      "caption": "\"DJAVAN FOI A REALIZAÇÃO DE UM SONHO!\"\n\nNo Charla na Mix, Gabi Melim falou sobre qual artistas ainda sonha em fazer proj",
+      "url": "https://www.instagram.com/reel/Dg0XjqXRIh_/",
+      "tags": [
+        "#charlanamix"
+      ],
+      "type": "VIDEO",
+      "views": 11392,
+      "reach": 8817,
+      "likes": 99,
+      "comments": 13,
+      "shares": 2,
+      "saves": 4,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18122823367779425",
+      "date": "2026-12-11",
+      "caption": "Gente Nossa #007 - Arlindinho\n\nO Gente Nossa dessa semana está no ar, e o convidado é o cantor e compositor Arlindinho.\n",
+      "url": "https://www.instagram.com/p/Dg0U4C6xbUJ/",
+      "tags": [
+        "#007"
+      ],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 222,
+      "comments": 3,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17998840649848652",
+      "date": "2026-12-11",
+      "caption": "“COMO É QUE VOCÊ FAZ UM NEGÓCIO DESSES?” 😮‍💨🥲\n\nEssa botou até o Betão pra sofrer na mesa do Charla!\n\nDilsinho contou sob",
+      "url": "https://www.instagram.com/reel/Dg0OfcNRuoz/",
+      "tags": [
+        "#brahmanocharla",
+        "#fornerianocharla",
         "#granfinonocharla"
       ],
       "type": "VIDEO",
-      "views": 17121,
-      "reach": 11665,
-      "likes": 775,
-      "comments": 12,
-      "shares": 75,
-      "saves": 38,
+      "views": 17239,
+      "reach": 13299,
+      "likes": 699,
+      "comments": 16,
+      "shares": 34,
+      "saves": 17,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -484,14 +426,56 @@
       }
     },
     {
-      "id": "2lspPixltaQ",
-      "date": "2026-11-12",
-      "caption": "DOUGLAS SANTOS CONFIRMA SONDAGEM DO FLA! RAYAN VAI SER TITULAR DA SELEÇÃO? | CHARLA DE QUINTA #418",
+      "id": "18113100944338870",
+      "date": "2026-12-11",
+      "caption": "FLU E VASCO BRIGAM PELA MESMA COISA EM 2027? 👀\n\nNessa semana temática nas charlas de quinta, muito debate sobre as tempo",
+      "url": "https://www.instagram.com/reel/Dg0ArjcBZFY/",
+      "tags": [
+        "#brahmanocharla",
+        "#granfinonocharla",
+        "#fornerianocharla",
+        "#absolutnocharla"
+      ],
       "type": "VIDEO",
-      "views": 22830,
-      "likes": 708,
-      "comments": 4,
-      "shares": 0,
+      "views": 100043,
+      "reach": 67506,
+      "likes": 4244,
+      "comments": 495,
+      "shares": 90,
+      "saves": 108,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "lavLOCZCJVQ",
+      "date": "2026-12-11",
+      "caption": "A TEMPORADA DO VASCO FOI POSITIVA? E AS EXPECATIVAS PRA 2027? | CHARLA DE QUINTA #439",
+      "type": "VIDEO",
+      "views": 55927,
+      "likes": 2464,
+      "comments": 13,
+      "shares": 2,
       "saves": 0,
       "watch_minutes": 0,
       "avg_view_duration_sec": 0,
@@ -520,46 +504,12 @@
       }
     },
     {
-      "id": "dXw77VU7GBk",
-      "date": "2026-11-12",
-      "caption": "VAMPETA É SUBVALORIZADO COMO COMENTARISTA?",
+      "id": "-eQo3Ly1Y3U",
+      "date": "2026-12-11",
+      "caption": "O MOVIMENTO QUE PODE MUDAR O VASCO DE PATAMAR",
       "type": "VIDEO",
-      "views": 111531,
-      "likes": 2199,
-      "comments": 118,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "4Hg1GlNB7aA",
-      "date": "2026-11-12",
-      "caption": "FLÁVIO PRADO REVELA O QUE PENSA SOBRE A CAZÉ TV",
-      "type": "VIDEO",
-      "views": 2587,
-      "likes": 72,
+      "views": 1243,
+      "likes": 39,
       "comments": 0,
       "shares": 0,
       "saves": 0,
@@ -588,12 +538,148 @@
       }
     },
     {
-      "id": "P9rIwkfqx8c",
-      "date": "2026-11-12",
-      "caption": "COMO SURGIU O PROGRAMA CLUBE DOS ESPORTISTAS COM SILVIO LUIZ?",
+      "id": "E6lCa5YTySQ",
+      "date": "2026-12-11",
+      "caption": "COMO CHEGA O VASCO PARA A TEMPORADA DE 2027?",
       "type": "VIDEO",
-      "views": 5246,
-      "likes": 174,
+      "views": 4491,
+      "likes": 155,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "rnKbbJAx2Yk",
+      "date": "2026-12-11",
+      "caption": "RENATO VICENTE DESABAFA SOBRE AS DERROTAS RECENTES DO VASCO EM DECISÕES",
+      "type": "VIDEO",
+      "views": 1788,
+      "likes": 53,
+      "comments": 3,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "0_KgqLo3Bpk",
+      "date": "2026-12-11",
+      "caption": "O QUE EXPLICA A PROIBIÇÃO DE CLÁSSICOS EM SÃO JANUÁRIO?",
+      "type": "VIDEO",
+      "views": 816,
+      "likes": 51,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "0xPqoLLmMbo",
+      "date": "2026-12-11",
+      "caption": "SÃO JANUÁRIO ESTÁ ULTRAPASSADO PARA O VASCO?",
+      "type": "VIDEO",
+      "views": 1397,
+      "likes": 50,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "KH-dEltXqMQ",
+      "date": "2026-12-11",
+      "caption": "VASCO DEVE TRATAR O CARIOCA COM SERIEDADE EM 2027?",
+      "type": "VIDEO",
+      "views": 4535,
+      "likes": 123,
       "comments": 6,
       "shares": 0,
       "saves": 0,
@@ -622,13 +708,13 @@
       }
     },
     {
-      "id": "vmLxcJ08qn0",
-      "date": "2026-11-12",
-      "caption": "GENIALIADADE DO SILVIO LUIZ NA NARRAÇÃO ESPORTIVA BRASILEIRA",
+      "id": "FR6kxKdwn5A",
+      "date": "2026-12-11",
+      "caption": "VASCO DEVERIA PRIORIZAR O BRASILEIRÃO EM 2027?",
       "type": "VIDEO",
-      "views": 14860,
-      "likes": 384,
-      "comments": 28,
+      "views": 2394,
+      "likes": 86,
+      "comments": 1,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -656,13 +742,13 @@
       }
     },
     {
-      "id": "lCPic0DGVoA",
-      "date": "2026-11-12",
-      "caption": "A IMPRENSA PAULISTA PERSEGUE O FLAMENGO?",
+      "id": "BYOKmTgmuYE",
+      "date": "2026-12-11",
+      "caption": "QUAL O TAMANHO DO PEDRINHO NA HISTÓRIA DO VASCO?",
       "type": "VIDEO",
-      "views": 30271,
-      "likes": 750,
-      "comments": 54,
+      "views": 1491,
+      "likes": 77,
+      "comments": 2,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -690,13 +776,13 @@
       }
     },
     {
-      "id": "OcFOPvV6seA",
-      "date": "2026-11-12",
-      "caption": "BASTIDORES DA RELAÇÃO ENTRE NEYMAR E SANTOS",
+      "id": "wj3CSMTYtec",
+      "date": "2026-12-11",
+      "caption": "VASCO CHEGARÁ MUITO FORTE EM 2027?",
       "type": "VIDEO",
-      "views": 10772,
-      "likes": 195,
-      "comments": 14,
+      "views": 4296,
+      "likes": 125,
+      "comments": 26,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -724,216 +810,12 @@
       }
     },
     {
-      "id": "pc9a_X0NVWM",
-      "date": "2026-11-12",
-      "caption": "AS POLÊMICAS POR TRÁS DO CASO PORTUGUESA",
+      "id": "RfxXTEJj0mA",
+      "date": "2026-12-11",
+      "caption": "RODA de SAMBA do ARLINDINHO no GENTE NOSSA",
       "type": "VIDEO",
-      "views": 9890,
-      "likes": 412,
-      "comments": 156,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "GFyxgIpH870",
-      "date": "2026-11-12",
-      "caption": "VASCO VAI AMEAÇAR A HEGEMONIA DE FLAMENGO E PALMEIRAS NO BRASIL?",
-      "type": "VIDEO",
-      "views": 6959,
-      "likes": 181,
-      "comments": 16,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "SSdvzOniMt0",
-      "date": "2026-11-12",
-      "caption": "FLÁVIO PRADO FAZ FORTE DECLARAÇÃO SOBRE A SITUAÇÃO DO CORINTHIANS",
-      "type": "VIDEO",
-      "views": 36303,
-      "likes": 702,
-      "comments": 56,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "jMjlWovy2yA",
-      "date": "2026-11-12",
-      "caption": "SEGREDO DO CABRINI PARA SER UM DOS MAIORES REPÓRTERES DA HISTÓRIA",
-      "type": "VIDEO",
-      "views": 7045,
-      "likes": 173,
-      "comments": 5,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "CiZsqq0SUls",
-      "date": "2026-11-12",
-      "caption": "FLÁVIO PRADO ABRE O JOGO SOBRE ABEL FERREIRA",
-      "type": "VIDEO",
-      "views": 11306,
-      "likes": 302,
-      "comments": 59,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "eHHAD60QV3s",
-      "date": "2026-11-12",
-      "caption": "QUEM FOI MAIOR: MESSI OU PELÉ?",
-      "type": "VIDEO",
-      "views": 1224,
-      "likes": 41,
-      "comments": 6,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "OwQGtFd6_Vk",
-      "date": "2026-11-12",
-      "caption": "IMPORTÂNCIA ABSURDA DE PELÉ E ZICO PARA A IMAGEM DO FUTEBOL BRASILEIRO",
-      "type": "VIDEO",
-      "views": 3041,
-      "likes": 110,
+      "views": 1889,
+      "likes": 40,
       "comments": 4,
       "shares": 0,
       "saves": 0,
@@ -962,12 +844,46 @@
       }
     },
     {
-      "id": "zWwPuH3WmRY",
-      "date": "2026-11-12",
-      "caption": "HISTÓRIAS DO PELÉ QUE VOCÊ NUNCA OUVIU",
+      "id": "FWlGhmhRwWI",
+      "date": "2026-12-11",
+      "caption": "ENTENDA TUDO SOBRE A CRISE GIGANTESCA DA PONTE PRETA",
       "type": "VIDEO",
-      "views": 15740,
-      "likes": 374,
+      "views": 17614,
+      "likes": 284,
+      "comments": 17,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "O_lzL2McqXI",
+      "date": "2026-12-11",
+      "caption": "CRISE INTERMINÁVEL NO CORINTHIANS: MAIS JOGADORES VÃO PEDIR A RESCISÃO?",
+      "type": "VIDEO",
+      "views": 18109,
+      "likes": 275,
       "comments": 15,
       "shares": 0,
       "saves": 0,
@@ -996,13 +912,13 @@
       }
     },
     {
-      "id": "-oTBBZn6VTg",
-      "date": "2026-11-12",
-      "caption": "FLÁVIO PRADO FAZ DESABAFO FORTE SOBRE MOMENTO POLÍTICO DO SÃO PAULO",
+      "id": "o68I0nQaKM4",
+      "date": "2026-12-11",
+      "caption": "ENTENDA O PERFIL QUE O FLAMENGO QUER NO SEU PRÓXIMO TREINADOR",
       "type": "VIDEO",
-      "views": 17523,
-      "likes": 376,
-      "comments": 45,
+      "views": 3038,
+      "likes": 76,
+      "comments": 5,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1030,13 +946,13 @@
       }
     },
     {
-      "id": "qeD6eAVuGGU",
-      "date": "2026-11-12",
-      "caption": "CARLOS VINICIUS ACERTOU COM O VASCO? LINO DE SAÍDA DO FLA? MARTINELLI DE VOLTA?",
+      "id": "KTOIPZSnVI8",
+      "date": "2026-12-11",
+      "caption": "TODAS AS INFORMAÇÕES SOBRE QUEM VAI SER O NOVO TREINADOR DO FLAMENGO",
       "type": "VIDEO",
-      "views": 18342,
-      "likes": 259,
-      "comments": 0,
+      "views": 16199,
+      "likes": 291,
+      "comments": 19,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1064,17 +980,15 @@
       }
     },
     {
-      "id": "vHCzBmWrT9g",
-      "date": "2026-11-12",
-      "caption": "Charla #783 - Badauí [Vocalista do CPM22]",
+      "id": "oA7vyEO2cHY",
+      "date": "2026-12-11",
+      "caption": "“EU VENDERIA O PAQUETÁ!”: LENO SURPREENDE AO ESCOLHER QUEM DEVE SAIR DO FLAMENGO",
       "type": "VIDEO",
-      "views": 18374,
-      "likes": 498,
+      "views": 3256,
+      "likes": 64,
       "comments": 13,
-      "shares": 1,
+      "shares": 0,
       "saves": 0,
-      "watch_minutes": 0,
-      "avg_view_duration_sec": 0,
       "platform": "youtube",
       "analysis": {
         "score": 5,
@@ -1100,17 +1014,117 @@
       }
     },
     {
-      "id": "m-MZ5cfk5nE",
-      "date": "2026-11-12",
-      "caption": "Charla #782 - Júnior Penta [Campeão do Mundo 2002]",
+      "id": "nHFC_r2cn7E",
+      "date": "2026-12-11",
+      "caption": "FALTOU AMBIÇÃO DO ANDRÉ JARDINE AO RECUSAR O FLAMENGO?",
       "type": "VIDEO",
-      "views": 16918,
-      "likes": 393,
-      "comments": 6,
+      "views": 1991,
+      "likes": 37,
+      "comments": 1,
       "shares": 0,
       "saves": 0,
-      "watch_minutes": 0,
-      "avg_view_duration_sec": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "ZRGE9tBoOq0",
+      "date": "2026-12-11",
+      "caption": "FLAMENGO VAI SER CAMPEÃO INDEPENDENTE DO NOVO TREINADOR?",
+      "type": "VIDEO",
+      "views": 3796,
+      "likes": 60,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "8gDq8moK2Aw",
+      "date": "2026-12-11",
+      "caption": "FLAMENGO PRECISA REJUVENESCER O SEU ELENCO?",
+      "type": "VIDEO",
+      "views": 702,
+      "likes": 46,
+      "comments": 3,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "HoxFpotr_Nc",
+      "date": "2026-12-11",
+      "caption": "QUAL O NOME IDEAL PARA TREINAR O FLAMENGO EM 2027?",
+      "type": "VIDEO",
+      "views": 4368,
+      "likes": 83,
+      "comments": 4,
+      "shares": 0,
+      "saves": 0,
       "platform": "youtube",
       "analysis": {
         "score": 5,
