@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-13T01:49:43.568091",
+  "date": "2026-12-12",
+  "summary": {
+    "score_medio": 5.0,
+    "total_posts": 4,
+    "total_alertas": 0,
+    "padroes": [
+      "—",
+      "—",
+      "—"
+    ],
+    "recomendacao_amanha": "—",
+    "insight_principal": "—",
+    "melhor_post_id": "18136213714685631",
+    "melhor_post_caption": "ESSA É SUCESSO DEMAIS!! 🤩🎶\n\nPodemos dizer que é um sucesso atemporal, né?! “nos Braços da Batucada” ",
+    "melhor_post_views": 11343,
+    "sponsor_stats": {
+      "#brahmanocharla": {
+        "posts": 1,
+        "views": 12583,
+        "likes": 679,
+        "comments": 22
+      },
+      "#granfinonocharla": {
+        "posts": 1,
+        "views": 12583,
+        "likes": 679,
+        "comments": 22
+      },
+      "#fornerianocharla": {
+        "posts": 1,
+        "views": 12583,
+        "likes": 679,
+        "comments": 22
+      }
+    }
+  },
+  "posts": [
+    {
+      "id": "18136213714685631",
+      "date": "2026-12-12",
+      "caption": "ESSA É SUCESSO DEMAIS!! 🤩🎶\n\nPodemos dizer que é um sucesso atemporal, né?! “nos Braços da Batucada” vem embalando os pag",
+      "url": "https://www.instagram.com/reel/Dg3hDzpBw1d/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 11343,
+      "reach": 6845,
+      "likes": 674,
+      "comments": 16,
+      "shares": 51,
+      "saves": 25,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18433299115158866",
+      "date": "2026-12-12",
+      "caption": "UM DESFILE DE TÍTULO E DE RECONEXÃO! 🥹🏆\n\nArlindinho trouxe uma aula sobre o samba e o desfile da Grande Rio 2022, que tr",
+      "url": "https://www.instagram.com/reel/Dg3XWxHBFQ4/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 13443,
+      "reach": 9437,
+      "likes": 673,
+      "comments": 16,
+      "shares": 66,
+      "saves": 46,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17970571556984764",
+      "date": "2026-12-12",
+      "caption": "ALGUÉM AÍ SE IDENTIFICA AÍ? 👀\n\nSeguindo a linha da sofrência, que ele sabe demais, Dilsinho trouxe a música “Vizinha”. C",
+      "url": "https://www.instagram.com/reel/Dg3FkW8h5Xn/",
+      "tags": [
+        "#brahmanocharla",
+        "#granfinonocharla",
+        "#fornerianocharla"
+      ],
+      "type": "VIDEO",
+      "views": 12583,
+      "reach": 8977,
+      "likes": 679,
+      "comments": 22,
+      "shares": 54,
+      "saves": 26,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "i4zdGNBuF54",
+      "date": "2026-12-12",
+      "caption": "Gente Nossa #007 - Arlindinho",
+      "type": "VIDEO",
+      "views": 9431,
+      "likes": 194,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "watch_minutes": 0,
+      "avg_view_duration_sec": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    }
+  ]
+}

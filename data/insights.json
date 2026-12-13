@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T03:02:26.239757",
-  "date": "2026-12-11",
+  "generated_at": "2026-12-13T01:49:43.568091",
+  "date": "2026-12-12",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 30,
+    "total_posts": 4,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,395 +12,44 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "17936621529162303",
-    "melhor_post_caption": "A CANETADA QUE VEIO DE UM DESAFIO! ✍🏼🔥\n\nVocê sabia dessa história? Arlindinho contou pra gente como ",
-    "melhor_post_views": 29601,
+    "melhor_post_id": "18136213714685631",
+    "melhor_post_caption": "ESSA É SUCESSO DEMAIS!! 🤩🎶\n\nPodemos dizer que é um sucesso atemporal, né?! “nos Braços da Batucada” ",
+    "melhor_post_views": 11343,
     "sponsor_stats": {
       "#brahmanocharla": {
-        "posts": 5,
-        "views": 273251,
-        "likes": 14954,
-        "comments": 609
-      },
-      "#assainocharla": {
-        "posts": 3,
-        "views": 155969,
-        "likes": 10011,
-        "comments": 98
-      },
-      "#melittanocharla": {
-        "posts": 3,
-        "views": 155969,
-        "likes": 10011,
-        "comments": 98
-      },
-      "#fornerianocharla": {
-        "posts": 5,
-        "views": 273251,
-        "likes": 14954,
-        "comments": 609
-      },
-      "#charlanamix": {
-        "posts": 2,
-        "views": 110866,
-        "likes": 1768,
-        "comments": 101
-      },
-      "#007": {
         "posts": 1,
-        "views": 0,
-        "likes": 222,
-        "comments": 3
+        "views": 12583,
+        "likes": 679,
+        "comments": 22
       },
       "#granfinonocharla": {
-        "posts": 2,
-        "views": 117282,
-        "likes": 4943,
-        "comments": 511
-      },
-      "#absolutnocharla": {
         "posts": 1,
-        "views": 100043,
-        "likes": 4244,
-        "comments": 495
+        "views": 12583,
+        "likes": 679,
+        "comments": 22
+      },
+      "#fornerianocharla": {
+        "posts": 1,
+        "views": 12583,
+        "likes": 679,
+        "comments": 22
       }
     }
   },
   "posts": [
     {
-      "id": "17936621529162303",
-      "date": "2026-12-11",
-      "caption": "A CANETADA QUE VEIO DE UM DESAFIO! ✍🏼🔥\n\nVocê sabia dessa história? Arlindinho contou pra gente como nasceu o rap “Numa C",
-      "url": "https://www.instagram.com/reel/Dg07cK-S6pt/",
+      "id": "18136213714685631",
+      "date": "2026-12-12",
+      "caption": "ESSA É SUCESSO DEMAIS!! 🤩🎶\n\nPodemos dizer que é um sucesso atemporal, né?! “nos Braços da Batucada” vem embalando os pag",
+      "url": "https://www.instagram.com/reel/Dg3hDzpBw1d/",
       "tags": [],
       "type": "VIDEO",
-      "views": 29601,
-      "reach": 18607,
-      "likes": 2219,
-      "comments": 47,
-      "shares": 359,
-      "saves": 113,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18111489206260715",
-      "date": "2026-12-11",
-      "caption": "COMO É TER AMIZADE COM JOGADOR? \n\nRenato Vicente falou dos atletas do Vasco com quem tem amizade mas deixou claro: amigo",
-      "url": "https://www.instagram.com/reel/Dg01DddSMQw/",
-      "tags": [
-        "#brahmanocharla",
-        "#assainocharla",
-        "#melittanocharla",
-        "#fornerianocharla"
-      ],
-      "type": "VIDEO",
-      "views": 82128,
-      "reach": 51544,
-      "likes": 5827,
-      "comments": 65,
-      "shares": 94,
-      "saves": 171,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17958361578319829",
-      "date": "2026-12-11",
-      "caption": "O SUCESSO ATRAVESSANDO GERAÇÕES! 🥹😍\n\nNo nosso musical com Arlindinho, o sucesso “O Show tem que Continuar” contou com o ",
-      "url": "https://www.instagram.com/reel/Dg0yf2RSq3q/",
-      "tags": [],
-      "type": "VIDEO",
-      "views": 173794,
-      "reach": 119145,
-      "likes": 16136,
-      "comments": 769,
-      "shares": 1239,
-      "saves": 379,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17879682378587709",
-      "date": "2026-12-11",
-      "caption": "ESSA HISTÓRIA É FANTÁSTICA! KKKKKKK 🤣\n\nRenato Vicente falou de uma conta no twitter que dizem ser do camisa 9 do Santos.",
-      "url": "https://www.instagram.com/reel/Dg0sQy2yiTG/",
-      "tags": [
-        "#brahmanocharla",
-        "#assainocharla",
-        "#melittanocharla",
-        "#fornerianocharla"
-      ],
-      "type": "VIDEO",
-      "views": 50037,
-      "reach": 27480,
-      "likes": 2149,
-      "comments": 21,
-      "shares": 81,
-      "saves": 95,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18122900624003895",
-      "date": "2026-12-11",
-      "caption": "COMO É CANTAR EM UM ROCK IN RIO? 👀\n\nPocah contou no Charla na Mix do quanto ficou feliz e emocionada com o convite para ",
-      "url": "https://www.instagram.com/reel/Dg0kxQRy6WA/",
-      "tags": [
-        "#charlanamix"
-      ],
-      "type": "VIDEO",
-      "views": 99474,
-      "reach": 72381,
-      "likes": 1669,
-      "comments": 88,
-      "shares": 35,
-      "saves": 72,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17900655465413427",
-      "date": "2026-12-11",
-      "caption": "PEDRO EMANUEL MUDOU O VASCO! 👏🏻\n\nA Charla de Quinta de hoje falou do ano do Gigante da Colina e o trabalho do treinador ",
-      "url": "https://www.instagram.com/reel/Dg0fnJ4SJcZ/",
-      "tags": [
-        "#brahmanocharla",
-        "#assainocharla",
-        "#melittanocharla",
-        "#fornerianocharla"
-      ],
-      "type": "VIDEO",
-      "views": 23804,
-      "reach": 17374,
-      "likes": 2035,
-      "comments": 12,
-      "shares": 27,
-      "saves": 23,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18183123592448627",
-      "date": "2026-12-11",
-      "caption": "\"DJAVAN FOI A REALIZAÇÃO DE UM SONHO!\"\n\nNo Charla na Mix, Gabi Melim falou sobre qual artistas ainda sonha em fazer proj",
-      "url": "https://www.instagram.com/reel/Dg0XjqXRIh_/",
-      "tags": [
-        "#charlanamix"
-      ],
-      "type": "VIDEO",
-      "views": 11392,
-      "reach": 8817,
-      "likes": 99,
-      "comments": 13,
-      "shares": 2,
-      "saves": 4,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18122823367779425",
-      "date": "2026-12-11",
-      "caption": "Gente Nossa #007 - Arlindinho\n\nO Gente Nossa dessa semana está no ar, e o convidado é o cantor e compositor Arlindinho.\n",
-      "url": "https://www.instagram.com/p/Dg0U4C6xbUJ/",
-      "tags": [
-        "#007"
-      ],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 222,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17998840649848652",
-      "date": "2026-12-11",
-      "caption": "“COMO É QUE VOCÊ FAZ UM NEGÓCIO DESSES?” 😮‍💨🥲\n\nEssa botou até o Betão pra sofrer na mesa do Charla!\n\nDilsinho contou sob",
-      "url": "https://www.instagram.com/reel/Dg0OfcNRuoz/",
-      "tags": [
-        "#brahmanocharla",
-        "#fornerianocharla",
-        "#granfinonocharla"
-      ],
-      "type": "VIDEO",
-      "views": 17239,
-      "reach": 13299,
-      "likes": 699,
+      "views": 11343,
+      "reach": 6845,
+      "likes": 674,
       "comments": 16,
-      "shares": 34,
-      "saves": 17,
+      "shares": 51,
+      "saves": 25,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -426,23 +75,59 @@
       }
     },
     {
-      "id": "18113100944338870",
-      "date": "2026-12-11",
-      "caption": "FLU E VASCO BRIGAM PELA MESMA COISA EM 2027? 👀\n\nNessa semana temática nas charlas de quinta, muito debate sobre as tempo",
-      "url": "https://www.instagram.com/reel/Dg0ArjcBZFY/",
+      "id": "18433299115158866",
+      "date": "2026-12-12",
+      "caption": "UM DESFILE DE TÍTULO E DE RECONEXÃO! 🥹🏆\n\nArlindinho trouxe uma aula sobre o samba e o desfile da Grande Rio 2022, que tr",
+      "url": "https://www.instagram.com/reel/Dg3XWxHBFQ4/",
+      "tags": [],
+      "type": "VIDEO",
+      "views": 13443,
+      "reach": 9437,
+      "likes": 673,
+      "comments": 16,
+      "shares": 66,
+      "saves": 46,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17970571556984764",
+      "date": "2026-12-12",
+      "caption": "ALGUÉM AÍ SE IDENTIFICA AÍ? 👀\n\nSeguindo a linha da sofrência, que ele sabe demais, Dilsinho trouxe a música “Vizinha”. C",
+      "url": "https://www.instagram.com/reel/Dg3FkW8h5Xn/",
       "tags": [
         "#brahmanocharla",
         "#granfinonocharla",
-        "#fornerianocharla",
-        "#absolutnocharla"
+        "#fornerianocharla"
       ],
       "type": "VIDEO",
-      "views": 100043,
-      "reach": 67506,
-      "likes": 4244,
-      "comments": 495,
-      "shares": 90,
-      "saves": 108,
+      "views": 12583,
+      "reach": 8977,
+      "likes": 679,
+      "comments": 22,
+      "shares": 54,
+      "saves": 26,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -468,663 +153,17 @@
       }
     },
     {
-      "id": "lavLOCZCJVQ",
-      "date": "2026-12-11",
-      "caption": "A TEMPORADA DO VASCO FOI POSITIVA? E AS EXPECATIVAS PRA 2027? | CHARLA DE QUINTA #439",
+      "id": "i4zdGNBuF54",
+      "date": "2026-12-12",
+      "caption": "Gente Nossa #007 - Arlindinho",
       "type": "VIDEO",
-      "views": 55927,
-      "likes": 2464,
-      "comments": 13,
-      "shares": 2,
+      "views": 9431,
+      "likes": 194,
+      "comments": 2,
+      "shares": 0,
       "saves": 0,
       "watch_minutes": 0,
       "avg_view_duration_sec": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "-eQo3Ly1Y3U",
-      "date": "2026-12-11",
-      "caption": "O MOVIMENTO QUE PODE MUDAR O VASCO DE PATAMAR",
-      "type": "VIDEO",
-      "views": 1243,
-      "likes": 39,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "E6lCa5YTySQ",
-      "date": "2026-12-11",
-      "caption": "COMO CHEGA O VASCO PARA A TEMPORADA DE 2027?",
-      "type": "VIDEO",
-      "views": 4491,
-      "likes": 155,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "rnKbbJAx2Yk",
-      "date": "2026-12-11",
-      "caption": "RENATO VICENTE DESABAFA SOBRE AS DERROTAS RECENTES DO VASCO EM DECISÕES",
-      "type": "VIDEO",
-      "views": 1788,
-      "likes": 53,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "0_KgqLo3Bpk",
-      "date": "2026-12-11",
-      "caption": "O QUE EXPLICA A PROIBIÇÃO DE CLÁSSICOS EM SÃO JANUÁRIO?",
-      "type": "VIDEO",
-      "views": 816,
-      "likes": 51,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "0xPqoLLmMbo",
-      "date": "2026-12-11",
-      "caption": "SÃO JANUÁRIO ESTÁ ULTRAPASSADO PARA O VASCO?",
-      "type": "VIDEO",
-      "views": 1397,
-      "likes": 50,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "KH-dEltXqMQ",
-      "date": "2026-12-11",
-      "caption": "VASCO DEVE TRATAR O CARIOCA COM SERIEDADE EM 2027?",
-      "type": "VIDEO",
-      "views": 4535,
-      "likes": 123,
-      "comments": 6,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "FR6kxKdwn5A",
-      "date": "2026-12-11",
-      "caption": "VASCO DEVERIA PRIORIZAR O BRASILEIRÃO EM 2027?",
-      "type": "VIDEO",
-      "views": 2394,
-      "likes": 86,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "BYOKmTgmuYE",
-      "date": "2026-12-11",
-      "caption": "QUAL O TAMANHO DO PEDRINHO NA HISTÓRIA DO VASCO?",
-      "type": "VIDEO",
-      "views": 1491,
-      "likes": 77,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "wj3CSMTYtec",
-      "date": "2026-12-11",
-      "caption": "VASCO CHEGARÁ MUITO FORTE EM 2027?",
-      "type": "VIDEO",
-      "views": 4296,
-      "likes": 125,
-      "comments": 26,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "RfxXTEJj0mA",
-      "date": "2026-12-11",
-      "caption": "RODA de SAMBA do ARLINDINHO no GENTE NOSSA",
-      "type": "VIDEO",
-      "views": 1889,
-      "likes": 40,
-      "comments": 4,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "FWlGhmhRwWI",
-      "date": "2026-12-11",
-      "caption": "ENTENDA TUDO SOBRE A CRISE GIGANTESCA DA PONTE PRETA",
-      "type": "VIDEO",
-      "views": 17614,
-      "likes": 284,
-      "comments": 17,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "O_lzL2McqXI",
-      "date": "2026-12-11",
-      "caption": "CRISE INTERMINÁVEL NO CORINTHIANS: MAIS JOGADORES VÃO PEDIR A RESCISÃO?",
-      "type": "VIDEO",
-      "views": 18109,
-      "likes": 275,
-      "comments": 15,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "o68I0nQaKM4",
-      "date": "2026-12-11",
-      "caption": "ENTENDA O PERFIL QUE O FLAMENGO QUER NO SEU PRÓXIMO TREINADOR",
-      "type": "VIDEO",
-      "views": 3038,
-      "likes": 76,
-      "comments": 5,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "KTOIPZSnVI8",
-      "date": "2026-12-11",
-      "caption": "TODAS AS INFORMAÇÕES SOBRE QUEM VAI SER O NOVO TREINADOR DO FLAMENGO",
-      "type": "VIDEO",
-      "views": 16199,
-      "likes": 291,
-      "comments": 19,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "oA7vyEO2cHY",
-      "date": "2026-12-11",
-      "caption": "“EU VENDERIA O PAQUETÁ!”: LENO SURPREENDE AO ESCOLHER QUEM DEVE SAIR DO FLAMENGO",
-      "type": "VIDEO",
-      "views": 3256,
-      "likes": 64,
-      "comments": 13,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "nHFC_r2cn7E",
-      "date": "2026-12-11",
-      "caption": "FALTOU AMBIÇÃO DO ANDRÉ JARDINE AO RECUSAR O FLAMENGO?",
-      "type": "VIDEO",
-      "views": 1991,
-      "likes": 37,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "ZRGE9tBoOq0",
-      "date": "2026-12-11",
-      "caption": "FLAMENGO VAI SER CAMPEÃO INDEPENDENTE DO NOVO TREINADOR?",
-      "type": "VIDEO",
-      "views": 3796,
-      "likes": 60,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "8gDq8moK2Aw",
-      "date": "2026-12-11",
-      "caption": "FLAMENGO PRECISA REJUVENESCER O SEU ELENCO?",
-      "type": "VIDEO",
-      "views": 702,
-      "likes": 46,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "HoxFpotr_Nc",
-      "date": "2026-12-11",
-      "caption": "QUAL O NOME IDEAL PARA TREINAR O FLAMENGO EM 2027?",
-      "type": "VIDEO",
-      "views": 4368,
-      "likes": 83,
-      "comments": 4,
-      "shares": 0,
-      "saves": 0,
       "platform": "youtube",
       "analysis": {
         "score": 5,
