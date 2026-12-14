@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T01:49:43.568091",
-  "date": "2026-12-12",
+  "generated_at": "2026-12-14T01:34:41.848264",
+  "date": "2026-12-13",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 4,
+    "total_posts": 5,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,44 +12,44 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18136213714685631",
-    "melhor_post_caption": "ESSA É SUCESSO DEMAIS!! 🤩🎶\n\nPodemos dizer que é um sucesso atemporal, né?! “nos Braços da Batucada” ",
-    "melhor_post_views": 11343,
+    "melhor_post_id": "18133122713483733",
+    "melhor_post_caption": "BORA COMEÇAR A SEMANA COM UM CAMISA 🔟 VITORIOSO! 🏆\n\nCraque do Mengão por muitos anos, com títulos gi",
+    "melhor_post_views": 0,
     "sponsor_stats": {
-      "#brahmanocharla": {
+      "#charlanamix": {
+        "posts": 2,
+        "views": 43724,
+        "likes": 854,
+        "comments": 12
+      },
+      "#penaltynocharla": {
         "posts": 1,
-        "views": 12583,
-        "likes": 679,
+        "views": 17768,
+        "likes": 791,
         "comments": 22
       },
-      "#granfinonocharla": {
+      "#charlanoboladeprata": {
         "posts": 1,
-        "views": 12583,
-        "likes": 679,
-        "comments": 22
-      },
-      "#fornerianocharla": {
-        "posts": 1,
-        "views": 12583,
-        "likes": 679,
-        "comments": 22
+        "views": 15151,
+        "likes": 600,
+        "comments": 9
       }
     }
   },
   "posts": [
     {
-      "id": "18136213714685631",
-      "date": "2026-12-12",
-      "caption": "ESSA É SUCESSO DEMAIS!! 🤩🎶\n\nPodemos dizer que é um sucesso atemporal, né?! “nos Braços da Batucada” vem embalando os pag",
-      "url": "https://www.instagram.com/reel/Dg3hDzpBw1d/",
+      "id": "18133122713483733",
+      "date": "2026-12-13",
+      "caption": "BORA COMEÇAR A SEMANA COM UM CAMISA 🔟 VITORIOSO! 🏆\n\nCraque do Mengão por muitos anos, com títulos gigantes na bagagem, D",
+      "url": "https://www.instagram.com/p/Dg5xwV_T7D0/",
       "tags": [],
-      "type": "VIDEO",
-      "views": 11343,
-      "reach": 6845,
-      "likes": 674,
-      "comments": 16,
-      "shares": 51,
-      "saves": 25,
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 414,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -75,58 +75,19 @@
       }
     },
     {
-      "id": "18433299115158866",
-      "date": "2026-12-12",
-      "caption": "UM DESFILE DE TÍTULO E DE RECONEXÃO! 🥹🏆\n\nArlindinho trouxe uma aula sobre o samba e o desfile da Grande Rio 2022, que tr",
-      "url": "https://www.instagram.com/reel/Dg3XWxHBFQ4/",
-      "tags": [],
-      "type": "VIDEO",
-      "views": 13443,
-      "reach": 9437,
-      "likes": 673,
-      "comments": 16,
-      "shares": 66,
-      "saves": 46,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17970571556984764",
-      "date": "2026-12-12",
-      "caption": "ALGUÉM AÍ SE IDENTIFICA AÍ? 👀\n\nSeguindo a linha da sofrência, que ele sabe demais, Dilsinho trouxe a música “Vizinha”. C",
-      "url": "https://www.instagram.com/reel/Dg3FkW8h5Xn/",
+      "id": "17972326032229779",
+      "date": "2026-12-13",
+      "caption": "O DIA EM QUE O FLAUSINO PERDEU DE 16 A 0 NO ROCKGOL! 🤣\n\nResenha boa demais no Charla na Mix com o Rogério Flausino, voca",
+      "url": "https://www.instagram.com/reel/Dg5tXuCzMrf/",
       "tags": [
-        "#brahmanocharla",
-        "#granfinonocharla",
-        "#fornerianocharla"
+        "#charlanamix"
       ],
       "type": "VIDEO",
-      "views": 12583,
-      "reach": 8977,
-      "likes": 679,
-      "comments": 22,
-      "shares": 54,
+      "views": 28844,
+      "reach": 19704,
+      "likes": 763,
+      "comments": 7,
+      "shares": 27,
       "saves": 26,
       "platform": "instagram",
       "analysis": {
@@ -153,18 +114,99 @@
       }
     },
     {
-      "id": "i4zdGNBuF54",
-      "date": "2026-12-12",
-      "caption": "Gente Nossa #007 - Arlindinho",
+      "id": "17947122675389742",
+      "date": "2026-12-13",
+      "caption": "DICA DE UMA LENDA PRA VOCÊ QUE TÁ COMEÇANDO NO FUTSAL! 👀✍🏻\n\nManoel Tobias e Vander Iacovino falaram do jogador \"multifun",
+      "url": "https://www.instagram.com/reel/Dg5gyM9BC54/",
+      "tags": [
+        "#penaltynocharla"
+      ],
       "type": "VIDEO",
-      "views": 9431,
-      "likes": 194,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "watch_minutes": 0,
-      "avg_view_duration_sec": 0,
-      "platform": "youtube",
+      "views": 17768,
+      "reach": 12104,
+      "likes": 791,
+      "comments": 22,
+      "shares": 126,
+      "saves": 32,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18402311788203505",
+      "date": "2026-12-13",
+      "caption": "\"ELE SABE OS ATALHOS, TEM AS MANHAS!\" 🧤👏🏻\n\nOtávio, goleiro do Cruzeiro, falou no Bola de Prata sobre sua idolatria pelo ",
+      "url": "https://www.instagram.com/reel/Dg5ZZOYhwU9/",
+      "tags": [
+        "#charlanoboladeprata"
+      ],
+      "type": "VIDEO",
+      "views": 15151,
+      "reach": 10428,
+      "likes": 600,
+      "comments": 9,
+      "shares": 15,
+      "saves": 20,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17919772302510311",
+      "date": "2026-12-13",
+      "caption": "A MÚSICA ATRAVESSA O TEMPO! \n\nGabi Melim contou no Charla na Mix como foi o processo de composição de \"Meu Abrigo\", músi",
+      "url": "https://www.instagram.com/reel/Dg5Bqzwh5y2/",
+      "tags": [
+        "#charlanamix"
+      ],
+      "type": "VIDEO",
+      "views": 14880,
+      "reach": 12198,
+      "likes": 91,
+      "comments": 5,
+      "shares": 5,
+      "saves": 8,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
