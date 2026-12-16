@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T07:22:37.656882",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-16T04:40:06.394914",
+  "date": "2026-12-15",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 24,
+    "total_posts": 14,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,46 +12,58 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18492583144117047",
-    "melhor_post_caption": "“ELE SEMPRE QUIS VENCER!” 🏆👏🏼\n\nO ChatGPT chegou mais uma vez mandando muito bem na pergunta pro noss",
-    "melhor_post_views": 29627,
+    "melhor_post_id": "18131418934997991",
+    "melhor_post_caption": "TODO MUNDO SABE QUAL É A MELHOR FAROFA, NÉ?! 😍\n\nSe liga nos versos do Arlindinho pra @granfinoalimen",
+    "melhor_post_views": 6442,
     "sponsor_stats": {
-      "#chatgptnocharla": {
-        "posts": 5,
-        "views": 110773,
-        "likes": 8069,
-        "comments": 147
+      "#granfinonocharla": {
+        "posts": 1,
+        "views": 6442,
+        "likes": 177,
+        "comments": 3
+      },
+      "#outbacknocharla": {
+        "posts": 3,
+        "views": 259540,
+        "likes": 8792,
+        "comments": 607
+      },
+      "#brahmanocharla": {
+        "posts": 3,
+        "views": 259540,
+        "likes": 8792,
+        "comments": 607
       },
       "#lubraxnocharla": {
-        "posts": 4,
-        "views": 81146,
-        "likes": 6283,
-        "comments": 126
-      },
-      "#charlanamix": {
         "posts": 1,
-        "views": 23974,
-        "likes": 327,
-        "comments": 4
+        "views": 31917,
+        "likes": 3213,
+        "comments": 52
+      },
+      "#chatgptnocharla": {
+        "posts": 1,
+        "views": 31917,
+        "likes": 3213,
+        "comments": 52
       }
     }
   },
   "posts": [
     {
-      "id": "18492583144117047",
-      "date": "2026-12-14",
-      "caption": "“ELE SEMPRE QUIS VENCER!” 🏆👏🏼\n\nO ChatGPT chegou mais uma vez mandando muito bem na pergunta pro nosso convidado, e o Die",
-      "url": "https://www.instagram.com/reel/Dg8gD7Eh5oT/",
+      "id": "18131418934997991",
+      "date": "2026-12-15",
+      "caption": "TODO MUNDO SABE QUAL É A MELHOR FAROFA, NÉ?! 😍\n\nSe liga nos versos do Arlindinho pra @granfinoalimentos e segue o consel",
+      "url": "https://www.instagram.com/reel/Dg_GYBzh-uU/",
       "tags": [
-        "#chatgptnocharla"
+        "#granfinonocharla"
       ],
       "type": "VIDEO",
-      "views": 29627,
-      "reach": 19937,
-      "likes": 1786,
-      "comments": 21,
-      "shares": 73,
-      "saves": 36,
+      "views": 6442,
+      "reach": 5093,
+      "likes": 177,
+      "comments": 3,
+      "shares": 12,
+      "saves": 3,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -77,21 +89,21 @@
       }
     },
     {
-      "id": "18664117585045532",
-      "date": "2026-12-14",
-      "caption": "\"EU SOU APAIXONADO POR LIDERANÇA!\"\n\nLíder nato dentro de campo, Diego falou da mudança interna que promoveu em sua vida ",
-      "url": "https://www.instagram.com/reel/Dg8csjezyYP/",
+      "id": "18106306997541169",
+      "date": "2026-12-15",
+      "caption": "A READEQUAÇÃO DO FLAMENGO PREOCUPA? 👀\n\nEm um ano de mudanças como 2027, como um dos principais elencos do continente vai",
+      "url": "https://www.instagram.com/reel/Dg-z3R5TplY/",
       "tags": [
-        "#lubraxnocharla",
-        "#chatgptnocharla"
+        "#outbacknocharla",
+        "#brahmanocharla"
       ],
       "type": "VIDEO",
-      "views": 9869,
-      "reach": 7363,
-      "likes": 692,
-      "comments": 7,
+      "views": 26073,
+      "reach": 19010,
+      "likes": 867,
+      "comments": 23,
       "shares": 7,
-      "saves": 13,
+      "saves": 27,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -117,18 +129,21 @@
       }
     },
     {
-      "id": "18403766266206558",
-      "date": "2026-12-14",
-      "caption": "COMO ESTÁ A SITUAÇÃO ENTRE CORINTHIANS E ANDRÉ? 👀\n\nA notícia não para e Joanna de Assis trouxe atualizações sobre o club",
-      "url": "https://www.instagram.com/reel/Dg8bgt1Ts0B/",
-      "tags": [],
+      "id": "17991341583092275",
+      "date": "2026-12-15",
+      "caption": "O DEBATE FICOU QUENTE! 🔥🤣\n\nComo não pode deixar de ser quando tem Phill e Azevedo na mesa, o papo sobre o 2027 de Flumin",
+      "url": "https://www.instagram.com/reel/Dg-rkOYB1Ri/",
+      "tags": [
+        "#outbacknocharla",
+        "#brahmanocharla"
+      ],
       "type": "VIDEO",
-      "views": 36182,
-      "reach": 27339,
-      "likes": 1376,
-      "comments": 80,
-      "shares": 144,
-      "saves": 45,
+      "views": 142616,
+      "reach": 91772,
+      "likes": 5359,
+      "comments": 445,
+      "shares": 209,
+      "saves": 203,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -154,21 +169,21 @@
       }
     },
     {
-      "id": "18122262115963591",
-      "date": "2026-12-14",
-      "caption": "\"AQUELE TÍTULO FOI NA HONRA!\"\n\nDiego contou bastidores do título de 2020, a dificuldade que ele e o jogadores encontrara",
-      "url": "https://www.instagram.com/reel/Dg8VjNyzqR1/",
+      "id": "18138874738760792",
+      "date": "2026-12-15",
+      "caption": "A NAÇÃO TÁ DE BRAÇOS ABERTOS! 🥹⚫️🔴\n\nDe ídolo pra ídolo, Diego fala sobre a possibilidade de Gabigol voltar a vestir o ma",
+      "url": "https://www.instagram.com/reel/Dg-k4RZBV_D/",
       "tags": [
         "#lubraxnocharla",
         "#chatgptnocharla"
       ],
       "type": "VIDEO",
-      "views": 22136,
-      "reach": 14069,
-      "likes": 1828,
-      "comments": 24,
-      "shares": 88,
-      "saves": 49,
+      "views": 31917,
+      "reach": 23194,
+      "likes": 3213,
+      "comments": 52,
+      "shares": 187,
+      "saves": 100,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -194,21 +209,21 @@
       }
     },
     {
-      "id": "18150719056576375",
-      "date": "2026-12-14",
-      "caption": "UM DIA INESQUECÍVEL PRO DIEGO E PRA NAÇÃO! 🥹🔴⚫️\n\nA recepção da torcida do Flamengo pro Diego foi um negócio absurdo. E m",
-      "url": "https://www.instagram.com/reel/Dg8SA-lzL72/",
+      "id": "18150939559581892",
+      "date": "2026-12-15",
+      "caption": "“O ELENCO DO BOTAFOGO É MUITO SUPERIOR AO DA SÉRIE B!” 👀\n\nNa nossa Charla de Quinta especial de fim de ano, o Canta falo",
+      "url": "https://www.instagram.com/reel/Dg-dvnohVV9/",
       "tags": [
-        "#lubraxnocharla",
-        "#chatgptnocharla"
+        "#outbacknocharla",
+        "#brahmanocharla"
       ],
       "type": "VIDEO",
-      "views": 17123,
-      "reach": 11602,
-      "likes": 1957,
-      "comments": 83,
-      "shares": 81,
-      "saves": 42,
+      "views": 90851,
+      "reach": 56187,
+      "likes": 2566,
+      "comments": 139,
+      "shares": 65,
+      "saves": 71,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -234,131 +249,15 @@
       }
     },
     {
-      "id": "18119511554118741",
-      "date": "2026-12-14",
+      "id": "17880239232586316",
+      "date": "2026-12-15",
       "caption": "CHEGOU A NOSSA AGENDA DA SEMANA! 🚀🔥\n\nNo clima do fim de ano, a agenda do Charla tá recheada de episódios especiais e che",
-      "url": "https://www.instagram.com/p/Dg8NA0TTAaT/",
+      "url": "https://www.instagram.com/p/Dg-ONogBSu_/",
       "tags": [],
       "type": "IMAGE",
       "views": 0,
       "reach": 0,
-      "likes": 172,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17918660475664887",
-      "date": "2026-12-14",
-      "caption": "CLIMA FICOU TENSO E O CAPITÃO RESOLVEU! 😰\n\nCom a vontade de ganhar tomando conta, Diego contou pra gente de quando o cli",
-      "url": "https://www.instagram.com/reel/Dg8IMvRTsoz/",
-      "tags": [
-        "#lubraxnocharla",
-        "#chatgptnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 32018,
-      "reach": 19682,
-      "likes": 1806,
-      "comments": 12,
-      "shares": 75,
-      "saves": 47,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17983493787155784",
-      "date": "2026-12-14",
-      "caption": "O ZECA É ESPETACULAR! 😂\n\nGabi Melim contou no Charla na Mix sobre sua amizade com o Zeca Pagodinho e contou uma resenha ",
-      "url": "https://www.instagram.com/reel/Dg8Ev7IzPQh/",
-      "tags": [
-        "#charlanamix"
-      ],
-      "type": "VIDEO",
-      "views": 23974,
-      "reach": 19016,
-      "likes": 327,
-      "comments": 4,
-      "shares": 15,
-      "saves": 13,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18485458303138727",
-      "date": "2026-12-14",
-      "caption": "HOJE É DIA DO CHARLA VESTIR A 🔟!\n\nDaqui a pouco, ao vivo, teremos uma charla com Diego Ribas. Craque da camisa 10, que m",
-      "url": "https://www.instagram.com/p/Dg7kNN2BYDA/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 222,
+      "likes": 60,
       "comments": 3,
       "shares": 0,
       "saves": 0,
@@ -387,420 +286,12 @@
       }
     },
     {
-      "id": "KOErld_MDz0",
-      "date": "2026-12-14",
-      "caption": "BASTIDORES EXCLUSIVOS DA CRISE NO CORINTHIANS ",
+      "id": "CUeqE1gW_vQ",
+      "date": "2026-12-15",
+      "caption": "QUAL O PLANEJAMENTO DO VASCO PARA 2027?",
       "type": "VIDEO",
-      "views": 24694,
-      "likes": 485,
-      "comments": 26,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "p_5AIuA9rpM",
-      "date": "2026-12-14",
-      "caption": "O DIA EM QUE O ANDRÉ LUÍS PEDIU DINHEIRO EMPRESTADO PARA O DIEGO",
-      "type": "VIDEO",
-      "views": 6003,
-      "likes": 128,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "UtLL8I9a0xc",
-      "date": "2026-12-14",
-      "caption": "AULA ABSURDA DO DIEGO SOBRE O QUE É SER UM LÍDER",
-      "type": "VIDEO",
-      "views": 1911,
-      "likes": 52,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "JDv1aW5Bj-g",
-      "date": "2026-12-14",
-      "caption": "ENTREVISTA FORTE DO DIEGO DURANTE MOMENTO TENSO DA SUA PASSAGEM PELO FLAMENGO",
-      "type": "VIDEO",
-      "views": 2054,
-      "likes": 40,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "blnCTWa07GA",
-      "date": "2026-12-14",
-      "caption": "DIEGO RIBAS FALA SOBRE A IMPORTÂNCIA DO DENIR NA SUA CARREIRA",
-      "type": "VIDEO",
-      "views": 5903,
-      "likes": 117,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "mgfGJOsbUTc",
-      "date": "2026-12-14",
-      "caption": "DIEGO RIBAS FALA SOBRE A SUA APOSENTADORIA DO FUTEBOL",
-      "type": "VIDEO",
-      "views": 872,
-      "likes": 17,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "gHOmhc4qIvc",
-      "date": "2026-12-14",
-      "caption": "DIEGO RIBAS RELEMBRA OS BASTIDORES DA FINAL DA LIBERTADORES DE 2019",
-      "type": "VIDEO",
-      "views": 1521,
-      "likes": 40,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "o_FukG2XIdI",
-      "date": "2026-12-14",
-      "caption": "BRASILEIRÃO DE 2020 FOI FUNDAMENTAL PARA A GERAÇÃO VENCEDORA DO FLAMENGO",
-      "type": "VIDEO",
-      "views": 1114,
-      "likes": 26,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "ZPoxQZ_3v2c",
-      "date": "2026-12-14",
-      "caption": "POR QUE O FLAMENGO DE 2019 FOI TÃO ESPECIAL?",
-      "type": "VIDEO",
-      "views": 2477,
-      "likes": 76,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "N1Bu4QtSKeg",
-      "date": "2026-12-14",
-      "caption": "DIEGO RIBAS ABRE O JOGO SOBRE A DEMISSÃO DO FILIPE LUÍS NO FLAMENGO",
-      "type": "VIDEO",
-      "views": 1286,
-      "likes": 34,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "s0Sgn07CReA",
-      "date": "2026-12-14",
-      "caption": "DIEGO RIBAS FALA SOBRE BANDEIRA DE MELLO E A POLÍTICA DO FLAMENGO",
-      "type": "VIDEO",
-      "views": 1131,
-      "likes": 33,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "fyKrv9lIPVk",
-      "date": "2026-12-14",
-      "caption": "SEGREDO DO JORGE JESUS PARA FAZER HISTÓRIA NO FLAMENGO",
-      "type": "VIDEO",
-      "views": 3262,
-      "likes": 107,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "A3di6De67Uo",
-      "date": "2026-12-14",
-      "caption": "DIEGO RIBAS REVELA CONVERSA INÉDITA QUE TEVE COM O JORGE JESUS",
-      "type": "VIDEO",
-      "views": 3327,
-      "likes": 122,
+      "views": 6037,
+      "likes": 192,
       "comments": 5,
       "shares": 0,
       "saves": 0,
@@ -829,13 +320,13 @@
       }
     },
     {
-      "id": "FpCAUNhEqk4",
-      "date": "2026-12-14",
-      "caption": "DIEGO RIBAS ABRE O CORAÇÃO E SE DECLARA PARA A TORCIDA DO FLAMENGO",
+      "id": "hdj0IJMiwZo",
+      "date": "2026-12-15",
+      "caption": "BRUNO CANTARELLI ABRE O JOGO SOBRE AS SUAS EXPECTATIVAS PARA O BOTAFOGO NA SÉRIE B",
       "type": "VIDEO",
-      "views": 3905,
-      "likes": 145,
-      "comments": 3,
+      "views": 30414,
+      "likes": 381,
+      "comments": 50,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -863,13 +354,183 @@
       }
     },
     {
-      "id": "HkRmApyBxeA",
-      "date": "2026-12-14",
-      "caption": "Charla #794 - Diego Ribas [Ex-jogador]",
+      "id": "9C0TH8xaGxg",
+      "date": "2026-12-15",
+      "caption": "DISCUSSÃO INTENSA ENTRE PHILL E AZEVEDO SOBRE O 2027 DE FLUMINENSE E VASCO",
       "type": "VIDEO",
-      "views": 44559,
-      "likes": 1484,
-      "comments": 22,
+      "views": 13860,
+      "likes": 254,
+      "comments": 32,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "XpAt8P5uuXQ",
+      "date": "2026-12-15",
+      "caption": "QUEM FOI MELHOR: THIAGO SILVA OU MAURO GALVÃO?",
+      "type": "VIDEO",
+      "views": 11756,
+      "likes": 196,
+      "comments": 99,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "BX4BZUejprs",
+      "date": "2026-12-15",
+      "caption": "COMO A NOVA SAF DO VASCO VAI TRANSFORMAR O CLUBE?",
+      "type": "VIDEO",
+      "views": 26171,
+      "likes": 533,
+      "comments": 39,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "oDMkULMMQ50",
+      "date": "2026-12-15",
+      "caption": "QUAL SERÁ A BRIGA DO VASCO NO BRASILEIRÃO DE 2027?",
+      "type": "VIDEO",
+      "views": 16251,
+      "likes": 369,
+      "comments": 27,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "wYgzXAmb-SI",
+      "date": "2026-12-15",
+      "caption": "ELENCO DO FLAMENGO VAI PIORAR EM 2027?",
+      "type": "VIDEO",
+      "views": 11916,
+      "likes": 177,
+      "comments": 12,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "Y1HEJo1yPJ4",
+      "date": "2026-12-15",
+      "caption": "CHARLA DE QUINTA ESPECIAL DE FIM DE ANO DIRETO DO OUTBACK! | CHARLA DE QUINTA #440",
+      "type": "VIDEO",
+      "views": 28052,
+      "likes": 627,
+      "comments": 10,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
