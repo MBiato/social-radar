@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T19:47:30.059310",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-17T16:18:34.481088",
+  "date": "2026-12-16",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 14,
+    "total_posts": 15,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,97 +12,78 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18131418934997991",
-    "melhor_post_caption": "TODO MUNDO SABE QUAL É A MELHOR FAROFA, NÉ?! 😍\n\nSe liga nos versos do Arlindinho pra @granfinoalimen",
-    "melhor_post_views": 9437,
+    "melhor_post_id": "18129645100903121",
+    "melhor_post_caption": "“QUANDO A BOLA TÁ ENTRANDO, NINGUÉM SE IMPORTA COM O QUE TÁ ACONTECENDO” 👀\n\nNa nossa semana de análi",
+    "melhor_post_views": 37756,
     "sponsor_stats": {
-      "#granfinonocharla": {
-        "posts": 1,
-        "views": 9437,
-        "likes": 236,
-        "comments": 2
-      },
-      "#outbacknocharla": {
-        "posts": 3,
-        "views": 331157,
-        "likes": 11101,
-        "comments": 729
-      },
       "#brahmanocharla": {
         "posts": 3,
-        "views": 331157,
-        "likes": 11101,
-        "comments": 729
+        "views": 186233,
+        "likes": 16745,
+        "comments": 202
       },
-      "#lubraxnocharla": {
-        "posts": 1,
-        "views": 44623,
-        "likes": 4492,
-        "comments": 78
+      "#penaltynocharla": {
+        "posts": 2,
+        "views": 117714,
+        "likes": 7381,
+        "comments": 83
       },
-      "#chatgptnocharla": {
+      "#assainocharla": {
+        "posts": 2,
+        "views": 117714,
+        "likes": 7381,
+        "comments": 83
+      },
+      "#melittanocharla": {
+        "posts": 2,
+        "views": 117714,
+        "likes": 7381,
+        "comments": 83
+      },
+      "#fornerianocharla": {
         "posts": 1,
-        "views": 44623,
-        "likes": 4492,
-        "comments": 78
+        "views": 68519,
+        "likes": 9364,
+        "comments": 119
+      },
+      "#granfinonocharla": {
+        "posts": 1,
+        "views": 68519,
+        "likes": 9364,
+        "comments": 119
+      },
+      "#absolutnocharla": {
+        "posts": 1,
+        "views": 79958,
+        "likes": 6238,
+        "comments": 51
+      },
+      "#795": {
+        "posts": 1,
+        "views": 0,
+        "likes": 207,
+        "comments": 4
       }
     }
   },
   "posts": [
     {
-      "id": "18131418934997991",
-      "date": "2026-12-15",
-      "caption": "TODO MUNDO SABE QUAL É A MELHOR FAROFA, NÉ?! 😍\n\nSe liga nos versos do Arlindinho pra @granfinoalimentos e segue o consel",
-      "url": "https://www.instagram.com/reel/Dg_GYBzh-uU/",
+      "id": "18129645100903121",
+      "date": "2026-12-16",
+      "caption": "“QUANDO A BOLA TÁ ENTRANDO, NINGUÉM SE IMPORTA COM O QUE TÁ ACONTECENDO” 👀\n\nNa nossa semana de análises das temporadas, ",
+      "url": "https://www.instagram.com/reel/DhBVhiJTWS2/",
       "tags": [
-        "#granfinonocharla"
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#assainocharla",
+        "#melittanocharla"
       ],
       "type": "VIDEO",
-      "views": 9437,
-      "reach": 7402,
-      "likes": 236,
-      "comments": 2,
-      "shares": 14,
-      "saves": 5,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18106306997541169",
-      "date": "2026-12-15",
-      "caption": "A READEQUAÇÃO DO FLAMENGO PREOCUPA? 👀\n\nEm um ano de mudanças como 2027, como um dos principais elencos do continente vai",
-      "url": "https://www.instagram.com/reel/Dg-z3R5TplY/",
-      "tags": [
-        "#outbacknocharla",
-        "#brahmanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 36810,
-      "reach": 27109,
-      "likes": 1267,
-      "comments": 38,
-      "shares": 16,
+      "views": 37756,
+      "reach": 25593,
+      "likes": 1143,
+      "comments": 32,
+      "shares": 53,
       "saves": 36,
       "platform": "instagram",
       "analysis": {
@@ -129,21 +110,22 @@
       }
     },
     {
-      "id": "17991341583092275",
-      "date": "2026-12-15",
-      "caption": "O DEBATE FICOU QUENTE! 🔥🤣\n\nComo não pode deixar de ser quando tem Phill e Azevedo na mesa, o papo sobre o 2027 de Flumin",
-      "url": "https://www.instagram.com/reel/Dg-rkOYB1Ri/",
+      "id": "18356740045286097",
+      "date": "2026-12-16",
+      "caption": "“ELE FOI UM DOS PROFISSIONAIS QUE MAIS MOSTROU AMOR PELO VASCO” 💢🔥\n\nDilsinho rasgou elogios ao hoje presidente Pedrinho,",
+      "url": "https://www.instagram.com/reel/DhBJvgQhKp-/",
       "tags": [
-        "#outbacknocharla",
-        "#brahmanocharla"
+        "#brahmanocharla",
+        "#fornerianocharla",
+        "#granfinonocharla"
       ],
       "type": "VIDEO",
-      "views": 182257,
-      "reach": 116649,
-      "likes": 6782,
-      "comments": 533,
-      "shares": 234,
-      "saves": 230,
+      "views": 68519,
+      "reach": 48484,
+      "likes": 9364,
+      "comments": 119,
+      "shares": 278,
+      "saves": 137,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -169,95 +151,97 @@
       }
     },
     {
-      "id": "18138874738760792",
-      "date": "2026-12-15",
-      "caption": "A NAÇÃO TÁ DE BRAÇOS ABERTOS! 🥹⚫️🔴\n\nDe ídolo pra ídolo, Diego fala sobre a possibilidade de Gabigol voltar a vestir o ma",
-      "url": "https://www.instagram.com/reel/Dg-k4RZBV_D/",
-      "tags": [
-        "#lubraxnocharla",
-        "#chatgptnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 44623,
-      "reach": 33750,
-      "likes": 4492,
-      "comments": 78,
-      "shares": 247,
-      "saves": 124,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18150939559581892",
-      "date": "2026-12-15",
-      "caption": "“O ELENCO DO BOTAFOGO É MUITO SUPERIOR AO DA SÉRIE B!” 👀\n\nNa nossa Charla de Quinta especial de fim de ano, o Canta falo",
-      "url": "https://www.instagram.com/reel/Dg-dvnohVV9/",
-      "tags": [
-        "#outbacknocharla",
-        "#brahmanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 112090,
-      "reach": 71704,
-      "likes": 3052,
-      "comments": 158,
-      "shares": 80,
-      "saves": 86,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17880239232586316",
-      "date": "2026-12-15",
-      "caption": "CHEGOU A NOSSA AGENDA DA SEMANA! 🚀🔥\n\nNo clima do fim de ano, a agenda do Charla tá recheada de episódios especiais e che",
-      "url": "https://www.instagram.com/p/Dg-ONogBSu_/",
+      "id": "18146232166714519",
+      "date": "2026-12-16",
+      "caption": "HOJE É DIA DE BASTIDORES DO FUTEBOL NO CHARLA! 👀🔥\n\nO nosso convidado de hoje é o ex-diretor executivo de futebol do Cruz",
+      "url": "https://www.instagram.com/p/DhA3cX2hQ98/",
       "tags": [],
       "type": "IMAGE",
       "views": 0,
       "reach": 0,
-      "likes": 71,
+      "likes": 39,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17915240667597630",
+      "date": "2026-12-16",
+      "caption": "“EU QUERO VIRAR TREINADOR!” 🔴⚫️\n\nEssa foi a frase de Filipe Luís logo após comunicar a diretoria do Flamengo que se apos",
+      "url": "https://www.instagram.com/reel/DhBwhxoBPku/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#assainocharla",
+        "#melittanocharla",
+        "#absolutnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 79958,
+      "reach": 50425,
+      "likes": 6238,
+      "comments": 51,
+      "shares": 153,
+      "saves": 196,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18119766107127447",
+      "date": "2026-12-16",
+      "caption": "Charla #795 - Bruno Spindel\n\nO Charla recebe mais uma vez o diretor de futebol Bruno Spindel, com trabalho recente no Cr",
+      "url": "https://www.instagram.com/p/DhBegQPzcEJ/",
+      "tags": [
+        "#795"
+      ],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 207,
       "comments": 4,
       "shares": 0,
       "saves": 0,
@@ -286,13 +270,13 @@
       }
     },
     {
-      "id": "CUeqE1gW_vQ",
-      "date": "2026-12-15",
-      "caption": "QUAL O PLANEJAMENTO DO VASCO PARA 2027?",
+      "id": "r-DvMu1XyQY",
+      "date": "2026-12-16",
+      "caption": "Charla #795 - Bruno Spindel [Ex-diretor executivo do Cruzeiro]",
       "type": "VIDEO",
-      "views": 12045,
-      "likes": 349,
-      "comments": 8,
+      "views": 24240,
+      "likes": 325,
+      "comments": 2,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -320,13 +304,13 @@
       }
     },
     {
-      "id": "hdj0IJMiwZo",
-      "date": "2026-12-15",
-      "caption": "BRUNO CANTARELLI ABRE O JOGO SOBRE AS SUAS EXPECTATIVAS PARA O BOTAFOGO NA SÉRIE B",
+      "id": "68D-4YxxgWE",
+      "date": "2026-12-16",
+      "caption": "ARLINDINHO REVELA DETALHES DE TURNÊ HISTÓRICA COM ZECA, ARAGÃO E ALCIONE",
       "type": "VIDEO",
-      "views": 56732,
-      "likes": 664,
-      "comments": 102,
+      "views": 1005,
+      "likes": 14,
+      "comments": 0,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -354,13 +338,13 @@
       }
     },
     {
-      "id": "9C0TH8xaGxg",
-      "date": "2026-12-15",
-      "caption": "DISCUSSÃO INTENSA ENTRE PHILL E AZEVEDO SOBRE O 2027 DE FLUMINENSE E VASCO",
+      "id": "gR98OX6newk",
+      "date": "2026-12-16",
+      "caption": "ARLINDINHO REVELA OS BASTIDORES DA COMPOSIÇÃO DE UM SAMBA HISTÓRICO DE ARLINDO CRUZ",
       "type": "VIDEO",
-      "views": 21000,
-      "likes": 370,
-      "comments": 55,
+      "views": 13230,
+      "likes": 156,
+      "comments": 16,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -388,13 +372,13 @@
       }
     },
     {
-      "id": "XpAt8P5uuXQ",
-      "date": "2026-12-15",
-      "caption": "QUEM FOI MELHOR: THIAGO SILVA OU MAURO GALVÃO?",
+      "id": "uHUlI1F8CRQ",
+      "date": "2026-12-16",
+      "caption": "ARLINDINHO ABRE O JOGO SOBRE A RELAÇÃO ENTRE COMPOSITORES E CARNAVALESCOS",
       "type": "VIDEO",
-      "views": 17305,
-      "likes": 295,
-      "comments": 157,
+      "views": 4465,
+      "likes": 51,
+      "comments": 2,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -422,13 +406,13 @@
       }
     },
     {
-      "id": "BX4BZUejprs",
-      "date": "2026-12-15",
-      "caption": "COMO A NOVA SAF DO VASCO VAI TRANSFORMAR O CLUBE?",
+      "id": "QJfkxD6uYVc",
+      "date": "2026-12-16",
+      "caption": "O SAMBA QUE MUDOU A HISTÓRIA DA GRANDE RIO",
       "type": "VIDEO",
-      "views": 35093,
-      "likes": 704,
-      "comments": 49,
+      "views": 4206,
+      "likes": 63,
+      "comments": 2,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -456,13 +440,13 @@
       }
     },
     {
-      "id": "oDMkULMMQ50",
-      "date": "2026-12-15",
-      "caption": "QUAL SERÁ A BRIGA DO VASCO NO BRASILEIRÃO DE 2027?",
+      "id": "RLnFDypvNWc",
+      "date": "2026-12-16",
+      "caption": "ARLINDINHO REVELA O SEU SAMBA-ENREDO FAVORITO EM PARCERIA COM O SEU PAI",
       "type": "VIDEO",
-      "views": 22956,
-      "likes": 491,
-      "comments": 34,
+      "views": 1905,
+      "likes": 27,
+      "comments": 0,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -490,13 +474,13 @@
       }
     },
     {
-      "id": "wYgzXAmb-SI",
-      "date": "2026-12-15",
-      "caption": "ELENCO DO FLAMENGO VAI PIORAR EM 2027?",
+      "id": "uAG8thXaLrU",
+      "date": "2026-12-16",
+      "caption": "A CARTA DE BABI CRUZ PARA O ARLINDO QUE VIROU SAMBA",
       "type": "VIDEO",
-      "views": 16794,
-      "likes": 260,
-      "comments": 19,
+      "views": 3608,
+      "likes": 43,
+      "comments": 2,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -524,13 +508,81 @@
       }
     },
     {
-      "id": "Y1HEJo1yPJ4",
-      "date": "2026-12-15",
-      "caption": "CHARLA DE QUINTA ESPECIAL DE FIM DE ANO DIRETO DO OUTBACK! | CHARLA DE QUINTA #440",
+      "id": "9bpVWaR_FGI",
+      "date": "2026-12-16",
+      "caption": "O SAMBA DO ARLINDO CRUZ QUE VOLTOU A FAZER SUCESSO EM 2026",
       "type": "VIDEO",
-      "views": 29781,
-      "likes": 685,
-      "comments": 26,
+      "views": 1824,
+      "likes": 34,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "rVlHKd3-Kjc",
+      "date": "2026-12-16",
+      "caption": "CONSELHO DO ARLINDO CRUZ FEZ ARLINDINHO PROSPERAR NO SAMBA",
+      "type": "VIDEO",
+      "views": 1451,
+      "likes": 59,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "xIRni2W9q4I",
+      "date": "2026-12-16",
+      "caption": "NORTHAMPTON ESTÁ EM CRISE! VAMOS TER QUE MUDAR TUDO?",
+      "type": "VIDEO",
+      "views": 7267,
+      "likes": 151,
+      "comments": 10,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
