@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T16:04:38.705513",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-19T15:23:15.392302",
+  "date": "2026-12-18",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 18,
+    "total_posts": 5,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,235 +12,57 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18102752690559247",
-    "melhor_post_caption": "ESSA NÃO DÁ PRA PERDER! 👀\n\nPromoção Partiu pro Jogo com Lubrax\n\nA Lubrax vai te levar pro Rio de Jan",
-    "melhor_post_views": 5191,
+    "melhor_post_id": "18397397401227805",
+    "melhor_post_caption": "FIZEMOS HISTÓRIA! \n\nO legado da parceria entre Charla e Premiere fica pra sempre! Foram mais de três",
+    "melhor_post_views": 9318,
     "sponsor_stats": {
-      "#lubrax": {
-        "posts": 1,
-        "views": 5191,
-        "likes": 36,
-        "comments": 1
-      },
-      "#publi": {
-        "posts": 1,
-        "views": 5191,
-        "likes": 36,
-        "comments": 1
-      },
       "#brahmanocharla": {
-        "posts": 3,
-        "views": 884163,
-        "likes": 62302,
-        "comments": 1026
+        "posts": 1,
+        "views": 9770,
+        "likes": 357,
+        "comments": 2
       },
       "#penaltynocharla": {
-        "posts": 3,
-        "views": 884163,
-        "likes": 62302,
-        "comments": 1026
+        "posts": 1,
+        "views": 9770,
+        "likes": 357,
+        "comments": 2
       },
       "#assainocharla": {
-        "posts": 3,
-        "views": 884163,
-        "likes": 62302,
-        "comments": 1026
+        "posts": 1,
+        "views": 9770,
+        "likes": 357,
+        "comments": 2
       },
       "#melittanocharla": {
-        "posts": 3,
-        "views": 884163,
-        "likes": 62302,
-        "comments": 1026
+        "posts": 1,
+        "views": 9770,
+        "likes": 357,
+        "comments": 2
       },
       "#absolutnocharla": {
-        "posts": 3,
-        "views": 884163,
-        "likes": 62302,
-        "comments": 1026
+        "posts": 1,
+        "views": 9770,
+        "likes": 357,
+        "comments": 2
       }
     }
   },
   "posts": [
     {
-      "id": "18102752690559247",
-      "date": "2026-12-17",
-      "caption": "ESSA NÃO DÁ PRA PERDER! 👀\n\nPromoção Partiu pro Jogo com Lubrax\n\nA Lubrax vai te levar pro Rio de Janeiro, pra assistir u",
-      "url": "https://www.instagram.com/reel/DhDhe6UhVk5/",
-      "tags": [
-        "#lubrax",
-        "#publi"
-      ],
+      "id": "18397397401227805",
+      "date": "2026-12-18",
+      "caption": "FIZEMOS HISTÓRIA! \n\nO legado da parceria entre Charla e Premiere fica pra sempre! Foram mais de três anos histórias send",
+      "url": "https://www.instagram.com/reel/DhG0y2fzU2N/",
+      "tags": [],
       "type": "VIDEO",
-      "views": 5191,
-      "reach": 4724,
-      "likes": 36,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18132464995891177",
-      "date": "2026-12-17",
-      "caption": "“ELE TRABALHOU PRATICAMENTE DE GRAÇA EM 2019!” 😳\n\nBruno Spindel revelou na nossa charla bastidores da vinda de Filipe Lu",
-      "url": "https://www.instagram.com/reel/DhB11wBh-kE/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla",
-        "#absolutnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 797623,
-      "reach": 540837,
-      "likes": 57828,
-      "comments": 903,
-      "shares": 7748,
-      "saves": 1613,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18132319549851635",
-      "date": "2026-12-17",
-      "caption": "ALERTA LIGADO EM 2027! 🚨\n\nSão muitas as variáveis que tornam a próxima temporada muito desafiadora pros clubes no Brasil",
-      "url": "https://www.instagram.com/reel/DhECcV3TUYt/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla",
-        "#absolutnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 28421,
-      "reach": 25364,
-      "likes": 1033,
-      "comments": 78,
-      "shares": 74,
-      "saves": 24,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17996609472116139",
-      "date": "2026-12-17",
-      "caption": "“O CRUZEIRO APRESENTOU O MELHOR PROJETO ESPORTIVO” 🔵\n\nZé Lucas foi uma das grandes contratações do Cruzeiro na temporada",
-      "url": "https://www.instagram.com/reel/DhDsshQhcvY/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla",
-        "#absolutnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 58119,
-      "reach": 39170,
-      "likes": 3441,
-      "comments": 45,
-      "shares": 235,
-      "saves": 71,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "ywUurLj5F_A",
-      "date": "2026-12-17",
-      "caption": "A VERDADE SOBRE PULGAR NOS BASTIDORES DO FLAMENGO QUE NINGUÉM SABE",
-      "type": "VIDEO",
-      "views": 31692,
-      "likes": 522,
+      "views": 9318,
+      "reach": 6659,
+      "likes": 562,
       "comments": 17,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "shares": 9,
+      "saves": 9,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -265,16 +87,25 @@
       }
     },
     {
-      "id": "cwVYM2_qH3M",
-      "date": "2026-12-17",
-      "caption": "ENTENDA COMO FUNCIONA O SISTEMA DE CONTRATAÇÕES DE UM GRANDE CLUBE DO FUTEBOL BRASILEIRO",
+      "id": "18134313253880400",
+      "date": "2026-12-18",
+      "caption": "“QUANDO VOCÊ PARAR, VOCÊ VAI TER ESSA CHANCE”\n\nSpindel relata como foi conversa com Filipe Luís, ainda como jogador, rev",
+      "url": "https://www.instagram.com/reel/DhGwOLBzPu1/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#assainocharla",
+        "#melittanocharla",
+        "#absolutnocharla"
+      ],
       "type": "VIDEO",
-      "views": 11620,
-      "likes": 163,
+      "views": 9770,
+      "reach": 6618,
+      "likes": 357,
       "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "shares": 23,
+      "saves": 12,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -299,16 +130,19 @@
       }
     },
     {
-      "id": "g2HJEJgDDo4",
-      "date": "2026-12-17",
-      "caption": "ENTENDA COMO O BRIGHTON REVOLUCIONOU AS TRANSFERÊNCIAS DO FUTEBOL INGLÊS",
-      "type": "VIDEO",
-      "views": 16693,
-      "likes": 315,
-      "comments": 15,
+      "id": "18066462143803776",
+      "date": "2026-12-18",
+      "caption": "DOMINGO É DIA DE CHARLA NO CRAQUE DO AMANHÃ!\n\nVamos nos reunir pra celebrar essa iniciativa tão importante para ajudar a",
+      "url": "https://www.instagram.com/p/DhGuu8YzJ8F/",
+      "tags": [],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 601,
+      "comments": 40,
       "shares": 0,
       "saves": 0,
-      "platform": "youtube",
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -333,16 +167,19 @@
       }
     },
     {
-      "id": "I-IAFwrMQs4",
-      "date": "2026-12-17",
-      "caption": "O TIME BRASILEIRO NA EUROPA QUE PROMETE CONQUISTAR A INGLATERRA",
+      "id": "17881476312637013",
+      "date": "2026-12-18",
+      "caption": "VOCÊ CONHECE MATHEOS FERREIRA? \n\nSe liga na promessa da seleção que chega pra jogar o mundial sub-20. Direto da Inglater",
+      "url": "https://www.instagram.com/reel/DhGYSE3z7lA/",
+      "tags": [],
       "type": "VIDEO",
-      "views": 4179,
-      "likes": 49,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 41499,
+      "reach": 30842,
+      "likes": 2465,
+      "comments": 31,
+      "shares": 141,
+      "saves": 38,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -367,322 +204,19 @@
       }
     },
     {
-      "id": "ZAedavSTvt4",
-      "date": "2026-12-17",
-      "caption": "TODA A VERDADE SOBRE OS SALÁRIOS INFLACIONADOS DO FUTEBOL BRASILEIRO",
+      "id": "18130892518909409",
+      "date": "2026-12-18",
+      "caption": "TRISTE SITUAÇÃO DA PONTE PRETA\n\nJoanna de Assis mostra, em detalhes, o atual estado do CT da Ponte Preta e situação atua",
+      "url": "https://www.instagram.com/reel/DhGNjsnhXLC/",
+      "tags": [],
       "type": "VIDEO",
-      "views": 45512,
-      "likes": 474,
-      "comments": 33,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "lj4oQdUqvdM",
-      "date": "2026-12-17",
-      "caption": "GESTO INCRÍVEL DO FILIPE LUÍS COM O FLAMENGO JAMAIS REVELADO ANTES",
-      "type": "VIDEO",
-      "views": 4327,
-      "likes": 83,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "zbDCEzRmpck",
-      "date": "2026-12-17",
-      "caption": "REVELADOS OS BASTIDORES INÉDITOS DA IDA DE GERSON AO CRUZEIRO",
-      "type": "VIDEO",
-      "views": 15656,
-      "likes": 184,
-      "comments": 13,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "vcrXJymqy_s",
-      "date": "2026-12-17",
-      "caption": "TODA A VERDADE SOBRE JORGE JESUS NOS BASTIDORES DO FLAMENGO",
-      "type": "VIDEO",
-      "views": 13491,
-      "likes": 263,
-      "comments": 20,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "mICoLGS-8DI",
-      "date": "2026-12-17",
-      "caption": "COMO FILIPE LUÍS SE TORNOU TREINADOR DO FLAMENGO",
-      "type": "VIDEO",
-      "views": 4853,
-      "likes": 109,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "7TTD4ut7eNY",
-      "date": "2026-12-17",
-      "caption": "BRUNO SPINDEL REVELA OS BASTIDORES DA CHEGADA DE FILIPE LUÍS AO FLAMENGO",
-      "type": "VIDEO",
-      "views": 3113,
-      "likes": 78,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "815tGhQpLn4",
-      "date": "2026-12-17",
-      "caption": "BRUNO SPINDEL REVELA COMO VENCEU A CONCORRÊNCIA DO FLAMENGO PARA LEVAR ZÉ LUCAS AO CRUZEIRO",
-      "type": "VIDEO",
-      "views": 6156,
-      "likes": 68,
-      "comments": 5,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "UIpadLwi77I",
-      "date": "2026-12-17",
-      "caption": "O PROJETO DO CRUZEIRO PARA RETOMAR O PROTAGONISMO DO FUTEBOL BRASILEIRO",
-      "type": "VIDEO",
-      "views": 7214,
-      "likes": 110,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "-Azbjspziv4",
-      "date": "2026-12-17",
-      "caption": "A CRISE FINANCEIRA DO FUTEBOL BRASILEIRO EM 2027",
-      "type": "VIDEO",
-      "views": 9062,
-      "likes": 159,
-      "comments": 12,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "N9_mhBxtmbY",
-      "date": "2026-12-17",
-      "caption": "A PRESSÃO ABSURDA DE SER UM DIRETOR EXECUTIVO NO FUTEBOL BRASILEIRO",
-      "type": "VIDEO",
-      "views": 3979,
-      "likes": 64,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 253258,
+      "reach": 172123,
+      "likes": 15165,
+      "comments": 759,
+      "shares": 7480,
+      "saves": 548,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
