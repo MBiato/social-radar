@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T19:40:55.454681",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-22T17:24:57.500735",
+  "date": "2026-12-21",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 7,
+    "total_posts": 30,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,194 +12,83 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18037419242884357",
-    "melhor_post_caption": "TEM VAGA NO SEU TIME? 👀\n\nNão é pouco que o Éverton Ribeiro ainda tem a contribuir para a instituição",
-    "melhor_post_views": 389296,
+    "melhor_post_id": "17974078797229743",
+    "melhor_post_caption": "PENSOU CONFRATERNIZAÇÃO, PENSOU OUTBACK! 🤩🍻\n\nO melhor lugar pra sua festa de fim de ano é o Outback!",
+    "melhor_post_views": 5629,
     "sponsor_stats": {
+      "#outbacknocharla": {
+        "posts": 1,
+        "views": 5629,
+        "likes": 104,
+        "comments": 3
+      },
+      "#brahmanocharla": {
+        "posts": 5,
+        "views": 222624,
+        "likes": 15849,
+        "comments": 799
+      },
+      "#bebacommoderacao": {
+        "posts": 1,
+        "views": 5629,
+        "likes": 104,
+        "comments": 3
+      },
+      "#penaltynocharla": {
+        "posts": 4,
+        "views": 216995,
+        "likes": 15745,
+        "comments": 796
+      },
       "#lubraxnocharla": {
-        "posts": 3,
-        "views": 759100,
-        "likes": 52386,
-        "comments": 1428
+        "posts": 7,
+        "views": 636103,
+        "likes": 42259,
+        "comments": 1508
+      },
+      "#swiftnocharla": {
+        "posts": 4,
+        "views": 216995,
+        "likes": 15745,
+        "comments": 796
+      },
+      "#charlanocraquedeamanha": {
+        "posts": 1,
+        "views": 180577,
+        "likes": 5075,
+        "comments": 274
+      },
+      "#787": {
+        "posts": 1,
+        "views": 0,
+        "likes": 499,
+        "comments": 9
       },
       "#charlanocraquedoamanha": {
-        "posts": 3,
-        "views": 759100,
-        "likes": 52386,
-        "comments": 1428
+        "posts": 2,
+        "views": 238531,
+        "likes": 21439,
+        "comments": 438
       }
     }
   },
   "posts": [
     {
-      "id": "18037419242884357",
-      "date": "2026-12-20",
-      "caption": "TEM VAGA NO SEU TIME? 👀\n\nNão é pouco que o Éverton Ribeiro ainda tem a contribuir para a instituição futebol! Segundo el",
-      "url": "https://www.instagram.com/reel/DhMGZwXOj86/",
+      "id": "17974078797229743",
+      "date": "2026-12-21",
+      "caption": "PENSOU CONFRATERNIZAÇÃO, PENSOU OUTBACK! 🤩🍻\n\nO melhor lugar pra sua festa de fim de ano é o Outback! E pensando nisso, e",
+      "url": "https://www.instagram.com/reel/DhOOE55T0TA/",
       "tags": [
-        "#lubraxnocharla",
-        "#charlanocraquedoamanha"
+        "#outbacknocharla",
+        "#brahmanocharla",
+        "#bebacommoderacao"
       ],
       "type": "VIDEO",
-      "views": 389296,
-      "reach": 265154,
-      "likes": 25670,
-      "comments": 957,
-      "shares": 655,
-      "saves": 312,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18004858116024069",
-      "date": "2026-12-20",
-      "caption": "“MONTAR UM TIME PRA BRIGAR POR TUDO!” 💢\n\nSerá que o artilheiro da temporada do Vascão tá com altas expectativas? Pumita ",
-      "url": "https://www.instagram.com/reel/DhL9Ee_TUG8/",
-      "tags": [
-        "#lubraxnocharla",
-        "#charlanocraquedoamanha"
-      ],
-      "type": "VIDEO",
-      "views": 175674,
-      "reach": 124133,
-      "likes": 18830,
-      "comments": 215,
-      "shares": 692,
-      "saves": 332,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18130331426294807",
-      "date": "2026-12-20",
-      "caption": "ÍDOLO DENTRO E FORA DE CAMPO! 🤍🖤\n\nMesmo depois da saída do fogão, Luiz Henrique continua representando o torcedor com a ",
-      "url": "https://www.instagram.com/reel/DhL4CWvTQoG/",
-      "tags": [
-        "#lubraxnocharla",
-        "#charlanocraquedoamanha"
-      ],
-      "type": "VIDEO",
-      "views": 194130,
-      "reach": 136215,
-      "likes": 7886,
-      "comments": 256,
-      "shares": 224,
-      "saves": 214,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18124354918765261",
-      "date": "2026-12-20",
-      "caption": "“É ESSE O DEVANEIO QUE EU SEMPRE QUIS…” 😮‍💨\n\nA elegância de Marquinho Sathan nesse sucesso eternizado por Reinaldo, cheg",
-      "url": "https://www.instagram.com/reel/DhLioIIBVkK/",
-      "tags": [],
-      "type": "VIDEO",
-      "views": 12737,
-      "reach": 10391,
-      "likes": 619,
-      "comments": 10,
-      "shares": 66,
-      "saves": 16,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18003418760830151",
-      "date": "2026-12-20",
-      "caption": "AMANHÃ É DIA DO CHARLA FAZER HISTÓRIA MAIS UMA VEZ! 🥹🔴⚫️\n\nA charla de amanhã é com ele, Arthur Antunes Coimbra, o Zico. ",
-      "url": "https://www.instagram.com/p/DhLYy_QBsTT/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 3080,
-      "comments": 47,
-      "shares": 0,
+      "views": 5629,
+      "reach": 4704,
+      "likes": 104,
+      "comments": 3,
+      "shares": 18,
       "saves": 0,
       "platform": "instagram",
       "analysis": {
@@ -226,16 +115,184 @@
       }
     },
     {
-      "id": "18036414917879709",
-      "date": "2026-12-20",
-      "caption": "HOJE TEM CHARLA NO CRAQUE DO AMANHÃ! 🤩\n\nNeste dia especial, pra celebrar esse projeto social tão importante no nosso paí",
-      "url": "https://www.instagram.com/p/DhLPtUGhgSZ/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 609,
+      "id": "17920507701489652",
+      "date": "2026-12-21",
+      "caption": "ELES MERECEM DEMAIS! 🤩\n\nSe Zico falou, quem vai discordar, né?! Pra ele, os bustos são mais que merecidos, e a gente fic",
+      "url": "https://www.instagram.com/reel/DhOGolGzd6_/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#lubraxnocharla",
+        "#swiftnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 22521,
+      "reach": 16890,
+      "likes": 1133,
+      "comments": 22,
+      "shares": 13,
+      "saves": 15,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17931147009204117",
+      "date": "2026-12-21",
+      "caption": "“FIQUEI MUITO CHATEADO!” 😳\n\nQuantos gols a Xuxa fez no Maracanã? Zico ficou bastante chateado por não poder fazer o trad",
+      "url": "https://www.instagram.com/reel/DhN8Ko9RFXZ/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#lubraxnocharla",
+        "#swiftnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 129189,
+      "reach": 87355,
+      "likes": 10011,
+      "comments": 729,
+      "shares": 1686,
+      "saves": 185,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18124485970769537",
+      "date": "2026-12-21",
+      "caption": "JESUS, JOÃO DE DEUS… FALTAVA O PAPA! 🤣\n\nZico falou sobre o novo trabalho no futebol do Flamengo, e deu sua benção pro tr",
+      "url": "https://www.instagram.com/reel/DhNxv2BuFlJ/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#lubraxnocharla",
+        "#swiftnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 24792,
+      "reach": 18213,
+      "likes": 1619,
       "comments": 18,
+      "shares": 45,
+      "saves": 21,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17892596547486431",
+      "date": "2026-12-21",
+      "caption": "“NÃO QUERO VOLTAR PRO BRASIL AGORA!” 😳\n\nApesar de conversas e sondagens do Flamengo com Luiz Henrique em todas as janela",
+      "url": "https://www.instagram.com/reel/DhNmgQ6h7BX/",
+      "tags": [
+        "#lubraxnocharla",
+        "#charlanocraquedeamanha"
+      ],
+      "type": "VIDEO",
+      "views": 180577,
+      "reach": 115574,
+      "likes": 5075,
+      "comments": 274,
+      "shares": 173,
+      "saves": 134,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18120431288136856",
+      "date": "2026-12-21",
+      "caption": "Charla #787 - Zico\n\nA Charla de hoje é especialíssima! Arthur Antunes Coimbra, o Zico, ídolo do Flamengo, está ao vivo n",
+      "url": "https://www.instagram.com/p/DhNkJlrRMyH/",
+      "tags": [
+        "#787"
+      ],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 499,
+      "comments": 9,
       "shares": 0,
       "saves": 0,
       "platform": "instagram",
@@ -263,13 +320,818 @@
       }
     },
     {
-      "id": "-3V524ITIug",
-      "date": "2026-12-20",
-      "caption": "Charla #796 - Especial Craque do Amanhã",
+      "id": "18102743447447321",
+      "date": "2026-12-21",
+      "caption": "É DIA DE ZICO AO VIVO NO CHARLA! 🥹\n\nEstamos ao vivo nesse papo absurdo com o ídolo Zico. Não dá pra perder!\n\nO dezembro ",
+      "url": "https://www.instagram.com/p/DhNjZAhhU5Y/",
+      "tags": [],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 192,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18506713111104625",
+      "date": "2026-12-21",
+      "caption": "“MELHOR QUE OS MEUS SONHOS!” 🥹💭\n\nA verdade é que não tem como descrever de outra maneira a volta de um ídolo pra encerra",
+      "url": "https://www.instagram.com/reel/DhMT0H7OvM5/",
+      "tags": [
+        "#lubraxnocharla",
+        "#charlanocraquedoamanha"
+      ],
       "type": "VIDEO",
-      "views": 83976,
-      "likes": 910,
+      "views": 86663,
+      "reach": 56390,
+      "likes": 5876,
+      "comments": 253,
+      "shares": 239,
+      "saves": 98,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18038358614907672",
+      "date": "2026-12-21",
+      "caption": "NÃO É POUCO, É MUUUITO DIFERENTE! 💢\n\nNada como quem conhece e entende da atmosfera de São Januário pra falar do Caldeirã",
+      "url": "https://www.instagram.com/reel/DhML9hzOpQw/",
+      "tags": [
+        "#lubraxnocharla",
+        "#charlanocraquedoamanha"
+      ],
+      "type": "VIDEO",
+      "views": 151868,
+      "reach": 95720,
+      "likes": 15563,
+      "comments": 185,
+      "shares": 831,
+      "saves": 410,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18124288042999739",
+      "date": "2026-12-21",
+      "caption": "O “DONO” DA CAMISA FALOU! 👀\n\nZico falou sobre o Arrascaeta estar em seu devido lugar com a 10 do Mengão. E olha que dess",
+      "url": "https://www.instagram.com/reel/DhOdcZ6znZv/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#lubraxnocharla",
+        "#swiftnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 40493,
+      "reach": 24961,
+      "likes": 2982,
+      "comments": 27,
+      "shares": 52,
+      "saves": 47,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "3CAaO6XCTdg",
+      "date": "2026-12-21",
+      "caption": "ZICO REVELA MÁGOA COM O MARACANÃ APÓS MUDANÇA NO JOGO DAS ESTRELAS",
+      "type": "VIDEO",
+      "views": 8935,
+      "likes": 226,
+      "comments": 37,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "arcd_BNjon8",
+      "date": "2026-12-21",
+      "caption": "ZICO FALA SOBRE UM POSSÍVEL RETORNO DE GABIGOL AO FLAMENGO",
+      "type": "VIDEO",
+      "views": 5222,
+      "likes": 99,
       "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "WSpPG7m9K9k",
+      "date": "2026-12-21",
+      "caption": "ZICO EXALTA MOMENTO HISTÓRICO QUE VIVE O FLAMENGO",
+      "type": "VIDEO",
+      "views": 1696,
+      "likes": 61,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "Xp09c6zJRPY",
+      "date": "2026-12-21",
+      "caption": "ZICO RELEMBRA AS MELHORES HISTÓRIAS DA SUA INFÂNCIA NO SUBÚRBIO CARIOCA",
+      "type": "VIDEO",
+      "views": 1149,
+      "likes": 47,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "75SteX8Nx2Q",
+      "date": "2026-12-21",
+      "caption": "AULA ABSURDA DO ZICO SOBRE PORQUE O PELÉ É O MAIOR DA HISTÓRIA DO FUTEBOL",
+      "type": "VIDEO",
+      "views": 5739,
+      "likes": 139,
+      "comments": 27,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "b98bOOWjN18",
+      "date": "2026-12-21",
+      "caption": "ZICO REVELA BASTIDORES DO DIA EM QUE O PELÉ JOGOU PELO FLAMENGO",
+      "type": "VIDEO",
+      "views": 2895,
+      "likes": 89,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "PMAckaVbmS0",
+      "date": "2026-12-21",
+      "caption": "ZICO DÁ AULA DO PORQUÊ O FLAMENGO É ÚNICO",
+      "type": "VIDEO",
+      "views": 10197,
+      "likes": 321,
+      "comments": 7,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "1iGWbT-4nqw",
+      "date": "2026-12-21",
+      "caption": "ZICO COMENTA SOBRE BUSTOS EM HOMENAGEM AO ARRASCAETA E BRUNO HENRIQUE",
+      "type": "VIDEO",
+      "views": 3010,
+      "likes": 109,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "ibvFW-eij18",
+      "date": "2026-12-21",
+      "caption": "ZICO CONTA HISTÓRIAS EMOCIONANTES COM O SEU PAI",
+      "type": "VIDEO",
+      "views": 4410,
+      "likes": 138,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "DAK2QadN3eE",
+      "date": "2026-12-21",
+      "caption": "AULA ABSURDA DE HUMILDADE COM O ZICO",
+      "type": "VIDEO",
+      "views": 7069,
+      "likes": 210,
+      "comments": 12,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "hd4lMmd9ntQ",
+      "date": "2026-12-21",
+      "caption": "ENTENDA PORQUE O GOL DO RONDINELLI É O MAIS IMPORTANTE DA HISTÓRIA DO FLAMENGO",
+      "type": "VIDEO",
+      "views": 1145,
+      "likes": 52,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "xApkPFRa-C4",
+      "date": "2026-12-21",
+      "caption": "RESENHA SENSACIONAL DO ZICO SOBRE O NOVO TREINADOR DO FLAMENGO 🤣🤣🤣",
+      "type": "VIDEO",
+      "views": 8688,
+      "likes": 148,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "w29RBZzuso0",
+      "date": "2026-12-21",
+      "caption": "POR QUE O FLAMENGO NÃO UTILIZA A BASE?",
+      "type": "VIDEO",
+      "views": 1080,
+      "likes": 43,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "WbrLFBuQpSI",
+      "date": "2026-12-21",
+      "caption": "POR QUE O BRASIL PAROU DE REVELAR CRAQUES? ZICO RESPONDE",
+      "type": "VIDEO",
+      "views": 16801,
+      "likes": 261,
+      "comments": 11,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "tTLFJc2QUf8",
+      "date": "2026-12-21",
+      "caption": "ZICO ABRE O JOGO SOBRE O TRABALHO DO ANCELOTTI NA SELEÇÃO BRASILEIRA",
+      "type": "VIDEO",
+      "views": 6293,
+      "likes": 108,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "Ymh6uo7g8Oo",
+      "date": "2026-12-21",
+      "caption": "DESABAFO FORTE DO ZICO SOBRE O MOMENTO DA SELEÇÃO BRASILEIRA",
+      "type": "VIDEO",
+      "views": 2387,
+      "likes": 83,
+      "comments": 4,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "iPVIG7wyqdQ",
+      "date": "2026-12-21",
+      "caption": "ZICO REVELA O MOTIVO DO FIM DOS GRANDES CRAQUES NA LIGA JAPONESA",
+      "type": "VIDEO",
+      "views": 3315,
+      "likes": 119,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "jbaNksblrtc",
+      "date": "2026-12-21",
+      "caption": "Charla #797 - Zico",
+      "type": "VIDEO",
+      "views": 71917,
+      "likes": 3038,
+      "comments": 56,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "GW2H7zXau1c",
+      "date": "2026-12-21",
+      "caption": "ÉVERTON RIBEIRO REVELA DESEJO DE RETORNAR AO FLAMENGO",
+      "type": "VIDEO",
+      "views": 82300,
+      "likes": 1554,
+      "comments": 55,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "2XLAjn3hPlw",
+      "date": "2026-12-21",
+      "caption": "LUIZ HENRIQUE REVELA OS MOTIVOS DE TER RECUSADO O FLAMENGO",
+      "type": "VIDEO",
+      "views": 11673,
+      "likes": 210,
+      "comments": 9,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
