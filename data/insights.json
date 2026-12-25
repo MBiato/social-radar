@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T17:03:18.751237",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-25T17:05:11.920125",
+  "date": "2026-12-24",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 43,
+    "total_posts": 24,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,103 +12,66 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18132039889945306",
-    "melhor_post_caption": "CARLOS AMODEO NO CHARLA! \n\nO ex-CEO de Vasco e Grêmio, é o convidado de hoje no Charla! Chega mais! ",
-    "melhor_post_views": 0,
+    "melhor_post_id": "18111934628199361",
+    "melhor_post_caption": "\" VEM! VEM!\"\n\nO Felipe Bastos imitando o Luxemburgo e o Marcelinho na briga entre eles é uma coisa d",
+    "melhor_post_views": 133379,
     "sponsor_stats": {
       "#brahmanocharla": {
-        "posts": 4,
-        "views": 403832,
-        "likes": 28572,
-        "comments": 834
+        "posts": 3,
+        "views": 225412,
+        "likes": 12711,
+        "comments": 347
       },
       "#penaltynocharla": {
-        "posts": 4,
-        "views": 403832,
-        "likes": 28572,
-        "comments": 834
+        "posts": 3,
+        "views": 225412,
+        "likes": 12711,
+        "comments": 347
       },
       "#assainocharla": {
-        "posts": 4,
-        "views": 403832,
-        "likes": 28572,
-        "comments": 834
+        "posts": 1,
+        "views": 133379,
+        "likes": 8778,
+        "comments": 253
       },
       "#melittanocharla": {
-        "posts": 4,
-        "views": 403832,
-        "likes": 28572,
-        "comments": 834
+        "posts": 1,
+        "views": 133379,
+        "likes": 8778,
+        "comments": 253
       },
       "#absolutnocharla": {
         "posts": 1,
-        "views": 232311,
-        "likes": 19266,
-        "comments": 545
+        "views": 133379,
+        "likes": 8778,
+        "comments": 253
       },
-      "#outbacknocharla": {
-        "posts": 1,
-        "views": 6076,
-        "likes": 134,
-        "comments": 9
+      "#chatgptnocharla": {
+        "posts": 2,
+        "views": 92033,
+        "likes": 3933,
+        "comments": 94
       },
-      "#swiftnocharla": {
-        "posts": 1,
-        "views": 6186,
-        "likes": 190,
-        "comments": 4
+      "#lubraxnocharla": {
+        "posts": 3,
+        "views": 152930,
+        "likes": 8079,
+        "comments": 274
       },
-      "#publi": {
+      "#charlanocraquedoamanha": {
         "posts": 1,
-        "views": 6186,
-        "likes": 190,
-        "comments": 4
+        "views": 60897,
+        "likes": 4146,
+        "comments": 180
       }
     }
   },
   "posts": [
     {
-      "id": "18132039889945306",
-      "date": "2026-12-23",
-      "caption": "CARLOS AMODEO NO CHARLA! \n\nO ex-CEO de Vasco e Grêmio, é o convidado de hoje no Charla! Chega mais! \n\nÉ o Charla, mané!",
-      "url": "https://www.instagram.com/p/DhS9aX5JtJl/",
-      "tags": [],
-      "type": "IMAGE",
-      "views": 0,
-      "reach": 0,
-      "likes": 126,
-      "comments": 13,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18120652472466115",
-      "date": "2026-12-23",
-      "caption": "A XUXA SEGUE MOVIMENTANDO O MUNDO DO FUTEBOL! 😂\n\nSimplesmente o Felipe Bastos foi um baixinho e participou do programa d",
-      "url": "https://www.instagram.com/reel/DhTr6liNwRO/",
+      "id": "18111934628199361",
+      "date": "2026-12-24",
+      "caption": "\" VEM! VEM!\"\n\nO Felipe Bastos imitando o Luxemburgo e o Marcelinho na briga entre eles é uma coisa de maluco! 😂\n\n#Brahma",
+      "url": "https://www.instagram.com/reel/DhVk6h1hEDv/",
       "tags": [
         "#brahmanocharla",
         "#penaltynocharla",
@@ -117,12 +80,12 @@
         "#absolutnocharla"
       ],
       "type": "VIDEO",
-      "views": 232311,
-      "reach": 157423,
-      "likes": 19266,
-      "comments": 545,
-      "shares": 5189,
-      "saves": 481,
+      "views": 133379,
+      "reach": 85299,
+      "likes": 8778,
+      "comments": 253,
+      "shares": 2636,
+      "saves": 191,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -148,23 +111,23 @@
       }
     },
     {
-      "id": "17947548537393746",
-      "date": "2026-12-23",
-      "caption": "ALERTA LIGADO EM 2027! 🚨🚨\n\n“O ano mais desafiador em termos de gestão de clubes do futebol moderno” está chegando. São m",
-      "url": "https://www.instagram.com/reel/DhTb_xoMF2A/",
+      "id": "18133976800842326",
+      "date": "2026-12-24",
+      "caption": "MARCÃO ERA ESPECIALISTA EM GOL DE BIKE! ⚽🚲\n\nDessa você não sabia, o técnico do Fluzão conta como o Karatê ajudou ele a s",
+      "url": "https://www.instagram.com/reel/DhVcgFeBzJA/",
       "tags": [
         "#brahmanocharla",
         "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
+        "#chatgptnocharla",
+        "#lubraxnocharla"
       ],
       "type": "VIDEO",
-      "views": 95614,
-      "reach": 70853,
-      "likes": 5759,
-      "comments": 231,
-      "shares": 2983,
-      "saves": 238,
+      "views": 63131,
+      "reach": 41357,
+      "likes": 2823,
+      "comments": 72,
+      "shares": 221,
+      "saves": 51,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -190,62 +153,23 @@
       }
     },
     {
-      "id": "18035245709692086",
-      "date": "2026-12-23",
-      "caption": "VAI FAZER A CONFRA DE FIM DE ANO EM CASA? ENTÃO CHAMA O OUTBACK! \n\nÉ pra reunir a galera e aproveitar a Box Celebration!",
-      "url": "https://www.instagram.com/reel/DhTX_VfPY1M/",
-      "tags": [
-        "#outbacknocharla"
-      ],
-      "type": "VIDEO",
-      "views": 6076,
-      "reach": 4674,
-      "likes": 134,
-      "comments": 9,
-      "shares": 15,
-      "saves": 2,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18084831179737510",
-      "date": "2026-12-23",
-      "caption": "CHEGOU O MOMENTO DO VASCO? 👀💢\n\nDepois de anos turbulentos, chegou a hora de anos promissores pro cruzmaltino. Carlos Amo",
-      "url": "https://www.instagram.com/reel/DhTVCo_sxIb/",
+      "id": "18447245584182370",
+      "date": "2026-12-24",
+      "caption": "“AQUILO ALI FOI DE CORAÇÃO”\n\nMarcão relembra fala motivacional que viralizou na partida entre Fluminense e Palmeiras na ",
+      "url": "https://www.instagram.com/reel/DhWLv23AaTB/",
       "tags": [
         "#brahmanocharla",
         "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
+        "#chatgptnocharla",
+        "#lubraxnocharla"
       ],
       "type": "VIDEO",
-      "views": 41768,
-      "reach": 26141,
-      "likes": 2406,
-      "comments": 30,
-      "shares": 147,
-      "saves": 82,
+      "views": 28902,
+      "reach": 20428,
+      "likes": 1110,
+      "comments": 22,
+      "shares": 10,
+      "saves": 35,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -271,21 +195,21 @@
       }
     },
     {
-      "id": "17999350542061133",
-      "date": "2026-12-23",
-      "caption": "CHARLA E SWIFT, MANÉ! \n\nA gente ama um churrasco e nada melhor que ter um parceiro como esse no nosso dia a dia! Todos o",
-      "url": "https://www.instagram.com/reel/DhTPG6ohWzc/",
+      "id": "18194748841418511",
+      "date": "2026-12-24",
+      "caption": "“É O JOGO DA MINHA VIDA”\n\nIbson relembra jogaços que fez pelo Flamengo e golaços que marcou nessa época!\n\nCrédito: Repro",
+      "url": "https://www.instagram.com/reel/DhV8zLvzJIH/",
       "tags": [
-        "#swiftnocharla",
-        "#publi"
+        "#lubraxnocharla",
+        "#charlanocraquedoamanha"
       ],
       "type": "VIDEO",
-      "views": 6186,
-      "reach": 5185,
-      "likes": 190,
-      "comments": 4,
-      "shares": 2,
-      "saves": 1,
+      "views": 60897,
+      "reach": 36314,
+      "likes": 4146,
+      "comments": 180,
+      "shares": 330,
+      "saves": 76,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -311,360 +235,12 @@
       }
     },
     {
-      "id": "18135159535872356",
-      "date": "2026-12-23",
-      "caption": "A DISCUSSÃO AGORA É OUTRA! ⚠️\n\nPro experiente Carlos Amodeo, o debate sobre as SAF’s no Brasil precisa mudar de rumo. De",
-      "url": "https://www.instagram.com/reel/DhTL4OYPSci/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla"
-      ],
+      "id": "6CO-0eGCGVw",
+      "date": "2026-12-24",
+      "caption": "FELLIPE BASTOS IMITA LUXEMBURGO E MARCELINHO E FAZ TODO MUNDO CAIR NA GARGALHADA 🤣🤣🤣",
       "type": "VIDEO",
-      "views": 34139,
-      "reach": 25311,
-      "likes": 1141,
-      "comments": 28,
-      "shares": 78,
-      "saves": 50,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "YnC-zW-4BlA",
-      "date": "2026-12-23",
-      "caption": "Charla #800 - Carlos Amodeo [Ex-CEO de Vasco e Grêmio]",
-      "type": "VIDEO",
-      "views": 42924,
-      "likes": 493,
-      "comments": 8,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "H1TqrqwXAkA",
-      "date": "2026-12-23",
-      "caption": "PET REVELA OS MOTIVOS DO FIM DOS GOLS DE FALTA NO FUTEBOL",
-      "type": "VIDEO",
-      "views": 2752,
-      "likes": 55,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "KXFTaIxJ53A",
-      "date": "2026-12-23",
-      "caption": "PETKOVIC ABRE O CORAÇÃO AO FALAR DAS SUAS PASSAGENS POR VASCO E FLUMINENSE",
-      "type": "VIDEO",
-      "views": 2017,
-      "likes": 38,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "FfPjcA0zQsw",
-      "date": "2026-12-23",
-      "caption": "PETKOVIC REVELA A SUA EXPECTATIVA PARA O NOVO TREINADOR DO FLAMENGO",
-      "type": "VIDEO",
-      "views": 6899,
-      "likes": 108,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "SvTTdezVzV8",
-      "date": "2026-12-23",
-      "caption": "RELATO EMOCIONANTE DE ALAN RUSCHEL AO RELEMBRAR A SUA CARREIRA APÓS APOSENTADORIA",
-      "type": "VIDEO",
-      "views": 1081,
-      "likes": 14,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "pUFgYYrHHp0",
-      "date": "2026-12-23",
-      "caption": "ÉVERTON RIBEIRO REVELA OS BASTIDORES DO SEU ENCONTRO COM O GUARDIOLA",
-      "type": "VIDEO",
-      "views": 10290,
-      "likes": 83,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "0A7Z_liV-Mo",
-      "date": "2026-12-23",
-      "caption": "COMO O PEDRO EMANUEL MUDOU A TEMPORADA DO VASCO",
-      "type": "VIDEO",
-      "views": 20316,
-      "likes": 418,
-      "comments": 10,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "KSj3SBboZUA",
-      "date": "2026-12-23",
-      "caption": "PUMITA REVELA SUAS EXPECTATIVAS PARA O VASCO DE 2027",
-      "type": "VIDEO",
-      "views": 13992,
-      "likes": 326,
-      "comments": 9,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "iPrZ7YSFnK8",
-      "date": "2026-12-23",
-      "caption": "THIAGO GALHARDO ABRE O JOGO SOBRE A SUA POLÊMICA SAÍDA DO VASCO",
-      "type": "VIDEO",
-      "views": 4962,
-      "likes": 107,
-      "comments": 26,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "R1qMjWWZ9w8",
-      "date": "2026-12-23",
-      "caption": "THIAGO GALHARDO FAZ REVELAÇÃO SURPREENDENTE SOBRE SUA PASSAGEM PELO FEIRA NA BAHIA",
-      "type": "VIDEO",
-      "views": 30389,
-      "likes": 259,
+      "views": 27376,
+      "likes": 482,
       "comments": 14,
       "shares": 0,
       "saves": 0,
@@ -693,13 +269,13 @@
       }
     },
     {
-      "id": "56mqPxFq7XE",
-      "date": "2026-12-23",
-      "caption": "TODA A VERDADE SOBRE NEYMAR NOS BASTIDORES",
+      "id": "CupmjbsKKGA",
+      "date": "2026-12-24",
+      "caption": "TODA A VERDADE SOBRE RENATO GAÚCHO NOS BASTIDORES",
       "type": "VIDEO",
-      "views": 4781,
-      "likes": 63,
-      "comments": 6,
+      "views": 41847,
+      "likes": 395,
+      "comments": 24,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -727,216 +303,12 @@
       }
     },
     {
-      "id": "mzcw6n5ytI0",
-      "date": "2026-12-23",
-      "caption": "LUIZ HENRIQUE ABRE O JOGO SOBRE A COPA DO MUNDO DE 2026",
+      "id": "dJUBWngmZZw",
+      "date": "2026-12-24",
+      "caption": "O QUE EXPLICA A MÁ FASE DO FUTEBOL GAÚCHO?",
       "type": "VIDEO",
-      "views": 1336,
-      "likes": 25,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "BMyZ57ph-Es",
-      "date": "2026-12-23",
-      "caption": "LUIZ HENRIQUE FALA SOBRE O REBAIXAMENTO DO BOTAFOGO",
-      "type": "VIDEO",
-      "views": 5206,
-      "likes": 52,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "1RMwi-KqJsg",
-      "date": "2026-12-23",
-      "caption": "IBSON É MELHOR QUE O MODRIC?",
-      "type": "VIDEO",
-      "views": 3500,
-      "likes": 53,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "d6oIwyM7L5o",
-      "date": "2026-12-23",
-      "caption": "A IMPORTÂNCIA DE FELIPE MAESTRO PARA MUDAR A VIDA DOS JOVENS NO FLAMENGO",
-      "type": "VIDEO",
-      "views": 7038,
-      "likes": 112,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "io6GRJ9xsJI",
-      "date": "2026-12-23",
-      "caption": "IBSON RELEMBRA O SEU MELHOR JOGO PELO FLAMENGO",
-      "type": "VIDEO",
-      "views": 2161,
-      "likes": 52,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "X4itHxt7tDM",
-      "date": "2026-12-23",
-      "caption": "RELATO EMOCIONANTE DO MARCÃO SOBRE A REPRESENTATIVIDADE DE SER UM TREINADOR NEGRO NO BRASIL",
-      "type": "VIDEO",
-      "views": 5074,
-      "likes": 144,
-      "comments": 7,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "xQw7dkUhpUw",
-      "date": "2026-12-23",
-      "caption": "POR QUE O MARTINELLI É FUNDAMENTAL PARA O ESQUEMA TÁTICO DO FLUMINENSE?",
-      "type": "VIDEO",
-      "views": 1751,
-      "likes": 47,
+      "views": 3344,
+      "likes": 56,
       "comments": 1,
       "shares": 0,
       "saves": 0,
@@ -965,12 +337,80 @@
       }
     },
     {
-      "id": "E9SOuSrWUF0",
-      "date": "2026-12-23",
-      "caption": "A VERDADE DE COMO ERA ENFRENTAR O MANCHESTER CITY DE GUARDIOLA",
+      "id": "JzI_S5LkNUo",
+      "date": "2026-12-24",
+      "caption": "BASTIDORES INÉDITOS DO KANNEMANN NO GRÊMIO",
       "type": "VIDEO",
-      "views": 4853,
-      "likes": 124,
+      "views": 34543,
+      "likes": 425,
+      "comments": 25,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "c-o1tk4bCy4",
+      "date": "2026-12-24",
+      "caption": "TODA A VERDADE SOBRE AS SAFs NO FUTEBOL BRASILEIRO",
+      "type": "VIDEO",
+      "views": 25654,
+      "likes": 362,
+      "comments": 40,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "jIOP4cd6oqI",
+      "date": "2026-12-24",
+      "caption": "MOVIMENTOS DE VASCO E BOTAFOGO TROUXERAM INSEGURANÇA PARA AS SAFs NO BRASIL?",
+      "type": "VIDEO",
+      "views": 5866,
+      "likes": 105,
       "comments": 7,
       "shares": 0,
       "saves": 0,
@@ -999,250 +439,12 @@
       }
     },
     {
-      "id": "Gkyes1bQnks",
-      "date": "2026-12-23",
-      "caption": "REVELADO O SEGREDO DO DINIZ PARA FAZER O FLUMINENSE CAMPEÃO DA LIBERTADORES",
+      "id": "PgUIaaLZVaY",
+      "date": "2026-12-24",
+      "caption": "QUAL SERÁ O FUTURO DO BOTAFOGO APÓS REBAIXAMENTO?",
       "type": "VIDEO",
-      "views": 13844,
-      "likes": 307,
-      "comments": 8,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "w8QcK5QMuxw",
-      "date": "2026-12-23",
-      "caption": "LEALDADE IMPRESSIONANTE DO MARCÃO AO FLUMINENSE",
-      "type": "VIDEO",
-      "views": 1618,
-      "likes": 35,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "6p6liGfasFc",
-      "date": "2026-12-23",
-      "caption": "O PLANO OUSADO DO FLUMINENSE PARA GANHAR TÍTULOS EM 2027",
-      "type": "VIDEO",
-      "views": 5290,
-      "likes": 144,
-      "comments": 11,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "u46QbV69szQ",
-      "date": "2026-12-23",
-      "caption": "MARCÃO ABRE O JOGO SOBRE HULK E A BUSCA POR UM CAMISA 9 NO FLUMINENSE",
-      "type": "VIDEO",
-      "views": 7793,
-      "likes": 171,
-      "comments": 16,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "N1TbJ36mw7Y",
-      "date": "2026-12-23",
-      "caption": "MARCÃO ABRE O JOGO SOBRE POLÊMICA ENTRE THIAGO SILVA E GERMÁN CANO",
-      "type": "VIDEO",
-      "views": 2178,
-      "likes": 59,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "vs6gxpynVlA",
-      "date": "2026-12-23",
-      "caption": "REVELADOS OS BASTIDORES INÉDITOS DA PERMANÊNCIA DE THIAGO SILVA NO FLUMINENSE",
-      "type": "VIDEO",
-      "views": 4799,
-      "likes": 139,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "5wdrPgG6cjA",
-      "date": "2026-12-23",
-      "caption": "ADVERSÁRIOS REZAVAM PRO NEYMAR SAIR LOGO DO BRASIL EM 2012",
-      "type": "VIDEO",
-      "views": 28875,
-      "likes": 462,
-      "comments": 12,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "sszJF5-MXkA",
-      "date": "2026-12-23",
-      "caption": "COMO FOI ENFRENTAR O MESSI NA FINAL DA CHAMPIONS LEAGUE",
-      "type": "VIDEO",
-      "views": 15162,
-      "likes": 308,
+      "views": 5338,
+      "likes": 91,
       "comments": 6,
       "shares": 0,
       "saves": 0,
@@ -1271,13 +473,13 @@
       }
     },
     {
-      "id": "Ie5h63OZ5VY",
-      "date": "2026-12-23",
-      "caption": "A VERDADE DE COMO O RAFAEL FOI PARAR NO MANCHESTER UNITED 🤣🤣🤣",
+      "id": "h4qOlTcpCUc",
+      "date": "2026-12-24",
+      "caption": "EX-CEO REVELA TODA A VERDADE SOBRE A NOVA SAF DO VASCO",
       "type": "VIDEO",
-      "views": 63813,
-      "likes": 873,
-      "comments": 43,
+      "views": 63155,
+      "likes": 1423,
+      "comments": 59,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1305,13 +507,13 @@
       }
     },
     {
-      "id": "4VheYL1FASM",
-      "date": "2026-12-23",
-      "caption": "TORCIDA DO VASCO INVADIU O CT PARA PEGAR O ANDRÉ BALADA",
+      "id": "dRTgi0-1OEA",
+      "date": "2026-12-24",
+      "caption": "OS EFEITOS DEVASTADORES DE UM REBAIXAMENTO PARA OS CLUBES BRASILEIROS",
       "type": "VIDEO",
-      "views": 39071,
-      "likes": 763,
-      "comments": 42,
+      "views": 189427,
+      "likes": 1412,
+      "comments": 112,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1339,13 +541,13 @@
       }
     },
     {
-      "id": "N0qI6otI4JE",
-      "date": "2026-12-23",
-      "caption": "EX-JOGADORES DESABAFAM SOBRE OS INFLUENCIADORES CLUBISTAS NO FUTEBOL",
+      "id": "9rnCnu-su_Q",
+      "date": "2026-12-24",
+      "caption": "A CRISE FINANCEIRA QUE O FUTEBOL BRASILEIRO VAI ENFRENTAR EM 2027",
       "type": "VIDEO",
-      "views": 15418,
-      "likes": 256,
-      "comments": 15,
+      "views": 137521,
+      "likes": 1725,
+      "comments": 196,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1373,13 +575,13 @@
       }
     },
     {
-      "id": "ZswD6IFsM9Y",
-      "date": "2026-12-23",
-      "caption": "ANDRÉ BALADA RELEMBRA TRETA COM LÉDIO CARMONA PELO TWITTER",
+      "id": "iG-usISbI4M",
+      "date": "2026-12-24",
+      "caption": "REVELADO O MOTIVO DO DOMÍNIO DO FLAMENGO NO FUTEBOL BRASILEIRO",
       "type": "VIDEO",
-      "views": 62781,
-      "likes": 749,
-      "comments": 31,
+      "views": 42548,
+      "likes": 453,
+      "comments": 13,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1407,13 +609,13 @@
       }
     },
     {
-      "id": "RpiEN6uDegA",
-      "date": "2026-12-23",
-      "caption": "RESENHAS INACREDITÁVEIS ENTRE RENATO GAÚCHO E DIEGO SOUZA NO GRÊMIO 🤣🤣🤣",
+      "id": "0t4lSpDRLbA",
+      "date": "2026-12-24",
+      "caption": "EX-CEO DO GRÊMIO REVELA BASTIDORES DA SUA RELAÇÃO COM RENATO GAÚCHO",
       "type": "VIDEO",
-      "views": 90782,
-      "likes": 1570,
-      "comments": 18,
+      "views": 4372,
+      "likes": 75,
+      "comments": 1,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1441,13 +643,13 @@
       }
     },
     {
-      "id": "p-xmoQopYeI",
-      "date": "2026-12-23",
-      "caption": "O DIA EM QUE O ANDERSON LEVOU O ALEX FERGUSON À LOUCURA 🤣🤣🤣",
+      "id": "W3M_ke8GON8",
+      "date": "2026-12-24",
+      "caption": "EX-CEO DE GRÊMIO E VASCO DÁ DICAS PARA QUEM SONHA EM TRABALHAR COM FUTEBOL",
       "type": "VIDEO",
-      "views": 24217,
-      "likes": 361,
-      "comments": 7,
+      "views": 3846,
+      "likes": 52,
+      "comments": 0,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1475,13 +677,13 @@
       }
     },
     {
-      "id": "_Xg6b6AVSgs",
-      "date": "2026-12-23",
-      "caption": "COMO SEPARAR A RESENHA DA SERIEDADE NA NOVA FASE DO JORNALISMO ESPORTIVO",
+      "id": "yLu-C8JylIE",
+      "date": "2026-12-24",
+      "caption": "REVELADA A VERDADE SOBRE A RELAÇÃO ENTRE GETV E CAZÉ TV",
       "type": "VIDEO",
-      "views": 4562,
-      "likes": 113,
-      "comments": 4,
+      "views": 18360,
+      "likes": 271,
+      "comments": 11,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1509,13 +711,13 @@
       }
     },
     {
-      "id": "i66Ndrlroao",
-      "date": "2026-12-23",
-      "caption": "RODRIGO CAETANO FOI UM ACERTO DO BOTAFOGO?",
+      "id": "QDPM4YEKX_k",
+      "date": "2026-12-24",
+      "caption": "RAFAEL, FELLIPE BASTOS E ANDRÉ BALADA CANTAM RAÇA NEGRA NO CHARLA",
       "type": "VIDEO",
-      "views": 4055,
-      "likes": 81,
-      "comments": 2,
+      "views": 4681,
+      "likes": 97,
+      "comments": 1,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -1543,13 +745,149 @@
       }
     },
     {
-      "id": "zYa-yDwML64",
-      "date": "2026-12-23",
-      "caption": "RENATO GAÚCHO NÃO PERDOOU O ANDRÉ BALADA NO GRÊMIO 🤣🤣🤣",
+      "id": "mvstXgh-3TQ",
+      "date": "2026-12-24",
+      "caption": "ESPORRO HISTÓRICO DO JORGE JESUS NO FELLIPE BASTOS",
       "type": "VIDEO",
-      "views": 31585,
-      "likes": 717,
-      "comments": 7,
+      "views": 31236,
+      "likes": 504,
+      "comments": 11,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "A8IbzaHvYuA",
+      "date": "2026-12-24",
+      "caption": "FELLIPE BASTOS QUASE SE C@GOU EM CAMPO PELO VASCO 🤣🤣🤣",
+      "type": "VIDEO",
+      "views": 36500,
+      "likes": 747,
+      "comments": 3,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "dYrypjNIx9g",
+      "date": "2026-12-24",
+      "caption": "REAÇÃO DO LUXEMBURGO APÓS O RIBAMAR DECIDIR O CLÁSSICO CONTRA O FLAMENGO 🤣🤣🤣",
+      "type": "VIDEO",
+      "views": 41461,
+      "likes": 998,
+      "comments": 30,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "qW4H407TLkY",
+      "date": "2026-12-24",
+      "caption": "DIEGO SOUZA QUIS PARTIR PRA CIMA DO LUXA NO SPORT 🤣🤣🤣",
+      "type": "VIDEO",
+      "views": 122327,
+      "likes": 1533,
+      "comments": 34,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "qIbOHKU49jU",
+      "date": "2026-12-24",
+      "caption": "CHUTEIRA MISTERIOSA FEZ O ANDRÉ BALADA DECIDIR O CLÁSSICO SPORT E SANTA CRUZ",
+      "type": "VIDEO",
+      "views": 85501,
+      "likes": 1430,
+      "comments": 48,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
