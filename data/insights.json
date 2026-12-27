@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T16:02:19.526655",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-27T16:48:47.049233",
+  "date": "2026-12-26",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 14,
+    "total_posts": 6,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,73 +12,77 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18140189725787748",
-    "melhor_post_caption": "PELÉ E ZICO JOGANDO JUNTOS NO FLAMENGO? 😱\n\nZico conta o dia que convidou o Pelé para participar de u",
-    "melhor_post_views": 115499,
+    "melhor_post_id": "18040142261907623",
+    "melhor_post_caption": "“ELE É O PRIMEIRO A CHEGAR E ULTINO A SAIR”\n\nLuiz Henrique e Ibson dão uma aula de como é o Neymar n",
+    "melhor_post_views": 63648,
     "sponsor_stats": {
+      "#lubraxnocharla": {
+        "posts": 2,
+        "views": 119345,
+        "likes": 4771,
+        "comments": 53
+      },
+      "#charlanocraquedoamanha": {
+        "posts": 1,
+        "views": 63648,
+        "likes": 2646,
+        "comments": 35
+      },
       "#brahmanocharla": {
         "posts": 2,
-        "views": 149332,
-        "likes": 10226,
-        "comments": 91
+        "views": 203953,
+        "likes": 11871,
+        "comments": 102
       },
       "#penaltynocharla": {
         "posts": 2,
-        "views": 149332,
-        "likes": 10226,
-        "comments": 91
-      },
-      "#lubraxnocharla": {
-        "posts": 1,
-        "views": 115499,
-        "likes": 9214,
-        "comments": 72
-      },
-      "#swiftnocharla": {
-        "posts": 1,
-        "views": 115499,
-        "likes": 9214,
-        "comments": 72
+        "views": 203953,
+        "likes": 11871,
+        "comments": 102
       },
       "#assainocharla": {
         "posts": 1,
-        "views": 33833,
-        "likes": 1012,
-        "comments": 19
+        "views": 148256,
+        "likes": 9746,
+        "comments": 84
       },
       "#melittanocharla": {
         "posts": 1,
-        "views": 33833,
-        "likes": 1012,
-        "comments": 19
+        "views": 148256,
+        "likes": 9746,
+        "comments": 84
       },
       "#absolutnocharla": {
         "posts": 1,
-        "views": 33833,
-        "likes": 1012,
-        "comments": 19
+        "views": 148256,
+        "likes": 9746,
+        "comments": 84
+      },
+      "#chatgptnocharla": {
+        "posts": 1,
+        "views": 55697,
+        "likes": 2125,
+        "comments": 18
       }
     }
   },
   "posts": [
     {
-      "id": "18140189725787748",
-      "date": "2026-12-25",
-      "caption": "PELÉ E ZICO JOGANDO JUNTOS NO FLAMENGO? 😱\n\nZico conta o dia que convidou o Pelé para participar de um jogo do Flamengo c",
-      "url": "https://www.instagram.com/reel/DhYKrraPejK/",
+      "id": "18040142261907623",
+      "date": "2026-12-26",
+      "caption": "“ELE É O PRIMEIRO A CHEGAR E ULTINO A SAIR”\n\nLuiz Henrique e Ibson dão uma aula de como é o Neymar no dia a dia. \n\n#Lubr",
+      "url": "https://www.instagram.com/reel/DhbZbGSpbcn/",
       "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
         "#lubraxnocharla",
-        "#swiftnocharla"
+        "#charlanocraquedoamanha"
       ],
       "type": "VIDEO",
-      "views": 115499,
-      "reach": 87653,
-      "likes": 9214,
-      "comments": 72,
-      "shares": 715,
-      "saves": 296,
+      "views": 63648,
+      "reach": 42378,
+      "likes": 2646,
+      "comments": 35,
+      "shares": 105,
+      "saves": 126,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -104,10 +108,10 @@
       }
     },
     {
-      "id": "18108443240042120",
-      "date": "2026-12-25",
-      "caption": "“MARGINALIZAM A PROFISSÃO DO JOGADOR” \n\nAndré fala sobre a visão que algumas pessoas tem sobre os jogadores de futebol\n\n",
-      "url": "https://www.instagram.com/reel/DhYdoMATC13/",
+      "id": "18106540241421311",
+      "date": "2026-12-26",
+      "caption": "“HUM, HOJE TÁ BOM!” \n\nAndré conta o dia que decidiu um clássico na Copa do Nordeste e confiança que recebeu de Ney Franc",
+      "url": "https://www.instagram.com/reel/DhbHDglh5I4/",
       "tags": [
         "#brahmanocharla",
         "#penaltynocharla",
@@ -116,12 +120,12 @@
         "#absolutnocharla"
       ],
       "type": "VIDEO",
-      "views": 33833,
-      "reach": 22078,
-      "likes": 1012,
-      "comments": 19,
-      "shares": 27,
-      "saves": 25,
+      "views": 148256,
+      "reach": 92926,
+      "likes": 9746,
+      "comments": 84,
+      "shares": 547,
+      "saves": 213,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -147,16 +151,24 @@
       }
     },
     {
-      "id": "sOyFItrbFEQ",
-      "date": "2026-12-25",
-      "caption": "BAHIA ESTÁ CADA VEZ MAIS PRÓXIMO DE GANHAR UM TÍTULO GRANDE?",
+      "id": "18114867650571261",
+      "date": "2026-12-26",
+      "caption": "“EU NÃO VOU ESCUTAR UM CARA QUE FAZ ISSO A VIDA TODA?”\n\nMarcão fala sobre a relação com Thiago Silva e troca que eles tê",
+      "url": "https://www.instagram.com/reel/Dha0P2aBTUB/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#chatgptnocharla",
+        "#lubraxnocharla"
+      ],
       "type": "VIDEO",
-      "views": 22566,
-      "likes": 355,
-      "comments": 27,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
+      "views": 55697,
+      "reach": 39459,
+      "likes": 2125,
+      "comments": 18,
+      "shares": 112,
+      "saves": 52,
+      "platform": "instagram",
       "analysis": {
         "score": 5,
         "status": "normal",
@@ -181,148 +193,12 @@
       }
     },
     {
-      "id": "Fo6sUzqo9Ak",
-      "date": "2026-12-25",
-      "caption": "BOCHECHA REVELA HISTÓRIA INÉDITA DO INÍCIO DO SUCESSO DA SUA DUPLA COM CLAUDINHO",
+      "id": "QNzwl_0Y2Zo",
+      "date": "2026-12-26",
+      "caption": "1 HORA DE SEGREDOS REVELADORES DA VIDA NA CHINA",
       "type": "VIDEO",
-      "views": 4191,
-      "likes": 48,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "3g5yszYZZJQ",
-      "date": "2026-12-25",
-      "caption": "ENCONTRO ESPETACULAR ENTRE BOCHECHA E DILSINHO NO CHARLA",
-      "type": "VIDEO",
-      "views": 2311,
-      "likes": 27,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "BufVEFwie_A",
-      "date": "2026-12-25",
-      "caption": "2026 FOI O MELHOR ANO DA CARREIRA DO FABINHO?",
-      "type": "VIDEO",
-      "views": 1386,
-      "likes": 6,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "ZHZmvrIKPQ0",
-      "date": "2026-12-25",
-      "caption": "MARTA MERECE ESTAR NA COPA DO MUNDO DE 2027?",
-      "type": "VIDEO",
-      "views": 1344,
-      "likes": 14,
-      "comments": 3,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "IxqZtX4APVg",
-      "date": "2026-12-25",
-      "caption": "FORMIGA ABRE O JOGO SOBRE A FALTA DE VALORIZAÇÃO DOS ÍDOLOS NO BRASIL",
-      "type": "VIDEO",
-      "views": 1148,
-      "likes": 19,
+      "views": 5279,
+      "likes": 106,
       "comments": 1,
       "shares": 0,
       "saves": 0,
@@ -351,13 +227,13 @@
       }
     },
     {
-      "id": "OOkJwVeqj_E",
-      "date": "2026-12-25",
-      "caption": "LUTA DO FUTEBOL FEMININO BRASILEIRO PARA SEDIAR A COPA DO MUNDO DE 2027",
+      "id": "PkK4CbnAFUo",
+      "date": "2026-12-26",
+      "caption": "20 MINUTOS DE SAMBA COM VINNY SANTA FÉ E HUGO OJUARA",
       "type": "VIDEO",
-      "views": 796,
-      "likes": 10,
-      "comments": 0,
+      "views": 2361,
+      "likes": 48,
+      "comments": 1,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
@@ -385,149 +261,13 @@
       }
     },
     {
-      "id": "XDGjb8ppDds",
-      "date": "2026-12-25",
-      "caption": "POR QUE SÃO JANUÁRIO É TÃO DIFERENTE?",
+      "id": "YdIhFmFHmco",
+      "date": "2026-12-26",
+      "caption": "Gente Nossa #009 - Vinny Santa Fé & Hugo Ojuara",
       "type": "VIDEO",
-      "views": 30965,
-      "likes": 562,
-      "comments": 16,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "QVHb87VLZQ4",
-      "date": "2026-12-25",
-      "caption": "MARLON GOMES REVELA QUE ASSISTE TODOS OS JOGOS DO VASCO",
-      "type": "VIDEO",
-      "views": 4824,
-      "likes": 68,
-      "comments": 4,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "by5Woyp5l1c",
-      "date": "2026-12-25",
-      "caption": "TODA A VERDADE SOBRE COMO É SER JOGADOR DE FUTEBOL NA UCRÂNIA",
-      "type": "VIDEO",
-      "views": 9030,
-      "likes": 76,
-      "comments": 2,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "iZqsRSgwiB0",
-      "date": "2026-12-25",
-      "caption": "AS MELHORES HISTÓRIAS DE BALADA COM THIAGO GALHARDO",
-      "type": "VIDEO",
-      "views": 19039,
-      "likes": 173,
-      "comments": 11,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "iV8k-GGsH9U",
-      "date": "2026-12-25",
-      "caption": "THIAGO GALHARDO FEZ HISTÓRIA NA FAROFA DA GKAY",
-      "type": "VIDEO",
-      "views": 13571,
-      "likes": 141,
-      "comments": 2,
+      "views": 3865,
+      "likes": 84,
+      "comments": 1,
       "shares": 0,
       "saves": 0,
       "platform": "youtube",
