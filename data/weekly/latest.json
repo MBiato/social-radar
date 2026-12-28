@@ -1,129 +1,136 @@
 {
-  "generated_at": "2026-12-21T19:40:55.837183",
-  "period_start": "2026-12-14",
-  "period_end": "2026-12-20",
-  "week_label": "2026-12-14 a 2026-12-20",
+  "generated_at": "2026-12-28T20:38:32.329305",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-27",
+  "week_label": "2026-12-21 a 2026-12-27",
   "metrics": {
-    "total_posts": 88,
-    "instagram_posts": 38,
-    "youtube_posts": 50,
-    "total_views": 4191904,
-    "total_likes": 219122,
-    "total_comments": 6308
+    "total_posts": 140,
+    "instagram_posts": 37,
+    "youtube_posts": 103,
+    "total_views": 7015321,
+    "total_likes": 275314,
+    "total_comments": 8304
   },
   "sponsor_stats": {
     "#brahmanocharla": {
-      "posts": 10,
-      "views": 1518314,
-      "likes": 96862,
-      "comments": 2133,
+      "posts": 24,
+      "views": 2564922,
+      "likes": 172686,
+      "comments": 4810,
       "tag": "#brahmanocharla"
     },
     "#penaltynocharla": {
-      "posts": 6,
-      "views": 1068169,
-      "likes": 72651,
-      "comments": 1179,
+      "posts": 23,
+      "views": 2556700,
+      "likes": 172570,
+      "comments": 4807,
       "tag": "#penaltynocharla"
     },
     "#assainocharla": {
-      "posts": 6,
-      "views": 1068169,
-      "likes": 72651,
-      "comments": 1179,
+      "posts": 10,
+      "views": 1626570,
+      "likes": 109041,
+      "comments": 2251,
       "tag": "#assainocharla"
     },
     "#melittanocharla": {
-      "posts": 6,
-      "views": 1068169,
-      "likes": 72651,
-      "comments": 1179,
+      "posts": 10,
+      "views": 1626570,
+      "likes": 109041,
+      "comments": 2251,
       "tag": "#melittanocharla"
     },
-    "#absolutnocharla": {
-      "posts": 5,
-      "views": 1022422,
-      "likes": 71335,
-      "comments": 1138,
-      "tag": "#absolutnocharla"
-    },
     "#lubraxnocharla": {
-      "posts": 8,
-      "views": 925961,
-      "likes": 66367,
-      "comments": 1705,
+      "posts": 18,
+      "views": 1534087,
+      "likes": 99462,
+      "comments": 3566,
       "tag": "#lubraxnocharla"
     },
-    "#charlanocraquedoamanha": {
-      "posts": 3,
-      "views": 759100,
-      "likes": 52386,
-      "comments": 1428,
-      "tag": "#charlanocraquedoamanha"
-    },
-    "#outbacknocharla": {
-      "posts": 3,
-      "views": 361790,
-      "likes": 11993,
-      "comments": 783,
-      "tag": "#outbacknocharla"
+    "#absolutnocharla": {
+      "posts": 7,
+      "views": 1414934,
+      "likes": 98021,
+      "comments": 1880,
+      "tag": "#absolutnocharla"
     },
     "#chatgptnocharla": {
       "posts": 6,
-      "views": 219569,
-      "likes": 17092,
-      "comments": 322,
+      "views": 513815,
+      "likes": 34853,
+      "comments": 1640,
       "tag": "#chatgptnocharla"
     },
-    "#granfinonocharla": {
+    "#swiftnocharla": {
+      "posts": 8,
+      "views": 424251,
+      "likes": 28886,
+      "comments": 921,
+      "tag": "#swiftnocharla"
+    },
+    "#charlanocraquedoamanha": {
+      "posts": 4,
+      "views": 404619,
+      "likes": 30581,
+      "comments": 721,
+      "tag": "#charlanocraquedoamanha"
+    },
+    "#charlanocraquedeamanha": {
+      "posts": 1,
+      "views": 199338,
+      "likes": 5352,
+      "comments": 289,
+      "tag": "#charlanocraquedeamanha"
+    },
+    "#outbacknocharla": {
       "posts": 2,
-      "views": 101038,
-      "likes": 12524,
-      "comments": 178,
-      "tag": "#granfinonocharla"
+      "views": 16622,
+      "likes": 272,
+      "comments": 12,
+      "tag": "#outbacknocharla"
     },
-    "#fornerianocharla": {
+    "#bebacommoderacao": {
       "posts": 1,
-      "views": 88355,
-      "likes": 12218,
-      "comments": 171,
-      "tag": "#fornerianocharla"
-    },
-    "#charlanamix": {
-      "posts": 1,
-      "views": 40893,
-      "likes": 511,
-      "comments": 7,
-      "tag": "#charlanamix"
-    },
-    "#lubrax": {
-      "posts": 1,
-      "views": 6340,
-      "likes": 53,
-      "comments": 1,
-      "tag": "#lubrax"
+      "views": 8222,
+      "likes": 116,
+      "comments": 3,
+      "tag": "#bebacommoderacao"
     },
     "#publi": {
       "posts": 1,
-      "views": 6340,
-      "likes": 53,
-      "comments": 1,
+      "views": 7936,
+      "likes": 210,
+      "comments": 5,
       "tag": "#publi"
     },
-    "#795": {
+    "#798": {
       "posts": 1,
       "views": 0,
-      "likes": 248,
-      "comments": 5,
-      "tag": "#795"
+      "likes": 2417,
+      "comments": 45,
+      "tag": "#798"
+    },
+    "#799": {
+      "posts": 1,
+      "views": 0,
+      "likes": 1423,
+      "comments": 36,
+      "tag": "#799"
+    },
+    "#787": {
+      "posts": 1,
+      "views": 0,
+      "likes": 592,
+      "comments": 10,
+      "tag": "#787"
     }
   },
   "top_posts": [
     {
-      "id": "18132464995891177",
-      "date": "2026-12-17",
-      "caption": "“ELE TRABALHOU PRATICAMENTE DE GRAÇA EM 2019!” 😳\n\nBruno Spindel revelou na nossa charla bastidores da vinda de Filipe Lu",
-      "url": "https://www.instagram.com/reel/DhB11wBh-kE/",
+      "id": "18121118039161458",
+      "date": "2026-12-22",
+      "caption": "MARACANÃ LOTADO NO CLIMA DO BALADA?! 🔥\n\nSe tivesse esticado um pouquinho mais a carreira, o que a torcida teria entrado ",
+      "url": "https://www.instagram.com/reel/DhQeEnvBT7O/",
       "tags": [
         "#brahmanocharla",
         "#penaltynocharla",
@@ -132,138 +139,33 @@
         "#absolutnocharla"
       ],
       "type": "VIDEO",
-      "views": 814406,
-      "reach": 561100,
-      "likes": 58773,
-      "comments": 927,
-      "shares": 7908,
-      "saves": 1609,
+      "views": 522589,
+      "reach": 363989,
+      "likes": 40230,
+      "comments": 726,
+      "shares": 6648,
+      "saves": 697,
       "platform": "instagram"
     },
     {
-      "id": "18037419242884357",
-      "date": "2026-12-20",
-      "caption": "TEM VAGA NO SEU TIME? 👀\n\nNão é pouco que o Éverton Ribeiro ainda tem a contribuir para a instituição futebol! Segundo el",
-      "url": "https://www.instagram.com/reel/DhMGZwXOj86/",
-      "tags": [
-        "#lubraxnocharla",
-        "#charlanocraquedoamanha"
-      ],
+      "id": "dRTgi0-1OEA",
+      "date": "2026-12-24",
+      "caption": "OS EFEITOS DEVASTADORES DE UM REBAIXAMENTO PARA OS CLUBES BRASILEIROS",
       "type": "VIDEO",
-      "views": 389296,
-      "reach": 265154,
-      "likes": 25670,
-      "comments": 957,
-      "shares": 655,
-      "saves": 312,
-      "platform": "instagram"
-    },
-    {
-      "id": "18130892518909409",
-      "date": "2026-12-18",
-      "caption": "TRISTE SITUAÇÃO DA PONTE PRETA\n\nJoanna de Assis mostra, em detalhes, o atual estado do CT da Ponte Preta e situação atua",
-      "url": "https://www.instagram.com/reel/DhGNjsnhXLC/",
-      "tags": [],
-      "type": "VIDEO",
-      "views": 330027,
-      "reach": 228588,
-      "likes": 18569,
-      "comments": 898,
-      "shares": 9280,
-      "saves": 664,
-      "platform": "instagram"
-    },
-    {
-      "id": "17991341583092275",
-      "date": "2026-12-15",
-      "caption": "O DEBATE FICOU QUENTE! 🔥🤣\n\nComo não pode deixar de ser quando tem Phill e Azevedo na mesa, o papo sobre o 2027 de Flumin",
-      "url": "https://www.instagram.com/reel/Dg-rkOYB1Ri/",
-      "tags": [
-        "#outbacknocharla",
-        "#brahmanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 198422,
-      "reach": 126622,
-      "likes": 7349,
-      "comments": 581,
-      "shares": 244,
-      "saves": 246,
-      "platform": "instagram"
-    },
-    {
-      "id": "18130331426294807",
-      "date": "2026-12-20",
-      "caption": "ÍDOLO DENTRO E FORA DE CAMPO! 🤍🖤\n\nMesmo depois da saída do fogão, Luiz Henrique continua representando o torcedor com a ",
-      "url": "https://www.instagram.com/reel/DhL4CWvTQoG/",
-      "tags": [
-        "#lubraxnocharla",
-        "#charlanocraquedoamanha"
-      ],
-      "type": "VIDEO",
-      "views": 194130,
-      "reach": 136215,
-      "likes": 7886,
-      "comments": 256,
-      "shares": 224,
-      "saves": 214,
-      "platform": "instagram"
-    },
-    {
-      "id": "18004858116024069",
-      "date": "2026-12-20",
-      "caption": "“MONTAR UM TIME PRA BRIGAR POR TUDO!” 💢\n\nSerá que o artilheiro da temporada do Vascão tá com altas expectativas? Pumita ",
-      "url": "https://www.instagram.com/reel/DhL9Ee_TUG8/",
-      "tags": [
-        "#lubraxnocharla",
-        "#charlanocraquedoamanha"
-      ],
-      "type": "VIDEO",
-      "views": 175674,
-      "reach": 124133,
-      "likes": 18830,
-      "comments": 215,
-      "shares": 692,
-      "saves": 332,
-      "platform": "instagram"
-    },
-    {
-      "id": "18150939559581892",
-      "date": "2026-12-15",
-      "caption": "“O ELENCO DO BOTAFOGO É MUITO SUPERIOR AO DA SÉRIE B!” 👀\n\nNa nossa Charla de Quinta especial de fim de ano, o Canta falo",
-      "url": "https://www.instagram.com/reel/Dg-dvnohVV9/",
-      "tags": [
-        "#outbacknocharla",
-        "#brahmanocharla"
-      ],
-      "type": "VIDEO",
-      "views": 122252,
-      "reach": 78845,
-      "likes": 3260,
-      "comments": 165,
-      "shares": 83,
-      "saves": 91,
-      "platform": "instagram"
-    },
-    {
-      "id": "hdj0IJMiwZo",
-      "date": "2026-12-15",
-      "caption": "BRUNO CANTARELLI ABRE O JOGO SOBRE AS SUAS EXPECTATIVAS PARA O BOTAFOGO NA SÉRIE B",
-      "type": "VIDEO",
-      "views": 95400,
-      "likes": 963,
-      "comments": 171,
-      "shares": 24,
+      "views": 352513,
+      "likes": 2617,
+      "comments": 167,
+      "shares": 86,
       "saves": 0,
-      "watch_minutes": 243529,
-      "avg_view_duration_sec": 396,
+      "watch_minutes": 450193,
+      "avg_view_duration_sec": 225,
       "platform": "youtube"
     },
     {
-      "id": "17915240667597630",
-      "date": "2026-12-16",
-      "caption": "“EU QUERO VIRAR TREINADOR!” 🔴⚫️\n\nEssa foi a frase de Filipe Luís logo após comunicar a diretoria do Flamengo que se apos",
-      "url": "https://www.instagram.com/reel/DhBwhxoBPku/",
+      "id": "18120652472466115",
+      "date": "2026-12-23",
+      "caption": "A XUXA SEGUE MOVIMENTANDO O MUNDO DO FUTEBOL! 😂\n\nSimplesmente o Felipe Bastos foi um baixinho e participou do programa d",
+      "url": "https://www.instagram.com/reel/DhTr6liNwRO/",
       "tags": [
         "#brahmanocharla",
         "#penaltynocharla",
@@ -272,27 +174,128 @@
         "#absolutnocharla"
       ],
       "type": "VIDEO",
-      "views": 92340,
-      "reach": 60289,
-      "likes": 7137,
-      "comments": 59,
-      "shares": 176,
-      "saves": 211,
+      "views": 292266,
+      "reach": 201291,
+      "likes": 23419,
+      "comments": 673,
+      "shares": 6290,
+      "saves": 572,
       "platform": "instagram"
     },
     {
-      "id": "gR98OX6newk",
-      "date": "2026-12-16",
-      "caption": "ARLINDINHO REVELA OS BASTIDORES DA COMPOSIÇÃO DE UM SAMBA HISTÓRICO DE ARLINDO CRUZ",
+      "id": "9rnCnu-su_Q",
+      "date": "2026-12-24",
+      "caption": "A CRISE FINANCEIRA QUE O FUTEBOL BRASILEIRO VAI ENFRENTAR EM 2027",
       "type": "VIDEO",
-      "views": 89270,
-      "likes": 839,
-      "comments": 28,
-      "shares": 30,
+      "views": 280815,
+      "likes": 3462,
+      "comments": 326,
+      "shares": 330,
       "saves": 0,
-      "watch_minutes": 85548,
+      "watch_minutes": 701190,
+      "avg_view_duration_sec": 453,
+      "platform": "youtube"
+    },
+    {
+      "id": "18111480188363433",
+      "date": "2026-12-22",
+      "caption": "O PAPO É REPRESENTATIVIDADE! ⚠️\n\nE essa ideia importantíssima tomou conta de parte das duas charlas de hoje. É o futebol",
+      "url": "https://www.instagram.com/reel/DhRPYypPv9w/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#chatgptnocharla",
+        "#lubraxnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 245598,
+      "reach": 179612,
+      "likes": 21250,
+      "comments": 1410,
+      "shares": 908,
+      "saves": 450,
+      "platform": "instagram"
+    },
+    {
+      "id": "RpiEN6uDegA",
+      "date": "2026-12-23",
+      "caption": "RESENHAS INACREDITÁVEIS ENTRE RENATO GAÚCHO E DIEGO SOUZA NO GRÊMIO 🤣🤣🤣",
+      "type": "VIDEO",
+      "views": 216391,
+      "likes": 3427,
+      "comments": 45,
+      "shares": 76,
+      "saves": 0,
+      "watch_minutes": 380858,
+      "avg_view_duration_sec": 232,
+      "platform": "youtube"
+    },
+    {
+      "id": "Ie5h63OZ5VY",
+      "date": "2026-12-23",
+      "caption": "A VERDADE DE COMO O RAFAEL FOI PARAR NO MANCHESTER UNITED 🤣🤣🤣",
+      "type": "VIDEO",
+      "views": 214323,
+      "likes": 2360,
+      "comments": 85,
+      "shares": 55,
+      "saves": 0,
+      "watch_minutes": 275786,
       "avg_view_duration_sec": 198,
       "platform": "youtube"
+    },
+    {
+      "id": "17892596547486431",
+      "date": "2026-12-21",
+      "caption": "“NÃO QUERO VOLTAR PRO BRASIL AGORA!” 😳\n\nApesar de conversas e sondagens do Flamengo com Luiz Henrique em todas as janela",
+      "url": "https://www.instagram.com/reel/DhNmgQ6h7BX/",
+      "tags": [
+        "#lubraxnocharla",
+        "#charlanocraquedeamanha"
+      ],
+      "type": "VIDEO",
+      "views": 199338,
+      "reach": 127969,
+      "likes": 5352,
+      "comments": 289,
+      "shares": 189,
+      "saves": 143,
+      "platform": "instagram"
+    },
+    {
+      "id": "AsCX62z8BPY",
+      "date": "2026-12-22",
+      "caption": "Charla #798 - André Balada, Rafael e Felipe Bastos [Comentaristas do Grupo Globo]",
+      "type": "VIDEO",
+      "views": 187876,
+      "likes": 4285,
+      "comments": 116,
+      "shares": 369,
+      "saves": 0,
+      "watch_minutes": 2933472,
+      "avg_view_duration_sec": 1846,
+      "platform": "youtube"
+    },
+    {
+      "id": "18111934628199361",
+      "date": "2026-12-24",
+      "caption": "\" VEM! VEM!\"\n\nO Felipe Bastos imitando o Luxemburgo e o Marcelinho na briga entre eles é uma coisa de maluco! 😂\n\n#Brahma",
+      "url": "https://www.instagram.com/reel/DhVk6h1hEDv/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#assainocharla",
+        "#melittanocharla",
+        "#absolutnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 177310,
+      "reach": 115399,
+      "likes": 11589,
+      "comments": 308,
+      "shares": 3434,
+      "saves": 233,
+      "platform": "instagram"
     }
   ],
   "ai_summary": {

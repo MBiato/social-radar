@@ -1,276 +1,65 @@
 {
-  "generated_at": "2026-12-27T16:48:47.049233",
-  "date": "2026-12-26",
+  "generated_at": "2026-12-28T20:38:32.021079",
+  "date": "2026-12-27",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 6,
+    "total_posts": 1,
     "total_alertas": 0,
     "padroes": [
-      "—",
-      "—",
       "—"
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18040142261907623",
-    "melhor_post_caption": "“ELE É O PRIMEIRO A CHEGAR E ULTINO A SAIR”\n\nLuiz Henrique e Ibson dão uma aula de como é o Neymar n",
-    "melhor_post_views": 63648,
+    "melhor_post_id": "18514653790103282",
+    "melhor_post_caption": "“AQUILO FOI INESQUECÍVEL PRA MIM” \n\nZico relembra história emocionante com seus gols no Maracanã e s",
+    "melhor_post_views": 16639,
     "sponsor_stats": {
-      "#lubraxnocharla": {
-        "posts": 2,
-        "views": 119345,
-        "likes": 4771,
-        "comments": 53
-      },
-      "#charlanocraquedoamanha": {
-        "posts": 1,
-        "views": 63648,
-        "likes": 2646,
-        "comments": 35
-      },
       "#brahmanocharla": {
-        "posts": 2,
-        "views": 203953,
-        "likes": 11871,
-        "comments": 102
+        "posts": 1,
+        "views": 16639,
+        "likes": 466,
+        "comments": 8
       },
       "#penaltynocharla": {
-        "posts": 2,
-        "views": 203953,
-        "likes": 11871,
-        "comments": 102
-      },
-      "#assainocharla": {
         "posts": 1,
-        "views": 148256,
-        "likes": 9746,
-        "comments": 84
+        "views": 16639,
+        "likes": 466,
+        "comments": 8
       },
-      "#melittanocharla": {
+      "#lubraxnocharla": {
         "posts": 1,
-        "views": 148256,
-        "likes": 9746,
-        "comments": 84
+        "views": 16639,
+        "likes": 466,
+        "comments": 8
       },
-      "#absolutnocharla": {
+      "#swiftnocharla": {
         "posts": 1,
-        "views": 148256,
-        "likes": 9746,
-        "comments": 84
-      },
-      "#chatgptnocharla": {
-        "posts": 1,
-        "views": 55697,
-        "likes": 2125,
-        "comments": 18
+        "views": 16639,
+        "likes": 466,
+        "comments": 8
       }
     }
   },
   "posts": [
     {
-      "id": "18040142261907623",
-      "date": "2026-12-26",
-      "caption": "“ELE É O PRIMEIRO A CHEGAR E ULTINO A SAIR”\n\nLuiz Henrique e Ibson dão uma aula de como é o Neymar no dia a dia. \n\n#Lubr",
-      "url": "https://www.instagram.com/reel/DhbZbGSpbcn/",
+      "id": "18514653790103282",
+      "date": "2026-12-27",
+      "caption": "“AQUILO FOI INESQUECÍVEL PRA MIM” \n\nZico relembra história emocionante com seus gols no Maracanã e sua família \n\n#Brahma",
+      "url": "https://www.instagram.com/reel/DhdPlU7MN3t/",
       "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
         "#lubraxnocharla",
-        "#charlanocraquedoamanha"
+        "#swiftnocharla"
       ],
       "type": "VIDEO",
-      "views": 63648,
-      "reach": 42378,
-      "likes": 2646,
-      "comments": 35,
-      "shares": 105,
-      "saves": 126,
+      "views": 16639,
+      "reach": 12065,
+      "likes": 466,
+      "comments": 8,
+      "shares": 4,
+      "saves": 12,
       "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18106540241421311",
-      "date": "2026-12-26",
-      "caption": "“HUM, HOJE TÁ BOM!” \n\nAndré conta o dia que decidiu um clássico na Copa do Nordeste e confiança que recebeu de Ney Franc",
-      "url": "https://www.instagram.com/reel/DhbHDglh5I4/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#assainocharla",
-        "#melittanocharla",
-        "#absolutnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 148256,
-      "reach": 92926,
-      "likes": 9746,
-      "comments": 84,
-      "shares": 547,
-      "saves": 213,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18114867650571261",
-      "date": "2026-12-26",
-      "caption": "“EU NÃO VOU ESCUTAR UM CARA QUE FAZ ISSO A VIDA TODA?”\n\nMarcão fala sobre a relação com Thiago Silva e troca que eles tê",
-      "url": "https://www.instagram.com/reel/Dha0P2aBTUB/",
-      "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#chatgptnocharla",
-        "#lubraxnocharla"
-      ],
-      "type": "VIDEO",
-      "views": 55697,
-      "reach": 39459,
-      "likes": 2125,
-      "comments": 18,
-      "shares": 112,
-      "saves": 52,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "QNzwl_0Y2Zo",
-      "date": "2026-12-26",
-      "caption": "1 HORA DE SEGREDOS REVELADORES DA VIDA NA CHINA",
-      "type": "VIDEO",
-      "views": 5279,
-      "likes": 106,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "PkK4CbnAFUo",
-      "date": "2026-12-26",
-      "caption": "20 MINUTOS DE SAMBA COM VINNY SANTA FÉ E HUGO OJUARA",
-      "type": "VIDEO",
-      "views": 2361,
-      "likes": 48,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "YdIhFmFHmco",
-      "date": "2026-12-26",
-      "caption": "Gente Nossa #009 - Vinny Santa Fé & Hugo Ojuara",
-      "type": "VIDEO",
-      "views": 3865,
-      "likes": 84,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "platform": "youtube",
       "analysis": {
         "score": 5,
         "status": "normal",

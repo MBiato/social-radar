@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-12-28T20:38:32.021079",
+  "date": "2026-12-27",
+  "summary": {
+    "score_medio": 5.0,
+    "total_posts": 1,
+    "total_alertas": 0,
+    "padroes": [
+      "—"
+    ],
+    "recomendacao_amanha": "—",
+    "insight_principal": "—",
+    "melhor_post_id": "18514653790103282",
+    "melhor_post_caption": "“AQUILO FOI INESQUECÍVEL PRA MIM” \n\nZico relembra história emocionante com seus gols no Maracanã e s",
+    "melhor_post_views": 16639,
+    "sponsor_stats": {
+      "#brahmanocharla": {
+        "posts": 1,
+        "views": 16639,
+        "likes": 466,
+        "comments": 8
+      },
+      "#penaltynocharla": {
+        "posts": 1,
+        "views": 16639,
+        "likes": 466,
+        "comments": 8
+      },
+      "#lubraxnocharla": {
+        "posts": 1,
+        "views": 16639,
+        "likes": 466,
+        "comments": 8
+      },
+      "#swiftnocharla": {
+        "posts": 1,
+        "views": 16639,
+        "likes": 466,
+        "comments": 8
+      }
+    }
+  },
+  "posts": [
+    {
+      "id": "18514653790103282",
+      "date": "2026-12-27",
+      "caption": "“AQUILO FOI INESQUECÍVEL PRA MIM” \n\nZico relembra história emocionante com seus gols no Maracanã e sua família \n\n#Brahma",
+      "url": "https://www.instagram.com/reel/DhdPlU7MN3t/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#lubraxnocharla",
+        "#swiftnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 16639,
+      "reach": 12065,
+      "likes": 466,
+      "comments": 8,
+      "shares": 4,
+      "saves": 12,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    }
+  ]
+}
