@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-31T17:43:39.811412",
+  "date": "2026-12-30",
+  "summary": {
+    "score_medio": 5.0,
+    "total_posts": 2,
+    "total_alertas": 0,
+    "padroes": [
+      "—",
+      "—"
+    ],
+    "recomendacao_amanha": "—",
+    "insight_principal": "—",
+    "melhor_post_id": "18114191954457072",
+    "melhor_post_caption": "“EU PEGAVA CHEQUE DE CHURRASCARIA COM O RENATO GAÚCHO” \n\nMarcão revela incentivo que recebia de Rena",
+    "melhor_post_views": 36001,
+    "sponsor_stats": {
+      "#brahmanocharla": {
+        "posts": 1,
+        "views": 36001,
+        "likes": 763,
+        "comments": 0
+      },
+      "#penaltynocharla": {
+        "posts": 1,
+        "views": 36001,
+        "likes": 763,
+        "comments": 0
+      },
+      "#chatgptnocharla": {
+        "posts": 1,
+        "views": 36001,
+        "likes": 763,
+        "comments": 0
+      },
+      "#lubraxnocharla": {
+        "posts": 1,
+        "views": 36001,
+        "likes": 763,
+        "comments": 0
+      }
+    }
+  },
+  "posts": [
+    {
+      "id": "18114191954457072",
+      "date": "2026-12-30",
+      "caption": "“EU PEGAVA CHEQUE DE CHURRASCARIA COM O RENATO GAÚCHO” \n\nMarcão revela incentivo que recebia de Renato pra roubar mais b",
+      "url": "https://www.instagram.com/reel/DhlOLIPBOaE/",
+      "tags": [
+        "#brahmanocharla",
+        "#penaltynocharla",
+        "#chatgptnocharla",
+        "#lubraxnocharla"
+      ],
+      "type": "VIDEO",
+      "views": 36001,
+      "reach": 26738,
+      "likes": 763,
+      "comments": 0,
+      "shares": 11,
+      "saves": 14,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18219940336363451",
+      "date": "2026-12-30",
+      "caption": "O Charla lamenta o falecimento do goleiro do Santos, Diógenes, sua mãe, seu filho e sua babá. \n\nDesejamos forças às famí",
+      "url": "https://www.instagram.com/p/Dhk2J6shOZ4/",
+      "tags": [],
+      "type": "IMAGE",
+      "views": 0,
+      "reach": 0,
+      "likes": 722,
+      "comments": 23,
+      "shares": 0,
+      "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    }
+  ]
+}
