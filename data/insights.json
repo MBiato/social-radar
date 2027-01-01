@@ -1,65 +1,70 @@
 {
-  "generated_at": "2026-12-31T17:43:39.811412",
-  "date": "2026-12-30",
+  "generated_at": "2027-01-01T17:57:36.095265",
+  "date": "2026-12-31",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 2,
+    "total_posts": 4,
     "total_alertas": 0,
     "padroes": [
+      "—",
       "—",
       "—"
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18114191954457072",
-    "melhor_post_caption": "“EU PEGAVA CHEQUE DE CHURRASCARIA COM O RENATO GAÚCHO” \n\nMarcão revela incentivo que recebia de Rena",
-    "melhor_post_views": 36001,
+    "melhor_post_id": "18663511027035313",
+    "melhor_post_caption": "QUAL O DIFERENCIAL DO ROGÉRIO CENI?\n\nCaio Alexandre revela as principais qualidades do técnico no di",
+    "melhor_post_views": 20150,
     "sponsor_stats": {
+      "#lubraxnocharla": {
+        "posts": 2,
+        "views": 436356,
+        "likes": 17319,
+        "comments": 588
+      },
+      "#charlanocraquedoamanha": {
+        "posts": 2,
+        "views": 436356,
+        "likes": 17319,
+        "comments": 588
+      },
       "#brahmanocharla": {
         "posts": 1,
-        "views": 36001,
-        "likes": 763,
-        "comments": 0
+        "views": 27360,
+        "likes": 1064,
+        "comments": 21
       },
-      "#penaltynocharla": {
+      "#fornerianocharla": {
         "posts": 1,
-        "views": 36001,
-        "likes": 763,
-        "comments": 0
+        "views": 27360,
+        "likes": 1064,
+        "comments": 21
       },
-      "#chatgptnocharla": {
+      "#granfinonocharla": {
         "posts": 1,
-        "views": 36001,
-        "likes": 763,
-        "comments": 0
-      },
-      "#lubraxnocharla": {
-        "posts": 1,
-        "views": 36001,
-        "likes": 763,
-        "comments": 0
+        "views": 27360,
+        "likes": 1064,
+        "comments": 21
       }
     }
   },
   "posts": [
     {
-      "id": "18114191954457072",
-      "date": "2026-12-30",
-      "caption": "“EU PEGAVA CHEQUE DE CHURRASCARIA COM O RENATO GAÚCHO” \n\nMarcão revela incentivo que recebia de Renato pra roubar mais b",
-      "url": "https://www.instagram.com/reel/DhlOLIPBOaE/",
+      "id": "18663511027035313",
+      "date": "2026-12-31",
+      "caption": "QUAL O DIFERENCIAL DO ROGÉRIO CENI?\n\nCaio Alexandre revela as principais qualidades do técnico no dia a dia de treinos \n",
+      "url": "https://www.instagram.com/reel/Dhnt6QisY7E/",
       "tags": [
-        "#brahmanocharla",
-        "#penaltynocharla",
-        "#chatgptnocharla",
-        "#lubraxnocharla"
+        "#lubraxnocharla",
+        "#charlanocraquedoamanha"
       ],
       "type": "VIDEO",
-      "views": 36001,
-      "reach": 26738,
-      "likes": 763,
-      "comments": 0,
-      "shares": 11,
-      "saves": 14,
+      "views": 20150,
+      "reach": 14716,
+      "likes": 470,
+      "comments": 14,
+      "shares": 13,
+      "saves": 15,
       "platform": "instagram",
       "analysis": {
         "score": 5,
@@ -85,18 +90,99 @@
       }
     },
     {
-      "id": "18219940336363451",
-      "date": "2026-12-30",
-      "caption": "O Charla lamenta o falecimento do goleiro do Santos, Diógenes, sua mãe, seu filho e sua babá. \n\nDesejamos forças às famí",
-      "url": "https://www.instagram.com/p/Dhk2J6shOZ4/",
+      "id": "17890197891626680",
+      "date": "2026-12-31",
+      "caption": "“JOGUEI COM O NEYMAR, MAS NESSE DRIBLE, O FELIPE ERA SEM IGUAL”\n\nIbson fala sobre como era jogar com o Felipe Maestro no",
+      "url": "https://www.instagram.com/reel/Dhl8WrrBcq3/",
+      "tags": [
+        "#lubraxnocharla",
+        "#charlanocraquedoamanha"
+      ],
+      "type": "VIDEO",
+      "views": 416206,
+      "reach": 253302,
+      "likes": 16849,
+      "comments": 574,
+      "shares": 1653,
+      "saves": 490,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18137563855793844",
+      "date": "2026-12-31",
+      "caption": "O 2026 DO CHARLA FOI F@DA! \n\nE pode esperar que 2027 vai ser ainda mais absurdo! \n\nSecou o Charla? Secou errado, otário!",
+      "url": "https://www.instagram.com/p/DhoJnJgHdlA/",
       "tags": [],
-      "type": "IMAGE",
+      "type": "CAROUSEL_ALBUM",
       "views": 0,
       "reach": 0,
-      "likes": 722,
-      "comments": 23,
+      "likes": 558,
+      "comments": 20,
       "shares": 0,
       "saves": 0,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "17982786183170751",
+      "date": "2026-12-31",
+      "caption": "“FIQUEI 12h COM ELES NO MOTEL”\n\nDilsinho conta resenha de gravação de música com fãs num motel \n\n#BrahmaNoCharla\n#Forner",
+      "url": "https://www.instagram.com/reel/Dhn_WNyNlBO/",
+      "tags": [
+        "#brahmanocharla",
+        "#fornerianocharla",
+        "#granfinonocharla"
+      ],
+      "type": "VIDEO",
+      "views": 27360,
+      "reach": 21043,
+      "likes": 1064,
+      "comments": 21,
+      "shares": 79,
+      "saves": 40,
       "platform": "instagram",
       "analysis": {
         "score": 5,
