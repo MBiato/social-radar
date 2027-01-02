@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T17:57:36.095265",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-02T16:47:16.184409",
+  "date": "2027-01-01",
   "summary": {
     "score_medio": 5.0,
-    "total_posts": 4,
+    "total_posts": 16,
     "total_alertas": 0,
     "padroes": [
       "—",
@@ -12,178 +12,574 @@
     ],
     "recomendacao_amanha": "—",
     "insight_principal": "—",
-    "melhor_post_id": "18663511027035313",
-    "melhor_post_caption": "QUAL O DIFERENCIAL DO ROGÉRIO CENI?\n\nCaio Alexandre revela as principais qualidades do técnico no di",
-    "melhor_post_views": 20150,
+    "melhor_post_id": "18036455216915044",
+    "melhor_post_caption": "“É IMPOSSÍVEL CONTAR A HISTÓRIA DO RIO SEM FALAR DO JOGO DO BICHO”\n\nSimas fala sobre a origem do jog",
+    "melhor_post_views": 157335,
     "sponsor_stats": {
-      "#lubraxnocharla": {
-        "posts": 2,
-        "views": 436356,
-        "likes": 17319,
-        "comments": 588
-      },
-      "#charlanocraquedoamanha": {
-        "posts": 2,
-        "views": 436356,
-        "likes": 17319,
-        "comments": 588
-      },
       "#brahmanocharla": {
-        "posts": 1,
-        "views": 27360,
-        "likes": 1064,
-        "comments": 21
+        "posts": 2,
+        "views": 237632,
+        "likes": 15750,
+        "comments": 212
       },
       "#fornerianocharla": {
-        "posts": 1,
-        "views": 27360,
-        "likes": 1064,
-        "comments": 21
+        "posts": 2,
+        "views": 237632,
+        "likes": 15750,
+        "comments": 212
       },
-      "#granfinonocharla": {
-        "posts": 1,
-        "views": 27360,
-        "likes": 1064,
-        "comments": 21
+      "#melittanocharla": {
+        "posts": 2,
+        "views": 237632,
+        "likes": 15750,
+        "comments": 212
+      },
+      "#penaltynocharla": {
+        "posts": 2,
+        "views": 237632,
+        "likes": 15750,
+        "comments": 212
       }
     }
   },
   "posts": [
     {
-      "id": "18663511027035313",
-      "date": "2026-12-31",
-      "caption": "QUAL O DIFERENCIAL DO ROGÉRIO CENI?\n\nCaio Alexandre revela as principais qualidades do técnico no dia a dia de treinos \n",
-      "url": "https://www.instagram.com/reel/Dhnt6QisY7E/",
-      "tags": [
-        "#lubraxnocharla",
-        "#charlanocraquedoamanha"
-      ],
-      "type": "VIDEO",
-      "views": 20150,
-      "reach": 14716,
-      "likes": 470,
-      "comments": 14,
-      "shares": 13,
-      "saves": 15,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17890197891626680",
-      "date": "2026-12-31",
-      "caption": "“JOGUEI COM O NEYMAR, MAS NESSE DRIBLE, O FELIPE ERA SEM IGUAL”\n\nIbson fala sobre como era jogar com o Felipe Maestro no",
-      "url": "https://www.instagram.com/reel/Dhl8WrrBcq3/",
-      "tags": [
-        "#lubraxnocharla",
-        "#charlanocraquedoamanha"
-      ],
-      "type": "VIDEO",
-      "views": 416206,
-      "reach": 253302,
-      "likes": 16849,
-      "comments": 574,
-      "shares": 1653,
-      "saves": 490,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "18137563855793844",
-      "date": "2026-12-31",
-      "caption": "O 2026 DO CHARLA FOI F@DA! \n\nE pode esperar que 2027 vai ser ainda mais absurdo! \n\nSecou o Charla? Secou errado, otário!",
-      "url": "https://www.instagram.com/p/DhoJnJgHdlA/",
-      "tags": [],
-      "type": "CAROUSEL_ALBUM",
-      "views": 0,
-      "reach": 0,
-      "likes": 558,
-      "comments": 20,
-      "shares": 0,
-      "saves": 0,
-      "platform": "instagram",
-      "analysis": {
-        "score": 5,
-        "status": "normal",
-        "resumo": "Análise indisponível.",
-        "thumb": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "titulo": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "legenda": {
-          "nota": "medio",
-          "analise": "—",
-          "sugestao": "—"
-        },
-        "causa_baixa": "",
-        "padrao": "—"
-      }
-    },
-    {
-      "id": "17982786183170751",
-      "date": "2026-12-31",
-      "caption": "“FIQUEI 12h COM ELES NO MOTEL”\n\nDilsinho conta resenha de gravação de música com fãs num motel \n\n#BrahmaNoCharla\n#Forner",
-      "url": "https://www.instagram.com/reel/Dhn_WNyNlBO/",
+      "id": "18036455216915044",
+      "date": "2027-01-01",
+      "caption": "“É IMPOSSÍVEL CONTAR A HISTÓRIA DO RIO SEM FALAR DO JOGO DO BICHO”\n\nSimas fala sobre a origem do jogo do bicho e motivo ",
+      "url": "https://www.instagram.com/reel/DhqVJ23B4RU/",
       "tags": [
         "#brahmanocharla",
         "#fornerianocharla",
-        "#granfinonocharla"
+        "#melittanocharla",
+        "#penaltynocharla"
       ],
       "type": "VIDEO",
-      "views": 27360,
-      "reach": 21043,
-      "likes": 1064,
-      "comments": 21,
-      "shares": 79,
-      "saves": 40,
+      "views": 157335,
+      "reach": 115820,
+      "likes": 10823,
+      "comments": 97,
+      "shares": 1192,
+      "saves": 738,
       "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "18124089386096505",
+      "date": "2027-01-01",
+      "caption": "“TEM QUE CONQUISTAR OS GARÇONS NO RIO”\n\nSimas conta como é a relação entre cliente e garçom no Rio \n\n#BrahmaNoCharla\n#Fo",
+      "url": "https://www.instagram.com/reel/DhqdKmHp_nw/",
+      "tags": [
+        "#brahmanocharla",
+        "#fornerianocharla",
+        "#melittanocharla",
+        "#penaltynocharla"
+      ],
+      "type": "VIDEO",
+      "views": 80297,
+      "reach": 58847,
+      "likes": 4927,
+      "comments": 115,
+      "shares": 1276,
+      "saves": 217,
+      "platform": "instagram",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "v5YLMZYj7X4",
+      "date": "2027-01-01",
+      "caption": "Charla #802 - Luiz Antônio Simas",
+      "type": "VIDEO",
+      "views": 52753,
+      "likes": 1212,
+      "comments": 41,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "o56Xz9pOMkc",
+      "date": "2027-01-01",
+      "caption": "QUEM VAI GANHAR O CARNAVAL CARIOCA DE 2027?",
+      "type": "VIDEO",
+      "views": 19050,
+      "likes": 308,
+      "comments": 22,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "6GLwErlC95g",
+      "date": "2027-01-01",
+      "caption": "AULA ABSURDA DO PROFESSOR SIMAS SOBRE JOGO DO BICHO E RIO DE JANEIRO",
+      "type": "VIDEO",
+      "views": 14617,
+      "likes": 228,
+      "comments": 8,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "SqtW4T3VVt4",
+      "date": "2027-01-01",
+      "caption": "OS BASTIDORES ASSUSTADORES DAS DISPUTAS DE SAMBA DO CARNAVAL CARIOCA",
+      "type": "VIDEO",
+      "views": 3806,
+      "likes": 66,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "l7N5CksQAJ0",
+      "date": "2027-01-01",
+      "caption": "SIMAS REVELA COMO É O PROCESSO DE COMPOSIÇÃO DE UM SAMBA-ENREDO",
+      "type": "VIDEO",
+      "views": 1873,
+      "likes": 21,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "h6mVNtWEkWY",
+      "date": "2027-01-01",
+      "caption": "A INFLUÊNCIA DA CULTURA AFRICANA NAS ESCOLAS DE SAMBA BRASILEIRAS",
+      "type": "VIDEO",
+      "views": 1902,
+      "likes": 27,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "eBRaVH1d3XA",
+      "date": "2027-01-01",
+      "caption": "A IMPORTÂNCIA DAS ESCOLAS DE SAMBA DURANTE A DITADURA MILITAR",
+      "type": "VIDEO",
+      "views": 2538,
+      "likes": 35,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "fiLImUPOh3k",
+      "date": "2027-01-01",
+      "caption": "A HISTÓRIA INCRÍVEL POR TRÁS DOS MESTRE-SALAS DAS ESCOLAS DE SAMBA",
+      "type": "VIDEO",
+      "views": 4410,
+      "likes": 62,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "cA2o6IuG6mM",
+      "date": "2027-01-01",
+      "caption": "QUAL A VERDADEIRA ORIGEM DO SAMBA?",
+      "type": "VIDEO",
+      "views": 4370,
+      "likes": 92,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "KhUj_rHhfBU",
+      "date": "2027-01-01",
+      "caption": "AULA INCRÍVEL DO SIMAS DE COMO A HISTÓRIA É CONSTRUÍDA AO LONGO DOS ANOS",
+      "type": "VIDEO",
+      "views": 3230,
+      "likes": 82,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "WxAuBZ1pb8k",
+      "date": "2027-01-01",
+      "caption": "SIMAS CONTA RESENHA ESPETACULAR NO GALETO SATS",
+      "type": "VIDEO",
+      "views": 3604,
+      "likes": 74,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "0JkvElN4cnQ",
+      "date": "2027-01-01",
+      "caption": "A RELAÇÃO GARÇOM-CLIENTE QUE SÓ UM BOTECO PODE PROPORCIONAR",
+      "type": "VIDEO",
+      "views": 4597,
+      "likes": 85,
+      "comments": 10,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "Ypm_LtaYgLk",
+      "date": "2027-01-01",
+      "caption": "BARES COM VISTAS AINDA NÃO CONQUISTARAM O CORAÇÃO DO PROFESSOR SIMAS",
+      "type": "VIDEO",
+      "views": 5221,
+      "likes": 86,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
+      "analysis": {
+        "score": 5,
+        "status": "normal",
+        "resumo": "Análise indisponível.",
+        "thumb": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "titulo": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "legenda": {
+          "nota": "medio",
+          "analise": "—",
+          "sugestao": "—"
+        },
+        "causa_baixa": "",
+        "padrao": "—"
+      }
+    },
+    {
+      "id": "5ZTihft8cJM",
+      "date": "2027-01-01",
+      "caption": "SIMAS DÁ AULA INCRÍVEL SOBRE A DIFERENÇA ENTRE BAR E BOTEQUIM",
+      "type": "VIDEO",
+      "views": 15692,
+      "likes": 268,
+      "comments": 3,
+      "shares": 0,
+      "saves": 0,
+      "platform": "youtube",
       "analysis": {
         "score": 5,
         "status": "normal",
